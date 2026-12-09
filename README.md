@@ -4,6 +4,8 @@
 
 ![模型经 GUI 操作离线游戏，独立 verifier 从游戏原生状态判分；下方为批量构建任务的流程](docs/media/overview.svg)
 
+[扩展一 · 批量造题](#扩展一批量造题与难度控制)　·　[扩展二 · 跨游戏泛化](#扩展二同一套-gui-mcp-跨游戏试玩)　·　[扩展三 · 录像与归因](#扩展三录像压缩与失败归因)
+
 ## 58 秒看四局模型试玩
 
 [![推箱子、ARCFIRE 和两局魔方的实机画面，点击播放轨迹节选](docs/media/agent-rollouts.jpg)](docs/media/agent-rollouts.mp4)
@@ -24,9 +26,41 @@
 | 三阶魔方 | GPT-6 Astra × Codex | 从截图读六面，在本局 JavaScript 工作区编写求解代码，再用 GUI 执行。35 次 GUI 调用后，游戏进入胜利状态，六面各有 9 枚贴片，得 **1 分**。 | [操作标注录像](docs/examples/cube/trial.mp4) · [动作](docs/examples/cube/actions.json) · [终态](docs/examples/cube/state.json) |
 | 键盘推箱子 | Kimi K3.1 Pro × Kimi Code | 首帧截图后用 9 次方向键把箱子推到目标。最后一推触发原游戏切换到第二关，得 **1 分**。 | [操作标注录像](docs/examples/sokoban/trial.mp4) · [动作](docs/examples/sokoban/actions.json) · [终态](docs/examples/sokoban/state.json) |
 
-录像压缩了长时间静止的片段，并标注 GUI 操作。动作记录保留相对时间，可与画面对应。两个任务使用同一份 [GUI MCP 定义](game_mcp.py)。
+## 扩展一：批量造题与难度控制
 
-在另一局魔方试玩中，Kimi K3.1 Pro 从不同视角转录贴片，发现盘面包含一枚不可能存在的同色棱块。它修正转录并在内部模拟中验过一组 22 步解，但游戏终态仍未复原，得 0 分。[第 9 帧](docs/examples/cube-unfinished/009.jpg) · [第 11 帧](docs/examples/cube-unfinished/011.jpg) · [终态](docs/examples/cube-unfinished/state.json)
+从 Y8 采集 **216 款**候选。每款先固定入口与依赖，在断网浏览器中启动；再发送 GUI 操作，将操作后的画面与静置、重放对照。**71 款**确认可离线交互，其中 **7 款**已在独立 Harbor trial 中取得未完成 0 分、完成 1 分的状态对照。只给 Flash 离线包和自然语言目标、让它自主编写读取器的实验仍在进行，单独统计。[实测状态与分数](docs/state-controls.json) · [自主造题入口](extensions/y8-factory/free_probe_batch.py)
+
+| 出题环节 | 做法与验收依据 |
+|---|---|
+| 选择游戏 | 要求可离线启动、可重置、GUI 输入有可观察效果，且能用原生状态描述目标。收录图册时保留不合格样本及其筛选结果。 |
+| 适配引擎 | Unity WebGL 从发布构建的元数据及 WASM 追踪完成标记；Construct 3 从事件表定位本局变量；同引擎 Canvas 街机复用原生分数读取器。对 Three.js 游戏可沿交互回调追踪关卡状态，这一分支尚待实测。 |
+| 控制难度 | 推箱子可按最短解长度分档，已生成的 24 道布局需要 6–23 次按键；街机可改变种子与目标分数，再用空跑和已知轨迹核验。 |
+| 检验视觉依赖 | 将同一串动作换到另一种子重放。在 176 次街机交叉回放中，104 次仍过关、72 次失败。前者提示固定脚本可能奏效；后者说明动作依赖局面，是否确实需要看图，还可用遮挡画面的对照实验检验。 |
+
+另一项同引擎实验在本地断网浏览器中验证了 **189 道街机题**，加上 **24 道推箱子题**，得到 213 个任务包，可按分组拆分为训练、开发和测试集。ARCFIRE 另做了 Daytona 云端抽验。这组任务与上面的 Y8 样本分别统计。[生成方法、数据拆分与对照实验](extensions/arcade/README.md)
+
+### 游戏图片墙
+
+[![Y8 游戏图片墙，点击查看全部 216 款游戏](docs/media/game-wall.jpg)](docs/gallery/README.md)
+
+首页展示 30 款已确认离线可玩的游戏。[完整图册](docs/gallery/README.md)收录 **216 款**，包括动作效果尚未确认、停在菜单或遇到阻挡提示的样本。每张图都取自该游戏的离线浏览器记录，游戏名链接到 Y8 原页。[机器可读清单](docs/gallery/catalog.json)
+
+## 扩展二：同一套 GUI MCP 跨游戏试玩
+
+魔方和推箱子共用同一份工具 Schema。接入第二款游戏时，更换离线资产、任务目标和原生状态读取器，模型仍通过同一个 MCP 接收截图、发送操作。[GUI MCP 定义](game_mcp.py) · [推箱子任务组装](extensions/sokoban/prepare.py)
+
+| 游戏 | 实际输入 | 判断成功的原生证据 |
+|---|---|---|
+| 三阶魔方 | 拖拽改变视角，点击选块和转层 | 游戏进入胜利阶段，原生 `TestWin` 通过，六面各有 9 枚贴片。[终态](docs/examples/cube/state.json) |
+| 推箱子第一关 | Kimi 截图后依次按下 `↓↓→→→↑→↓↓` | 最后一推把箱子送入目标，游戏自动切到第二关，`levelId = 2`。因此最后一帧显示的是新关卡。[动作](docs/examples/sokoban/actions.json) · [终态](docs/examples/sokoban/state.json) |
+
+## 扩展三：录像压缩与失败归因
+
+导出器把 GUI 调用时间对齐到原始录像，保留每次输入前后的片段以及有动画的画面，压缩长时间静止的区间。即使一次点击没有可见效果，该次操作仍会出现在录像中。字幕给出动作、坐标或按键，画面上的时间可对应回原局。Astra 的魔方局从约 **16 分 14 秒**压缩到 **4 分 44 秒**。[导出器](dev-tests/export_replay.py) · [操作标注录像](docs/examples/cube/trial.mp4)
+
+**失败局的瓶颈出现在从解法到屏幕操作的转换。** Kimi 的第 9 帧和第 11 帧展示了不同观察角度。转录六面后，颜色总数正确，但模型在自己的表示里构造出了一枚同色棱块。它用物块约束修正转录，在第 18 次 JS 调用得到 22 步解，第 19 次调用在内部模拟中验解成功。下一次调用继续缩短解法；实际 GUI 轨迹却停在第 11 步，游戏最终仍未复原，得 0 分。这一局能确认模型没有执行已经算出的解法，无法从录像断定它执行后一定能成功。[第 9 帧](docs/examples/cube-unfinished/009.jpg) · [第 11 帧](docs/examples/cube-unfinished/011.jpg) · [终态](docs/examples/cube-unfinished/state.json)
+
+**成功局提供了对照。** Astra 同样经历过搜索超时，但在得到候选解后，它计算了中间盘面的预期颜色，随后把转动落实为选块、点击方向和连续点击；最后一批操作触发了游戏自身的胜利判定，得 1 分。58 秒合集中，00:26 和 00:39 分别是两局的节选起点。[GUI 轨迹](docs/examples/cube/actions.json) · [两局录像节选](docs/media/agent-rollouts.mp4)
 
 ## 复现
 
@@ -58,17 +92,5 @@ harbor run -p . -e modal -a game_agent:CodexGame -m gpt-6-astra --agent-timeout-
 ```
 
 可将模型名替换为当前账号可用的多模态模型。每次运行的录像、动作与奖励保存在 `jobs/` 下。
-
-## 收集了哪些游戏？
-
-[![Y8 游戏图片墙，点击查看全部 216 款游戏](docs/media/game-wall.jpg)](docs/gallery/README.md)
-
-首页展示 30 款已确认离线可玩的游戏。[完整图册](docs/gallery/README.md)收录 **216 款**，包括动作效果尚未确认、停在菜单或遇到阻挡提示的样本。每张图都取自该游戏的离线浏览器记录，游戏名链接到 Y8 原页。[机器可读清单](docs/gallery/catalog.json)
-
-## 如何扩展到更多游戏
-
-从 Y8 采集的 **216 款**候选中，**71 款**已确认能在离线浏览器中启动并响应 GUI 操作。通过点击或按键确认可玩之后，还要找到能反映任务目标的原生状态。例如，排序游戏可以检查关卡完成标记，计分游戏可以检查本局分数是否达到目标。
-
-已有 **7 款**在独立 Harbor trial 中观察到未完成得 0、完成得 1。另一个进行中的实验只给 DeepSeek Flash 离线游戏包和一句任务目标，由模型自主探索并编写读取器。该实验的代码交付数与 Harbor 验收数分别统计。[7 款游戏的实测状态与分数](docs/state-controls.json) · [自主批量实验入口](extensions/y8-factory/free_probe_batch.py)
 
 任务组织和评测设计参考了 [Harbor](https://github.com/harbor-framework/harbor) 与 [GameWorld](https://github.com/gameworld-project/GameWorld)。推箱子采用 [Adrien Heisch 的开源实现](https://github.com/AdrienHeisch/Sokoban/tree/50785ddac18a77e397bc7ac8fb10b8910eb7f6df)，魔方来自 [Y8 Rubik’s Cube 3D](https://www.y8.com/games/rubik_s_cube_3d)。
