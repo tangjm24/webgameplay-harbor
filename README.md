@@ -8,16 +8,14 @@
 
 ## 58 秒看四局模型试玩
 
-[![推箱子、ARCFIRE 和两局魔方的实机画面，点击播放轨迹节选](docs/media/agent-rollouts.jpg)](docs/media/agent-rollouts.mp4)
+[下载分章播放器（用浏览器打开）](https://github.com/tangjm24/webgameplay-harbor/raw/refs/heads/main/docs/media/watch.html) · [MP4 录像](docs/media/agent-rollouts.mp4) · [GUI 步骤与原生终态](docs/media/agent-rollouts.json)
 
-[播放 MP4](docs/media/agent-rollouts.mp4) · [剪辑片段、GUI 步骤与原生终态](docs/media/agent-rollouts.json)
-
-| 时间 | 模型的操作 | Harbor 结果 |
-|---|---|---|
-| 00:00 | Kimi 连续按方向键，把箱子推入目标格 | 进入第二关，1 分 |
-| 00:12 | Kimi 在 ARCFIRE 中按键和点击，尝试达到 9 分 | 本局最高 10，1 分 |
-| 00:26 | Kimi 拖动魔方，从多个角度读取贴片 | 终态未复原，0 分 |
-| 00:39 | Astra 在魔方上执行一组连续点击 | 六面复原，1 分 |
+| 时间 | 游戏 | 模型 | Coding Harness | GUI 操作 | Harbor 结果 |
+|---|---|---|---|---|---|
+| 00:00 | 推箱子 | Kimi K3.1 Pro | Kimi Code | 按方向键把箱子推入目标格 | 进入第二关，1 分 |
+| 00:12 | ARCFIRE | Kimi K3.1 Pro | Kimi Code | 按住空格并点击，目标为 9 分 | 本局最高 10，1 分 |
+| 00:26 | 魔方 | Kimi K3.1 Pro | Kimi Code | 拖动魔方，查看不同面的贴片 | 终态未复原，0 分 |
+| 00:39 | 魔方 | GPT-6 Astra | Codex | 连续点击，执行转动序列 | 六面复原，1 分 |
 
 ### 完整录像与操作日志
 
