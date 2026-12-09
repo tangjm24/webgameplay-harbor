@@ -4,7 +4,20 @@
 
 ![模型经 GUI 操作离线游戏，独立 verifier 从游戏原生状态判分；下方为批量构建任务的流程](docs/media/overview.svg)
 
-## 看两局实际试玩
+## 58 秒看四局模型试玩
+
+[![推箱子、ARCFIRE 和两局魔方的实机画面，点击播放轨迹节选](docs/media/agent-rollouts.jpg)](docs/media/agent-rollouts.mp4)
+
+[播放 MP4](docs/media/agent-rollouts.mp4) · [剪辑片段、GUI 步骤与原生终态](docs/media/agent-rollouts.json)
+
+| 时间 | 模型的操作 | Harbor 结果 |
+|---|---|---|
+| 00:00 | Kimi 连续按方向键，把箱子推入目标格 | 进入第二关，1 分 |
+| 00:12 | Kimi 在 ARCFIRE 中按键和点击，尝试达到 9 分 | 本局最高 10，1 分 |
+| 00:26 | Kimi 拖动魔方，从多个角度读取贴片 | 终态未复原，0 分 |
+| 00:39 | Astra 在魔方上执行一组连续点击 | 六面复原，1 分 |
+
+### 完整录像与操作日志
 
 | 任务 | 模型与 Harness | 这一局发生了什么 | 录像与证据 |
 |---|---|---|---|
@@ -45,6 +58,12 @@ harbor run -p . -e modal -a game_agent:CodexGame -m gpt-6-astra --agent-timeout-
 ```
 
 可将模型名替换为当前账号可用的多模态模型。每次运行的录像、动作与奖励保存在 `jobs/` 下。
+
+## 收集了哪些游戏？
+
+[![Y8 游戏图片墙，点击查看全部 216 款游戏](docs/media/game-wall.jpg)](docs/gallery/README.md)
+
+首页展示 30 款已确认离线可玩的游戏。[完整图册](docs/gallery/README.md)收录 **216 款**，包括动作效果尚未确认、停在菜单或遇到阻挡提示的样本。每张图都取自该游戏的离线浏览器记录，游戏名链接到 Y8 原页。[机器可读清单](docs/gallery/catalog.json)
 
 ## 如何扩展到更多游戏
 

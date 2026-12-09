@@ -1,0 +1,149 @@
+[
+  {
+    "game": "Sokoban",
+    "model": "Kimi K3.1 Pro",
+    "harness": "Kimi Code",
+    "trial": "sokoban__xgXkwPb",
+    "goal": "把箱子推到目标格",
+    "reward": 1,
+    "state": {
+      "levelId": 2,
+      "targets": 3,
+      "occupied": 0
+    },
+    "video_start_s": 0.0,
+    "segments": [
+      {
+        "step": 3,
+        "action": "按键并释放   ArrowDown",
+        "review_start_s": 9.0,
+        "duration_s": 3.8
+      },
+      {
+        "step": 6,
+        "action": "按键并释放   ArrowRight",
+        "review_start_s": 27.12,
+        "duration_s": 3.8
+      },
+      {
+        "step": 10,
+        "action": "按键并释放   ArrowDown",
+        "review_start_s": 46.72,
+        "duration_s": 4.5
+      }
+    ]
+  },
+  {
+    "game": "ARCFIRE",
+    "model": "Kimi K3.1 Pro",
+    "harness": "Kimi Code",
+    "trial": "arcfire-17__gnrepyD",
+    "goal": "本局得分达到 9",
+    "reward": 1,
+    "state": {
+      "game": "arcfire",
+      "seed": 17,
+      "phase": "inGame",
+      "played": true,
+      "peak": 10
+    },
+    "video_start_s": 12.1,
+    "segments": [
+      {
+        "step": 4,
+        "action": "按住按键   Space",
+        "review_start_s": 17.6,
+        "duration_s": 4
+      },
+      {
+        "step": 11,
+        "action": "按住按键   Space",
+        "review_start_s": 65.8,
+        "duration_s": 4
+      },
+      {
+        "step": 19,
+        "action": "左键点击  (550, 420)    ·    按住 500 ms",
+        "review_start_s": 153.0,
+        "duration_s": 6
+      }
+    ]
+  },
+  {
+    "game": "Rubik’s Cube 3D",
+    "model": "Kimi K3.1 Pro",
+    "harness": "Kimi Code",
+    "trial": "webgameplay-harbor__5YdVDi6",
+    "goal": "复原三阶魔方",
+    "reward": 0,
+    "state": {
+      "phase": 1,
+      "seconds": 1116.5069580078125,
+      "solved": 0,
+      "faces": {}
+    },
+    "video_start_s": 26.1,
+    "segments": [
+      {
+        "step": 5,
+        "action": "左键拖动  (850, 400) → (300, 400)    ·    600 ms",
+        "review_start_s": 96.68,
+        "duration_s": 4
+      },
+      {
+        "step": 9,
+        "action": "左键拖动  (850, 650) → (850, 200)    ·    600 ms",
+        "review_start_s": 130.76,
+        "duration_s": 4
+      },
+      {
+        "step": 11,
+        "action": "左键拖动  (850, 100) → (850, 800)    ·    700 ms",
+        "review_start_s": 147.24,
+        "duration_s": 5
+      }
+    ]
+  },
+  {
+    "game": "Rubik’s Cube 3D",
+    "model": "GPT-6 Astra",
+    "harness": "Codex",
+    "trial": "webgameplay-harbor__ctRHBL2",
+    "goal": "复原三阶魔方",
+    "reward": 1,
+    "state": {
+      "phase": 2,
+      "seconds": 807.0318603515625,
+      "solved": 1,
+      "faces": {
+        "forward": 9,
+        "back": 9,
+        "left": 9,
+        "right": 9,
+        "up": 9,
+        "down": 9
+      }
+    },
+    "video_start_s": 39.1,
+    "segments": [
+      {
+        "step": 16,
+        "action": "左键拖动  (850, 720) → (850, 120)    ·    1200 ms",
+        "review_start_s": 95.64,
+        "duration_s": 4
+      },
+      {
+        "step": 32,
+        "action": "连续左击 12 次    ·    圆圈旁的编号表示点击顺序",
+        "review_start_s": 206.96,
+        "duration_s": 5
+      },
+      {
+        "step": 36,
+        "action": "连续左击 12 次    ·    圆圈旁的编号表示点击顺序",
+        "review_start_s": 267.92,
+        "duration_s": 10
+      }
+    ]
+  }
+]

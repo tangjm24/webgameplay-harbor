@@ -1,0 +1,1946 @@
+[
+  {
+    "id": "animal_jigsaw_puzzle",
+    "title": "Animal Jigsaw Puzzle",
+    "url": "https://www.y8.com/games/animal_jigsaw_puzzle",
+    "category": "Kids and Educational Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "arrow_out",
+    "title": "Arrow Out",
+    "url": "https://www.y8.com/games/arrow_out",
+    "category": "Puzzle & Thinking Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "baby_cathy_ep45_bento_box",
+    "title": "Baby Cathy Ep45: Bento Box",
+    "url": "https://www.y8.com/games/baby_cathy_ep45_bento_box",
+    "category": "Girls & Lifestyle Games",
+    "status": "visible_block",
+    "frame": "choice-7.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "baby_cathy_ep46_shrinky_dink",
+    "title": "Baby Cathy Ep46: Shrinky Dink",
+    "url": "https://www.y8.com/games/baby_cathy_ep46_shrinky_dink",
+    "category": "Girls & Lifestyle Games",
+    "status": "visible_block",
+    "frame": "choice-7.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "baby_cathy_ep47_pretty_drinks",
+    "title": "Baby Cathy Ep47: Pretty Drinks",
+    "url": "https://www.y8.com/games/baby_cathy_ep47_pretty_drinks",
+    "category": "Girls & Lifestyle Games",
+    "status": "visible_block",
+    "frame": "choice-7.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "baby_cathy_ep48_doll_house",
+    "title": "Baby Cathy Ep48: Doll House",
+    "url": "https://www.y8.com/games/baby_cathy_ep48_doll_house",
+    "category": "Girls & Lifestyle Games",
+    "status": "visible_block",
+    "frame": "choice-7.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "baby_cathy_ep49_1st_flight",
+    "title": "Baby Cathy Ep49: 1st Flight",
+    "url": "https://www.y8.com/games/baby_cathy_ep49_1st_flight",
+    "category": "Girls & Lifestyle Games",
+    "status": "visible_block",
+    "frame": "choice-7.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "baby_cathy_ep50_space_adventure",
+    "title": "Baby Cathy Ep50: Space Adventure",
+    "url": "https://www.y8.com/games/baby_cathy_ep50_space_adventure",
+    "category": "Girls & Lifestyle Games",
+    "status": "visible_block",
+    "frame": "choice-7.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "baby_cathy_ep_51_aquarium_keeper",
+    "title": "Baby Cathy Ep51: Aquarium Keeper",
+    "url": "https://www.y8.com/games/baby_cathy_ep_51_aquarium_keeper",
+    "category": "Girls & Lifestyle Games",
+    "status": "visible_block",
+    "frame": "choice-0.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "baby_cathy_ep52_crown_maker",
+    "title": "Baby Cathy Ep52: Crown Maker",
+    "url": "https://www.y8.com/games/baby_cathy_ep52_crown_maker",
+    "category": "Girls & Lifestyle Games",
+    "status": "visible_block",
+    "frame": "choice-7.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "ball_connect_puzzle",
+    "title": "Ball Connect Puzzle",
+    "url": "https://www.y8.com/games/ball_connect_puzzle",
+    "category": "Puzzle & Thinking Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "ball_rise",
+    "title": "Ball Rise",
+    "url": "https://www.y8.com/games/ball_rise",
+    "category": "Skill & Precision Games",
+    "status": "action_not_confirmed",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "ball_rush_3d",
+    "title": "Ball Rush 3D",
+    "url": "https://www.y8.com/games/ball_rush_3d",
+    "category": "Skill & Precision Games",
+    "status": "action_not_confirmed",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "basketball_target_master",
+    "title": "Basketball Target Master",
+    "url": "https://www.y8.com/games/basketball_target_master",
+    "category": "Arcade and Classic Games",
+    "status": "action_not_confirmed",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "battle_ball_kickout_3d",
+    "title": "Battle Ball Kickout 3D",
+    "url": "https://www.y8.com/games/battle_ball_kickout_3d",
+    "category": "Sports Games",
+    "status": "action_not_confirmed",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "black_hole_eats",
+    "title": "Black Hole Eats",
+    "url": "https://www.y8.com/games/black_hole_eats",
+    "category": "Skill & Precision Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "block_buster_webgl",
+    "title": "Block Buster",
+    "url": "https://www.y8.com/games/block_buster_webgl",
+    "category": "Puzzle & Thinking Games",
+    "status": "startup_or_menu_budget",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "block_link_puzzle_3d",
+    "title": "Block Link Puzzle 3D",
+    "url": "https://www.y8.com/games/block_link_puzzle_3d",
+    "category": "Puzzle & Thinking Games",
+    "status": "action_not_confirmed",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "block_run_webgl",
+    "title": "Block Run",
+    "url": "https://www.y8.com/games/block_run_webgl",
+    "category": "Puzzle & Thinking Games",
+    "status": "action_not_confirmed",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "block_sort",
+    "title": "Block Sort",
+    "url": "https://www.y8.com/games/block_sort",
+    "category": "Puzzle & Thinking Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": true
+  },
+  {
+    "id": "blonde_sofia_cosmic_idol_maker",
+    "title": "Blonde Sofia: Cosmic Idol Maker",
+    "url": "https://www.y8.com/games/blonde_sofia_cosmic_idol_maker",
+    "category": "Girls & Lifestyle Games",
+    "status": "visible_block",
+    "frame": "choice-7.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "blonde_sofia_deep_clean_house",
+    "title": "Blonde Sofia: Deep Clean House",
+    "url": "https://www.y8.com/games/blonde_sofia_deep_clean_house",
+    "category": "Girls & Lifestyle Games",
+    "status": "visible_block",
+    "frame": "choice-0.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "blonde_sofia_detective",
+    "title": "Blonde Sofia: Detective",
+    "url": "https://www.y8.com/games/blonde_sofia_detective",
+    "category": "Girls & Lifestyle Games",
+    "status": "visible_block",
+    "frame": "choice-0.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "blonde_sofia_friendship_bracelet",
+    "title": "Blonde Sofia: Friendship Bracelet",
+    "url": "https://www.y8.com/games/blonde_sofia_friendship_bracelet",
+    "category": "Girls & Lifestyle Games",
+    "status": "visible_block",
+    "frame": "choice-7.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "blonde_sofia_goth_makeover",
+    "title": "Blonde Sofia: Goth Makeover",
+    "url": "https://www.y8.com/games/blonde_sofia_goth_makeover",
+    "category": "Girls & Lifestyle Games",
+    "status": "visible_block",
+    "frame": "choice-0.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "blonde_sofia_holiday_accident",
+    "title": "Blonde Sofia: Holiday Accident",
+    "url": "https://www.y8.com/games/blonde_sofia_holiday_accident",
+    "category": "Girls & Lifestyle Games",
+    "status": "visible_block",
+    "frame": "choice-0.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "blonde_sofia_lab_ice_cream",
+    "title": "Blonde Sofia: Lab Ice Cream",
+    "url": "https://www.y8.com/games/blonde_sofia_lab_ice_cream",
+    "category": "Girls & Lifestyle Games",
+    "status": "visible_block",
+    "frame": "choice-1.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "blonde_sofia_mozaic_maker",
+    "title": "Blonde Sofia: Mozaic Maker",
+    "url": "https://www.y8.com/games/blonde_sofia_mozaic_maker",
+    "category": "Girls & Lifestyle Games",
+    "status": "visible_block",
+    "frame": "choice-0.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "blonde_sofia_part_time_job",
+    "title": "Blonde Sofia: Part Time Job",
+    "url": "https://www.y8.com/games/blonde_sofia_part_time_job",
+    "category": "Girls & Lifestyle Games",
+    "status": "visible_block",
+    "frame": "choice-0.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "blonde_sofia_style_fusion",
+    "title": "Blonde Sofia: Style Fusion",
+    "url": "https://www.y8.com/games/blonde_sofia_style_fusion",
+    "category": "Girls & Lifestyle Games",
+    "status": "visible_block",
+    "frame": "choice-0.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "blonde_sofia_sweet_macaron",
+    "title": "Blonde Sofia: Sweet Macaron",
+    "url": "https://www.y8.com/games/blonde_sofia_sweet_macaron",
+    "category": "Girls & Lifestyle Games",
+    "status": "visible_block",
+    "frame": "choice-0.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "blonde_sofia_underwater",
+    "title": "Blonde Sofia: Underwater",
+    "url": "https://www.y8.com/games/blonde_sofia_underwater",
+    "category": "Girls & Lifestyle Games",
+    "status": "visible_block",
+    "frame": "choice-0.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "blonde_sofia_zen_bonsai",
+    "title": "Blonde Sofia: Zen Bonsai",
+    "url": "https://www.y8.com/games/blonde_sofia_zen_bonsai",
+    "category": "Girls & Lifestyle Games",
+    "status": "visible_block",
+    "frame": "choice-0.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "blonde_sofia_zodiac_game",
+    "title": "Blonde Sofia: Zodiac Game",
+    "url": "https://www.y8.com/games/blonde_sofia_zodiac_game",
+    "category": "Girls & Lifestyle Games",
+    "status": "visible_block",
+    "frame": "choice-1.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "bubble_challenge_pop_battle",
+    "title": "Bubble Challenge Pop Battle",
+    "url": "https://www.y8.com/games/bubble_challenge_pop_battle",
+    "category": "Puzzle & Thinking Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "bubble_shoot_merge_box_2048",
+    "title": "Bubble Shoot Merge Box 2048",
+    "url": "https://www.y8.com/games/bubble_shoot_merge_box_2048",
+    "category": "Puzzle & Thinking Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "build_balance_webgl",
+    "title": "Build Balance",
+    "url": "https://www.y8.com/games/build_balance_webgl",
+    "category": "Skill & Precision Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "build_up_3d",
+    "title": "Build Up 3D",
+    "url": "https://www.y8.com/games/build_up_3d",
+    "category": "Skill & Precision Games",
+    "status": "action_not_confirmed",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "candy_pipes_puzzle",
+    "title": "Candy Pipes Puzzle",
+    "url": "https://www.y8.com/games/candy_pipes_puzzle",
+    "category": "Puzzle & Thinking Games",
+    "status": "action_not_confirmed",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "cannon_shot_3d",
+    "title": "Cannon Shot 3D",
+    "url": "https://www.y8.com/games/cannon_shot_3d",
+    "category": "Shooting Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "car_draw_webgl",
+    "title": "Car Draw",
+    "url": "https://www.y8.com/games/car_draw_webgl",
+    "category": "Skill & Precision Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": true
+  },
+  {
+    "id": "car_push_driving",
+    "title": "Car Push Driving",
+    "url": "https://www.y8.com/games/car_push_driving",
+    "category": "Skill & Precision Games",
+    "status": "no_gui_action",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "car_racing_drift_3d",
+    "title": "Car Racing Drift 3D",
+    "url": "https://www.y8.com/games/car_racing_drift_3d",
+    "category": "Driving & Racing Games",
+    "status": "action_not_confirmed",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "castle_story_webgl",
+    "title": "Castle Story",
+    "url": "https://www.y8.com/games/castle_story_webgl",
+    "category": "Puzzle & Thinking Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "chrono_x_adventure_of_cyber",
+    "title": "Chrono X Adventure Of Cyber",
+    "url": "https://www.y8.com/games/chrono_x_adventure_of_cyber",
+    "category": "Action and Fighting Games",
+    "status": "startup_or_menu_budget",
+    "frame": "choice-7.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "circle_jump_html5",
+    "title": "Circle Jump",
+    "url": "https://www.y8.com/games/circle_jump_html5",
+    "category": "Skill & Precision Games",
+    "status": "action_not_confirmed",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "circle_run_webgl",
+    "title": "Circle Run",
+    "url": "https://www.y8.com/games/circle_run_webgl",
+    "category": "Skill & Precision Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "circle_shooter_3d",
+    "title": "Circle Shooter 3d",
+    "url": "https://www.y8.com/games/circle_shooter_3d",
+    "category": "Skill & Precision Games",
+    "status": "action_not_confirmed",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "coffee_sort_puzzle",
+    "title": "Coffee Sort Puzzle",
+    "url": "https://www.y8.com/games/coffee_sort_puzzle",
+    "category": "Puzzle & Thinking Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "color_ball_sort",
+    "title": "Color Ball Sort",
+    "url": "https://www.y8.com/games/color_ball_sort",
+    "category": "Puzzle & Thinking Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": true
+  },
+  {
+    "id": "color_block_away",
+    "title": "Color Block Away",
+    "url": "https://www.y8.com/games/color_block_away",
+    "category": "Puzzle & Thinking Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": true
+  },
+  {
+    "id": "color_block_jam_3d",
+    "title": "Color Block Jam 3D",
+    "url": "https://www.y8.com/games/color_block_jam_3d",
+    "category": "Puzzle & Thinking Games",
+    "status": "no_gui_action",
+    "frame": "choice-3.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "color_bounce_webgl",
+    "title": "Color Bounce",
+    "url": "https://www.y8.com/games/color_bounce_webgl",
+    "category": "Skill & Precision Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "color_dot_link_brain_puzzle",
+    "title": "Color Dot Link Brain Puzzle",
+    "url": "https://www.y8.com/games/color_dot_link_brain_puzzle",
+    "category": "Puzzle & Thinking Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "color_hyper_battle_3d",
+    "title": "Color Hyper Battle 3D",
+    "url": "https://www.y8.com/games/color_hyper_battle_3d",
+    "category": "Skill & Precision Games",
+    "status": "action_not_confirmed",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "color_jump_webgl",
+    "title": "Color Jump",
+    "url": "https://www.y8.com/games/color_jump_webgl",
+    "category": "Skill & Precision Games",
+    "status": "action_not_confirmed",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "color_orbit",
+    "title": "Color Orbit",
+    "url": "https://www.y8.com/games/color_orbit",
+    "category": "Skill & Precision Games",
+    "status": "no_gui_action",
+    "frame": "choice-0.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "color_road_webgl",
+    "title": "Color Road",
+    "url": "https://www.y8.com/games/color_road_webgl",
+    "category": "Skill & Precision Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "color_rush_runner",
+    "title": "Color Rush Runner",
+    "url": "https://www.y8.com/games/color_rush_runner",
+    "category": "Skill & Precision Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "color_shooter",
+    "title": "Color Shooter",
+    "url": "https://www.y8.com/games/color_shooter",
+    "category": "Skill & Precision Games",
+    "status": "action_not_confirmed",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "color_war_rainbow",
+    "title": "Color War Rainbow",
+    "url": "https://www.y8.com/games/color_war_rainbow",
+    "category": "Skill & Precision Games",
+    "status": "action_not_confirmed",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "crazy_long_runner_3d",
+    "title": "Crazy Long Runner 3D",
+    "url": "https://www.y8.com/games/crazy_long_runner_3d",
+    "category": "Skill & Precision Games",
+    "status": "no_gui_action",
+    "frame": "choice-2.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "criminal_escape_the_cops_3d",
+    "title": "Criminal Escape the Cops 3D",
+    "url": "https://www.y8.com/games/criminal_escape_the_cops_3d",
+    "category": "Skill & Precision Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "crowd_hunt_3d",
+    "title": "Crowd Hunt 3D",
+    "url": "https://www.y8.com/games/crowd_hunt_3d",
+    "category": "Skill & Precision Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "cube_dash",
+    "title": "Cube Dash",
+    "url": "https://www.y8.com/games/cube_dash",
+    "category": "Skill & Precision Games",
+    "status": "action_not_confirmed",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "cube_run",
+    "title": "Cube Run",
+    "url": "https://www.y8.com/games/cube_run",
+    "category": "Skill & Precision Games",
+    "status": "action_not_confirmed",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "cut_tower_3d",
+    "title": "Cut Tower 3D",
+    "url": "https://www.y8.com/games/cut_tower_3d",
+    "category": "Skill & Precision Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "dancing_tap",
+    "title": "Dancing Tap",
+    "url": "https://www.y8.com/games/dancing_tap",
+    "category": "Skill & Precision Games",
+    "status": "action_not_confirmed",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "diary_maggie_christmas",
+    "title": "Diary Maggie: Christmas",
+    "url": "https://www.y8.com/games/diary_maggie_christmas",
+    "category": "Girls & Lifestyle Games",
+    "status": "visible_block",
+    "frame": "choice-7.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "diary_maggie_friend_makeover",
+    "title": "Diary Maggie: Friend Makeover",
+    "url": "https://www.y8.com/games/diary_maggie_friend_makeover",
+    "category": "Girls & Lifestyle Games",
+    "status": "visible_block",
+    "frame": "choice-7.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "diary_maggie_graphic_tee",
+    "title": "Diary Maggie: Graphic Tee",
+    "url": "https://www.y8.com/games/diary_maggie_graphic_tee",
+    "category": "Girls & Lifestyle Games",
+    "status": "visible_block",
+    "frame": "choice-7.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "diary_maggie_halloween",
+    "title": "Diary Maggie: Halloween",
+    "url": "https://www.y8.com/games/diary_maggie_halloween",
+    "category": "Girls & Lifestyle Games",
+    "status": "visible_block",
+    "frame": "choice-7.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "diary_maggie_ice_cream_waffle",
+    "title": "Diary Maggie: Ice Cream Waffle",
+    "url": "https://www.y8.com/games/diary_maggie_ice_cream_waffle",
+    "category": "Girls & Lifestyle Games",
+    "status": "visible_block",
+    "frame": "choice-7.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "diary_maggie_nature_spirit",
+    "title": "Diary Maggie: Nature Spirit",
+    "url": "https://www.y8.com/games/diary_maggie_nature_spirit",
+    "category": "Girls & Lifestyle Games",
+    "status": "visible_block",
+    "frame": "choice-7.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "diary_maggie_smoothie_craze",
+    "title": "Diary Maggie: Smoothie Craze",
+    "url": "https://www.y8.com/games/diary_maggie_smoothie_craze",
+    "category": "Girls & Lifestyle Games",
+    "status": "visible_block",
+    "frame": "choice-0.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "diary_maggie_summer_holiday",
+    "title": "Diary Maggie: Summer Holiday",
+    "url": "https://www.y8.com/games/diary_maggie_summer_holiday",
+    "category": "Girls & Lifestyle Games",
+    "status": "visible_block",
+    "frame": "choice-0.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "diary_maggie_thanksgiving",
+    "title": "Diary Maggie: Thanksgiving",
+    "url": "https://www.y8.com/games/diary_maggie_thanksgiving",
+    "category": "Girls & Lifestyle Games",
+    "status": "visible_block",
+    "frame": "choice-0.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "diary_maggie_time_travel",
+    "title": "Diary Maggie: Time Travel",
+    "url": "https://www.y8.com/games/diary_maggie_time_travel",
+    "category": "Girls & Lifestyle Games",
+    "status": "visible_block",
+    "frame": "choice-0.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "dig_in_dozer",
+    "title": "Dig In Dozer",
+    "url": "https://www.y8.com/games/dig_in_dozer",
+    "category": "Management & Simulation Games",
+    "status": "no_gui_action",
+    "frame": "choice-7.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "digit_shooter_webgl",
+    "title": "Digit Shooter",
+    "url": "https://www.y8.com/games/digit_shooter_webgl",
+    "category": "Shooting Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "dot_connect_puzzle",
+    "title": "Dot Connect Puzzle",
+    "url": "https://www.y8.com/games/dot_connect_puzzle",
+    "category": "Puzzle & Thinking Games",
+    "status": "action_not_confirmed",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "double_roll_webgl",
+    "title": "Double Roll",
+    "url": "https://www.y8.com/games/double_roll_webgl",
+    "category": "Skill & Precision Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "draw_cube",
+    "title": "Draw Cube",
+    "url": "https://www.y8.com/games/draw_cube",
+    "category": "Skill & Precision Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "draw_logic_puzzle",
+    "title": "Draw Logic Puzzle",
+    "url": "https://www.y8.com/games/draw_logic_puzzle",
+    "category": "Puzzle & Thinking Games",
+    "status": "action_not_confirmed",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "dunk_smash",
+    "title": "Dunk Smash",
+    "url": "https://www.y8.com/games/dunk_smash",
+    "category": "Sports Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "fashion_stories_lady_in_red",
+    "title": "Fashion Stories: Lady in Red",
+    "url": "https://www.y8.com/games/fashion_stories_lady_in_red",
+    "category": "Girls & Lifestyle Games",
+    "status": "startup_or_menu_budget",
+    "frame": "choice-7.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "fast_food_universe_webgl",
+    "title": "Fast Food Universe",
+    "url": "https://www.y8.com/games/fast_food_universe_webgl",
+    "category": "Management & Simulation Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "fire_it_up_webgl",
+    "title": "Fire It Up",
+    "url": "https://www.y8.com/games/fire_it_up_webgl",
+    "category": "Shooting Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "fire_target_shooter",
+    "title": "Fire Target Shooter",
+    "url": "https://www.y8.com/games/fire_target_shooter",
+    "category": "Skill & Precision Games",
+    "status": "action_not_confirmed",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "flappy_shooter_webgl",
+    "title": "Flappy Shooter",
+    "url": "https://www.y8.com/games/flappy_shooter_webgl",
+    "category": "Skill & Precision Games",
+    "status": "action_not_confirmed",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "fruit_blender",
+    "title": "Fruit Blender",
+    "url": "https://www.y8.com/games/fruit_blender",
+    "category": "Puzzle & Thinking Games",
+    "status": "action_not_confirmed",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "fruit_slice_3d",
+    "title": "Fruit Slice 3D",
+    "url": "https://www.y8.com/games/fruit_slice_3d",
+    "category": "Skill & Precision Games",
+    "status": "action_not_confirmed",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "fruit_slice_blender",
+    "title": "Fruit Slice Blender",
+    "url": "https://www.y8.com/games/fruit_slice_blender",
+    "category": "Skill & Precision Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "furious_ride_webgl",
+    "title": "Furious Ride",
+    "url": "https://www.y8.com/games/furious_ride_webgl",
+    "category": "Shooting Games",
+    "status": "action_not_confirmed",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "gear_up_master",
+    "title": "Gear Up Master",
+    "url": "https://www.y8.com/games/gear_up_master",
+    "category": "Puzzle & Thinking Games",
+    "status": "startup_or_menu_budget",
+    "frame": "choice-7.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "grass_cutter_3d",
+    "title": "Grass Cutter 3D",
+    "url": "https://www.y8.com/games/grass_cutter_3d",
+    "category": "Puzzle & Thinking Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "gun_jet_runner",
+    "title": "Gun Jet Runner",
+    "url": "https://www.y8.com/games/gun_jet_runner",
+    "category": "Shooting Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "halloween_style_fit",
+    "title": "Halloween Style Fit",
+    "url": "https://www.y8.com/games/halloween_style_fit",
+    "category": "Girls & Lifestyle Games",
+    "status": "startup_or_menu_budget",
+    "frame": "choice-7.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "happy_farm_webgl",
+    "title": "Happy Farm",
+    "url": "https://www.y8.com/games/happy_farm_webgl",
+    "category": "Management & Simulation Games",
+    "status": "unconfirmed_screen",
+    "frame": "choice-7.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "happy_farm_crush_saga",
+    "title": "Happy Farm Crush Saga",
+    "url": "https://www.y8.com/games/happy_farm_crush_saga",
+    "category": "Puzzle & Thinking Games",
+    "status": "startup_or_menu_budget",
+    "frame": "choice-7.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "helix_ring_webgl",
+    "title": "Helix Ring",
+    "url": "https://www.y8.com/games/helix_ring_webgl",
+    "category": "Skill & Precision Games",
+    "status": "action_not_confirmed",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "hero_tower_clash",
+    "title": "Hero Tower Clash",
+    "url": "https://www.y8.com/games/hero_tower_clash",
+    "category": "Puzzle & Thinking Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": true
+  },
+  {
+    "id": "hexa_puzzle_match",
+    "title": "Hexa Puzzle Match",
+    "url": "https://www.y8.com/games/hexa_puzzle_match",
+    "category": "Puzzle & Thinking Games",
+    "status": "startup_or_menu_budget",
+    "frame": "choice-7.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "hiding_master_webgl",
+    "title": "Hiding Master",
+    "url": "https://www.y8.com/games/hiding_master_webgl",
+    "category": "Skill & Precision Games",
+    "status": "action_not_confirmed",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "inspector_cat",
+    "title": "Inspector Cat",
+    "url": "https://www.y8.com/games/inspector_cat",
+    "category": "Skill & Precision Games",
+    "status": "action_not_confirmed",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "interstellar_legends",
+    "title": "Interstellar Legends",
+    "url": "https://www.y8.com/games/interstellar_legends",
+    "category": "Adventure and RPG Games",
+    "status": "unconfirmed_screen",
+    "frame": "choice-0.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "jelly_shift",
+    "title": "Jelly Shift",
+    "url": "https://www.y8.com/games/jelly_shift",
+    "category": "Skill & Precision Games",
+    "status": "action_not_confirmed",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "jewels_kingdom",
+    "title": "Jewels Kingdom",
+    "url": "https://www.y8.com/games/jewels_kingdom",
+    "category": "Arcade and Classic Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "jump_smash_3d",
+    "title": "Jump Smash 3D",
+    "url": "https://www.y8.com/games/jump_smash_3d",
+    "category": "Skill & Precision Games",
+    "status": "action_not_confirmed",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "jump_stack_3d",
+    "title": "Jump Stack 3D",
+    "url": "https://www.y8.com/games/jump_stack_3d",
+    "category": "Skill & Precision Games",
+    "status": "no_gui_action",
+    "frame": "choice-1.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "kiddo_twin_style",
+    "title": "Kiddo Twin Style",
+    "url": "https://www.y8.com/games/kiddo_twin_style",
+    "category": "Girls & Lifestyle Games",
+    "status": "visible_block",
+    "frame": "choice-0.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "lexi_cozy_cafe",
+    "title": "Lexi Cozy Cafe",
+    "url": "https://www.y8.com/games/lexi_cozy_cafe",
+    "category": "Girls & Lifestyle Games",
+    "status": "startup_or_menu_budget",
+    "frame": "choice-7.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "lexi_desert_glow",
+    "title": "Lexi Desert Glow",
+    "url": "https://www.y8.com/games/lexi_desert_glow",
+    "category": "Girls & Lifestyle Games",
+    "status": "startup_or_menu_budget",
+    "frame": "choice-7.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "lexi_s_urban_story",
+    "title": "Lexi's Urban Story",
+    "url": "https://www.y8.com/games/lexi_s_urban_story",
+    "category": "Girls & Lifestyle Games",
+    "status": "startup_or_menu_budget",
+    "frame": "choice-7.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "magic_water_sort_puzzle",
+    "title": "Magic Water Sort Puzzle",
+    "url": "https://www.y8.com/games/magic_water_sort_puzzle",
+    "category": "Puzzle & Thinking Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "maria_s_christmas_party_dressup",
+    "title": "Maria's Christmas Party Dressup",
+    "url": "https://www.y8.com/games/maria_s_christmas_party_dressup",
+    "category": "Girls & Lifestyle Games",
+    "status": "startup_or_menu_budget",
+    "frame": "choice-7.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "maria_s_gothic_seasons_dress_up",
+    "title": "Maria's Gothic Seasons Dress Up",
+    "url": "https://www.y8.com/games/maria_s_gothic_seasons_dress_up",
+    "category": "Girls & Lifestyle Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "maria_s_magical_seasons_dress_up",
+    "title": "Maria's Magical Seasons Dress Up",
+    "url": "https://www.y8.com/games/maria_s_magical_seasons_dress_up",
+    "category": "Girls & Lifestyle Games",
+    "status": "startup_or_menu_budget",
+    "frame": "choice-7.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "maria_s_vacation_seasons_dress_up",
+    "title": "Maria's Vacation Seasons Dress Up",
+    "url": "https://www.y8.com/games/maria_s_vacation_seasons_dress_up",
+    "category": "Girls & Lifestyle Games",
+    "status": "startup_or_menu_budget",
+    "frame": "choice-7.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "maze_turn",
+    "title": "Maze Turn",
+    "url": "https://www.y8.com/games/maze_turn",
+    "category": "Skill & Precision Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "mix_up_webgl",
+    "title": "Mix Up",
+    "url": "https://www.y8.com/games/mix_up_webgl",
+    "category": "Puzzle & Thinking Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "monopoly_webgl",
+    "title": "Monopoly",
+    "url": "https://www.y8.com/games/monopoly_webgl",
+    "category": "Arcade and Classic Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "moto_flip_race",
+    "title": "Moto Flip Race",
+    "url": "https://www.y8.com/games/moto_flip_race",
+    "category": "Driving & Racing Games",
+    "status": "action_not_confirmed",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "neon_jump_webgl",
+    "title": "Neon Jump",
+    "url": "https://www.y8.com/games/neon_jump_webgl",
+    "category": "Skill & Precision Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "neon_rush_3d",
+    "title": "Neon Rush 3D",
+    "url": "https://www.y8.com/games/neon_rush_3d",
+    "category": "Skill & Precision Games",
+    "status": "no_gui_action",
+    "frame": "choice-1.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "ninja_shadow_kunai",
+    "title": "Ninja Shadow Kunai",
+    "url": "https://www.y8.com/games/ninja_shadow_kunai",
+    "category": "Skill & Precision Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "number_cube_shooter",
+    "title": "Number Cube Shooter",
+    "url": "https://www.y8.com/games/number_cube_shooter",
+    "category": "Shooting Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "paint_swipe_3d",
+    "title": "Paint Swipe 3D",
+    "url": "https://www.y8.com/games/paint_swipe_3d",
+    "category": "Skill & Precision Games",
+    "status": "action_not_confirmed",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "perfect_match_puzzle_3d",
+    "title": "Perfect Match Puzzle 3d",
+    "url": "https://www.y8.com/games/perfect_match_puzzle_3d",
+    "category": "Puzzle & Thinking Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "perfect_roll_slide_puzzle",
+    "title": "Perfect Roll Slide Puzzle",
+    "url": "https://www.y8.com/games/perfect_roll_slide_puzzle",
+    "category": "Puzzle & Thinking Games",
+    "status": "action_not_confirmed",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "perfect_shot_webgl",
+    "title": "Perfect Shot",
+    "url": "https://www.y8.com/games/perfect_shot_webgl",
+    "category": "Shooting Games",
+    "status": "action_not_confirmed",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "piano_tiles_beat",
+    "title": "Piano Tiles Beat",
+    "url": "https://www.y8.com/games/piano_tiles_beat",
+    "category": "Skill & Precision Games",
+    "status": "action_not_confirmed",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "pick_it_up_3d",
+    "title": "Pick It Up 3D",
+    "url": "https://www.y8.com/games/pick_it_up_3d",
+    "category": "Skill & Precision Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "piece_match_puzzle",
+    "title": "Piece Match Puzzle",
+    "url": "https://www.y8.com/games/piece_match_puzzle",
+    "category": "Puzzle & Thinking Games",
+    "status": "no_gui_action",
+    "frame": "choice-2.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "pin_spin_master_puzzle",
+    "title": "Pin Spin Master Puzzle",
+    "url": "https://www.y8.com/games/pin_spin_master_puzzle",
+    "category": "Skill & Precision Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "ping_pong_3d_webgl",
+    "title": "Ping Pong 3d",
+    "url": "https://www.y8.com/games/ping_pong_3d_webgl",
+    "category": "Sports Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "police_escape_3d",
+    "title": "Police Escape 3d",
+    "url": "https://www.y8.com/games/police_escape_3d",
+    "category": "Driving & Racing Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "poly_puzzle_master_3d",
+    "title": "Poly Puzzle Master 3D",
+    "url": "https://www.y8.com/games/poly_puzzle_master_3d",
+    "category": "Puzzle & Thinking Games",
+    "status": "unconfirmed_screen",
+    "frame": "choice-3.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "pull_the_ring_3d",
+    "title": "Pull the Ring 3D",
+    "url": "https://www.y8.com/games/pull_the_ring_3d",
+    "category": "Skill & Precision Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "puppy_match_html5",
+    "title": "Puppy Match",
+    "url": "https://www.y8.com/games/puppy_match_html5",
+    "category": "Puzzle & Thinking Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "puzzle_phrase",
+    "title": "Puzzle Phrase",
+    "url": "https://www.y8.com/games/puzzle_phrase",
+    "category": "Puzzle & Thinking Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "queen_rescue",
+    "title": "Queen Rescue",
+    "url": "https://www.y8.com/games/queen_rescue",
+    "category": "Puzzle & Thinking Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "roll_master_3d",
+    "title": "Roll Master 3D",
+    "url": "https://www.y8.com/games/roll_master_3d",
+    "category": "Skill & Precision Games",
+    "status": "action_not_confirmed",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "rolling_candy",
+    "title": "Rolling Candy",
+    "url": "https://www.y8.com/games/rolling_candy",
+    "category": "Skill & Precision Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "roxies_kitchen_chimichanga",
+    "title": "Roxie's Kitchen: Chimichanga",
+    "url": "https://www.y8.com/games/roxies_kitchen_chimichanga",
+    "category": "Girls & Lifestyle Games",
+    "status": "visible_block",
+    "frame": "choice-0.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "roxie_s_kitchen_croissant",
+    "title": "Roxie's Kitchen: Croissant",
+    "url": "https://www.y8.com/games/roxie_s_kitchen_croissant",
+    "category": "Girls & Lifestyle Games",
+    "status": "visible_block",
+    "frame": "choice-0.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "roxie_s_kitchen_dubai_chocolate",
+    "title": "Roxie's Kitchen: Dubai Chocolate",
+    "url": "https://www.y8.com/games/roxie_s_kitchen_dubai_chocolate",
+    "category": "Girls & Lifestyle Games",
+    "status": "visible_block",
+    "frame": "choice-0.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "roxie_s_kitchen_eggnog",
+    "title": "Roxie's Kitchen: Eggnog",
+    "url": "https://www.y8.com/games/roxie_s_kitchen_eggnog",
+    "category": "Girls & Lifestyle Games",
+    "status": "visible_block",
+    "frame": "choice-7.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "roxie_s_kitchen_korean_tacos",
+    "title": "Roxie's Kitchen: Korean Tacos",
+    "url": "https://www.y8.com/games/roxie_s_kitchen_korean_tacos",
+    "category": "Girls & Lifestyle Games",
+    "status": "visible_block",
+    "frame": "choice-0.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "roxie_s_kitchen_mochi_daifuku",
+    "title": "Roxie's Kitchen: Mochi Daifuku",
+    "url": "https://www.y8.com/games/roxie_s_kitchen_mochi_daifuku",
+    "category": "Girls & Lifestyle Games",
+    "status": "visible_block",
+    "frame": "choice-0.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "roxies_kitchen_rainbow_pudding",
+    "title": "Roxie's Kitchen: Rainbow Pudding",
+    "url": "https://www.y8.com/games/roxies_kitchen_rainbow_pudding",
+    "category": "Girls & Lifestyle Games",
+    "status": "visible_block",
+    "frame": "choice-0.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "roxies_kitchen_ramen_carbonara",
+    "title": "Roxie's Kitchen: Ramen Carbonara",
+    "url": "https://www.y8.com/games/roxies_kitchen_ramen_carbonara",
+    "category": "Girls & Lifestyle Games",
+    "status": "visible_block",
+    "frame": "choice-0.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "roxie_s_kitchen_sushi_pizza",
+    "title": "Roxie's Kitchen: Sushi Pizza",
+    "url": "https://www.y8.com/games/roxie_s_kitchen_sushi_pizza",
+    "category": "Girls & Lifestyle Games",
+    "status": "visible_block",
+    "frame": "choice-0.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "roxie_s_kitchen_truffle_bulgogi_burger",
+    "title": "Roxie's Kitchen: Truffle Bulgogi Burger",
+    "url": "https://www.y8.com/games/roxie_s_kitchen_truffle_bulgogi_burger",
+    "category": "Girls & Lifestyle Games",
+    "status": "visible_block",
+    "frame": "choice-0.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "run_clash",
+    "title": "Run & Clash",
+    "url": "https://www.y8.com/games/run_clash",
+    "category": "Skill & Precision Games",
+    "status": "action_not_confirmed",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "run_boss_3d",
+    "title": "Run Boss 3D",
+    "url": "https://www.y8.com/games/run_boss_3d",
+    "category": "Skill & Precision Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "sara_vet_life_ep_8_hamster",
+    "title": "Sara Vet Life Ep 8: Hamster",
+    "url": "https://www.y8.com/games/sara_vet_life_ep_8_hamster",
+    "category": "Girls & Lifestyle Games",
+    "status": "visible_block",
+    "frame": "choice-0.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "sara_vet_life_ep11_ferret",
+    "title": "Sara Vet Life Ep11: Ferret",
+    "url": "https://www.y8.com/games/sara_vet_life_ep11_ferret",
+    "category": "Girls & Lifestyle Games",
+    "status": "visible_block",
+    "frame": "choice-0.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "sara_vet_life_ep12_chameleon",
+    "title": "Sara Vet Life Ep12: Chameleon",
+    "url": "https://www.y8.com/games/sara_vet_life_ep12_chameleon",
+    "category": "Girls & Lifestyle Games",
+    "status": "visible_block",
+    "frame": "choice-0.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "sara_vet_life_ep14_owl",
+    "title": "Sara Vet Life Ep14: Owl",
+    "url": "https://www.y8.com/games/sara_vet_life_ep14_owl",
+    "category": "Girls & Lifestyle Games",
+    "status": "visible_block",
+    "frame": "choice-0.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "sara_vet_life_ep_1",
+    "title": "Sara Vet Life Ep1: Puppy",
+    "url": "https://www.y8.com/games/sara_vet_life_ep_1",
+    "category": "Girls & Lifestyle Games",
+    "status": "startup_or_menu_budget",
+    "frame": "choice-7.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "sara_vet_life_ep_2",
+    "title": "Sara Vet Life Ep2: Kitty",
+    "url": "https://www.y8.com/games/sara_vet_life_ep_2",
+    "category": "Girls & Lifestyle Games",
+    "status": "visible_block",
+    "frame": "choice-1.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "sara_vet_life_ep_3",
+    "title": "Sara Vet Life Ep3: Rabbit",
+    "url": "https://www.y8.com/games/sara_vet_life_ep_3",
+    "category": "Girls & Lifestyle Games",
+    "status": "no_gui_action",
+    "frame": "choice-0.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "sara_vet_life_ep_4_hedgehog",
+    "title": "Sara Vet Life Ep4: Hedgehog",
+    "url": "https://www.y8.com/games/sara_vet_life_ep_4_hedgehog",
+    "category": "Girls & Lifestyle Games",
+    "status": "startup_or_menu_budget",
+    "frame": "choice-7.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "sara_vet_life_ep_5_cockatiel",
+    "title": "Sara Vet Life Ep5: Cockatiel",
+    "url": "https://www.y8.com/games/sara_vet_life_ep_5_cockatiel",
+    "category": "Girls & Lifestyle Games",
+    "status": "visible_block",
+    "frame": "choice-0.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "sara_vet_life_ep6_snake",
+    "title": "Sara Vet Life Ep6: Snake",
+    "url": "https://www.y8.com/games/sara_vet_life_ep6_snake",
+    "category": "Girls & Lifestyle Games",
+    "status": "visible_block",
+    "frame": "choice-0.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "sara_vet_life_ep7_ducky",
+    "title": "Sara Vet Life Ep7: Ducky",
+    "url": "https://www.y8.com/games/sara_vet_life_ep7_ducky",
+    "category": "Girls & Lifestyle Games",
+    "status": "visible_block",
+    "frame": "choice-0.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "sara_vet_life_ep9_goldie",
+    "title": "Sara Vet Life Ep9: Goldie",
+    "url": "https://www.y8.com/games/sara_vet_life_ep9_goldie",
+    "category": "Girls & Lifestyle Games",
+    "status": "visible_block",
+    "frame": "choice-0.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "sara_vet_life_ep10_pony",
+    "title": "Sara Vet Life Ep:10 Pony",
+    "url": "https://www.y8.com/games/sara_vet_life_ep10_pony",
+    "category": "Girls & Lifestyle Games",
+    "status": "visible_block",
+    "frame": "choice-0.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "sara_vet_life_ep_13_goat",
+    "title": "Sara Vet Life Ep:13 Goat",
+    "url": "https://www.y8.com/games/sara_vet_life_ep_13_goat",
+    "category": "Girls & Lifestyle Games",
+    "status": "startup_or_menu_budget",
+    "frame": "choice-7.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "shape_fit_webgl",
+    "title": "Shape Fit",
+    "url": "https://www.y8.com/games/shape_fit_webgl",
+    "category": "Skill & Precision Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "shape_race_webgl",
+    "title": "Shape Race",
+    "url": "https://www.y8.com/games/shape_race_webgl",
+    "category": "Skill & Precision Games",
+    "status": "action_not_confirmed",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "sheep_escape_3d",
+    "title": "Sheep Escape 3D",
+    "url": "https://www.y8.com/games/sheep_escape_3d",
+    "category": "Skill & Precision Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "slap_battle",
+    "title": "Slap Battle",
+    "url": "https://www.y8.com/games/slap_battle",
+    "category": "Action and Fighting Games",
+    "status": "startup_or_menu_budget",
+    "frame": "choice-7.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "slice_it_up_webgl",
+    "title": "Slice It Up",
+    "url": "https://www.y8.com/games/slice_it_up_webgl",
+    "category": "Skill & Precision Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "slices",
+    "title": "Slices",
+    "url": "https://www.y8.com/games/slices",
+    "category": "Puzzle & Thinking Games",
+    "status": "action_not_confirmed",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "snake_color_dash",
+    "title": "Snake Color Dash",
+    "url": "https://www.y8.com/games/snake_color_dash",
+    "category": "Skill & Precision Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "snake_puzzle_3d",
+    "title": "Snake Puzzle 3D",
+    "url": "https://www.y8.com/games/snake_puzzle_3d",
+    "category": "Puzzle & Thinking Games",
+    "status": "action_not_confirmed",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "snake_rush_3d",
+    "title": "Snake Rush 3d",
+    "url": "https://www.y8.com/games/snake_rush_3d",
+    "category": "Skill & Precision Games",
+    "status": "action_not_confirmed",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "sniper_shot_3d",
+    "title": "Sniper Shot 3D",
+    "url": "https://www.y8.com/games/sniper_shot_3d",
+    "category": "Shooting Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "solitaire_hawaiian",
+    "title": "Solitaire Hawaiian",
+    "url": "https://www.y8.com/games/solitaire_hawaiian",
+    "category": "Arcade and Classic Games",
+    "status": "action_not_confirmed",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "spikes_webgl",
+    "title": "Spikes",
+    "url": "https://www.y8.com/games/spikes_webgl",
+    "category": "Skill & Precision Games",
+    "status": "action_not_confirmed",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "spiky_circle_webgl",
+    "title": "Spiky Circle",
+    "url": "https://www.y8.com/games/spiky_circle_webgl",
+    "category": "Skill & Precision Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "spin_shot_master",
+    "title": "Spin Shot Master",
+    "url": "https://www.y8.com/games/spin_shot_master",
+    "category": "Skill & Precision Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "squad_friends_last_stand",
+    "title": "Squad Friends: Last Stand",
+    "url": "https://www.y8.com/games/squad_friends_last_stand",
+    "category": "Adventure and RPG Games",
+    "status": "no_gui_action",
+    "frame": "choice-4.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "starline_puzzle",
+    "title": "Starline Puzzle",
+    "url": "https://www.y8.com/games/starline_puzzle",
+    "category": "Puzzle & Thinking Games",
+    "status": "action_not_confirmed",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "stealth_assasin",
+    "title": "Stealth Assasin",
+    "url": "https://www.y8.com/games/stealth_assasin",
+    "category": "Action and Fighting Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "stone_climb",
+    "title": "Stone Climb",
+    "url": "https://www.y8.com/games/stone_climb",
+    "category": "Skill & Precision Games",
+    "status": "startup_or_menu_budget",
+    "frame": "choice-7.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "swipe_dunk_master",
+    "title": "Swipe & Dunk Master",
+    "url": "https://www.y8.com/games/swipe_dunk_master",
+    "category": "Skill & Precision Games",
+    "status": "action_not_confirmed",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "target_master_2d",
+    "title": "Target Master 2D",
+    "url": "https://www.y8.com/games/target_master_2d",
+    "category": "Skill & Precision Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "teen_in_swimsuit",
+    "title": "Teen In Swimsuit",
+    "url": "https://www.y8.com/games/teen_in_swimsuit",
+    "category": "Girls & Lifestyle Games",
+    "status": "startup_or_menu_budget",
+    "frame": "choice-7.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "tile_connect_puzzle",
+    "title": "Tile Connect Puzzle",
+    "url": "https://www.y8.com/games/tile_connect_puzzle",
+    "category": "Puzzle & Thinking Games",
+    "status": "action_not_confirmed",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "timber_guy_world_challenge",
+    "title": "Timber Guy World Challenge",
+    "url": "https://www.y8.com/games/timber_guy_world_challenge",
+    "category": "Skill & Precision Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": true
+  },
+  {
+    "id": "toddie_after_playground",
+    "title": "Toddie After Playground",
+    "url": "https://www.y8.com/games/toddie_after_playground",
+    "category": "Girls & Lifestyle Games",
+    "status": "visible_block",
+    "frame": "choice-0.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "toddie_colorful_classic",
+    "title": "Toddie Colorful Classic",
+    "url": "https://www.y8.com/games/toddie_colorful_classic",
+    "category": "Girls & Lifestyle Games",
+    "status": "visible_block",
+    "frame": "choice-0.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "toddie_cute_bunny",
+    "title": "Toddie Cute Bunny",
+    "url": "https://www.y8.com/games/toddie_cute_bunny",
+    "category": "Girls & Lifestyle Games",
+    "status": "visible_block",
+    "frame": "choice-7.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "trendy_fashion_challenge_part_1",
+    "title": "Trendy Fashion Challenge: Part 1",
+    "url": "https://www.y8.com/games/trendy_fashion_challenge_part_1",
+    "category": "Girls & Lifestyle Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "trendy_fashion_valentine_s_part_3",
+    "title": "Trendy Fashion: Valentine's Part 3",
+    "url": "https://www.y8.com/games/trendy_fashion_valentine_s_part_3",
+    "category": "Girls & Lifestyle Games",
+    "status": "startup_or_menu_budget",
+    "frame": "choice-7.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "trendy_fashion_world_tour_part_2",
+    "title": "Trendy Fashion: World Tour Part 2",
+    "url": "https://www.y8.com/games/trendy_fashion_world_tour_part_2",
+    "category": "Girls & Lifestyle Games",
+    "status": "startup_or_menu_budget",
+    "frame": "choice-7.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "triple_cups",
+    "title": "Triple Cups",
+    "url": "https://www.y8.com/games/triple_cups",
+    "category": "Arcade and Classic Games",
+    "status": "no_gui_action",
+    "frame": "choice-2.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "turbo_racer_3d",
+    "title": "Turbo Racer 3D",
+    "url": "https://www.y8.com/games/turbo_racer_3d",
+    "category": "Driving & Racing Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": true
+  },
+  {
+    "id": "turn_and_hit",
+    "title": "Turn and Hit",
+    "url": "https://www.y8.com/games/turn_and_hit",
+    "category": "Skill & Precision Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "vivienne_lifestyle_royal_polo",
+    "title": "Vivienne Lifestyle Royal Polo",
+    "url": "https://www.y8.com/games/vivienne_lifestyle_royal_polo",
+    "category": "Girls & Lifestyle Games",
+    "status": "no_gui_action",
+    "frame": "choice-0.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "vivienne_s_lifestyle_alpine_retreat",
+    "title": "Vivienne's Lifestyle Alpine Retreat",
+    "url": "https://www.y8.com/games/vivienne_s_lifestyle_alpine_retreat",
+    "category": "Girls & Lifestyle Games",
+    "status": "startup_or_menu_budget",
+    "frame": "choice-7.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "vivienne_s_lifestyle_elite_academy",
+    "title": "Vivienne's Lifestyle Elite Academy",
+    "url": "https://www.y8.com/games/vivienne_s_lifestyle_elite_academy",
+    "category": "Girls & Lifestyle Games",
+    "status": "action_not_confirmed",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "vivienne_s_lifestyle_midnight_gala",
+    "title": "Vivienne's Lifestyle Midnight Gala",
+    "url": "https://www.y8.com/games/vivienne_s_lifestyle_midnight_gala",
+    "category": "Girls & Lifestyle Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "viviennes_lifestyle_yacht_club",
+    "title": "Viviennes Lifestyle Yacht Club",
+    "url": "https://www.y8.com/games/viviennes_lifestyle_yacht_club",
+    "category": "Girls & Lifestyle Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "wall_jump_webgl",
+    "title": "Wall Jump",
+    "url": "https://www.y8.com/games/wall_jump_webgl",
+    "category": "Skill & Precision Games",
+    "status": "no_gui_action",
+    "frame": "choice-3.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "warrior_defends",
+    "title": "Warrior Defends",
+    "url": "https://www.y8.com/games/warrior_defends",
+    "category": "Strategy and Defense Games",
+    "status": "startup_or_menu_budget",
+    "frame": "choice-7.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "wick_runner",
+    "title": "Wick Runner",
+    "url": "https://www.y8.com/games/wick_runner",
+    "category": "Skill & Precision Games",
+    "status": "action_not_confirmed",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "word_connect_webgl",
+    "title": "Word Connect",
+    "url": "https://www.y8.com/games/word_connect_webgl",
+    "category": "Puzzle & Thinking Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "word_search_puzzle",
+    "title": "Word Search Puzzle",
+    "url": "https://www.y8.com/games/word_search_puzzle",
+    "category": "Puzzle & Thinking Games",
+    "status": "action_not_confirmed",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "world_flags_quiz_webgl",
+    "title": "World Flags Quiz",
+    "url": "https://www.y8.com/games/world_flags_quiz_webgl",
+    "category": "Kids and Educational Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "zig_zag_webgl",
+    "title": "Zig Zag",
+    "url": "https://www.y8.com/games/zig_zag_webgl",
+    "category": "Skill & Precision Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "zombie_fps_survival_3d",
+    "title": "Zombie FPS Survival 3D",
+    "url": "https://www.y8.com/games/zombie_fps_survival_3d",
+    "category": "Shooting Games",
+    "status": "offline_playable",
+    "frame": "active-after.jpg",
+    "in_state_controls": false
+  },
+  {
+    "id": "zombie_puzzle",
+    "title": "Zombie Puzzle",
+    "url": "https://www.y8.com/games/zombie_puzzle",
+    "category": "Puzzle & Thinking Games",
+    "status": "startup_or_menu_budget",
+    "frame": "choice-7.jpg",
+    "in_state_controls": false
+  }
+]
