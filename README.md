@@ -8,11 +8,11 @@
 
 ## 58 秒看四局模型试玩
 
-![00:48，GPT-6 Astra 通过 Codex 在魔方上执行连续点击](docs/media/agent-rollouts-48s.jpg)
+![四局同步试玩：推箱子、ARCFIRE、Kimi 魔方和 Astra 魔方；各画面下方标有模型、Harness 与得分](docs/media/four-rollouts.gif)
 
-**00:48 · 魔方**　GPT-6 Astra × Codex 连续点击转动魔方。这局最终六面复原，Harbor 判为 1 分。
+上方将四局的操作节选各压缩到 12 秒，并排循环播放。下表的时间对应 58 秒的逐局录像。
 
-[下载分章播放器（用浏览器打开）](https://github.com/tangjm24/webgameplay-harbor/raw/refs/heads/main/docs/media/watch.html) · [MP4 录像](docs/media/agent-rollouts.mp4) · [GUI 步骤与原生终态](docs/media/agent-rollouts.json)
+[四局并排 MP4](docs/media/four-rollouts.mp4) · [58 秒逐局录像](docs/media/agent-rollouts.mp4) · [下载分章播放器](https://github.com/tangjm24/webgameplay-harbor/raw/refs/heads/main/docs/media/watch.html) · [GUI 步骤与原生终态](docs/media/agent-rollouts.json)
 
 | 时间 | 游戏 | 模型 | Coding Harness | GUI 操作 | Harbor 结果 |
 |---|---|---|---|---|---|
