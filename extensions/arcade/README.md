@@ -18,11 +18,11 @@
 
 街机的正例是自动探索到的操作串，最多用了 28 次 GUI 调用。推箱子的 BFS 最短解为 6–23 次按键。余下 13 道合格街机题只有一个合格种子，索引用 `null` 表示缺少跨种子实验。所有街机均来自同一作者、同一引擎家族；102 个游戏 ID 包含推箱子。分组拆分得到训练 170、开发 29、测试 14 题。
 
-**云端抽验。** 自动生成的 `arcfire-17` 的目标为原生分数达到 9。Daytona 中空跑保持在标题画面，最高分 0；私有见证经相同 MCP 回放 7 次点击，原生最高分恰为 9。两次 Harbor Trial 均正常收尾。其余任务的批量验收在断网浏览器路由下完成；没有逐一启动 213 个云沙箱。[空跑终态](../../jobs/generated-arcfire-empty-003644/arcfire-17__isaRJ46/verifier/state.json) · [见证终态](../../jobs/generated-arcfire-witness-003644/arcfire-17__CZ6jFBm/verifier/state.json) · [见证录像](../../jobs/generated-arcfire-witness-003644/arcfire-17__CZ6jFBm/verifier/gameplay.webm)
+**云端抽验。** 自动生成的 `arcfire-17` 的目标为原生分数达到 9。Daytona 中空跑保持在标题画面，最高分 0；私有见证经相同 MCP 回放 7 次点击，原生最高分恰为 9。两次 Harbor Trial 均正常收尾。其余任务的批量验收在断网浏览器路由下完成；没有逐一启动 213 个云沙箱。空跑终态 · 见证终态 · 见证录像
 
 ## 如何生成一道题
 
-独立模型抽验使用同一题和同一套 GUI MCP。Kimi K3.1 Pro 通过 Kimi Code 自主调用工具 19 次，原生最高分 10，超过目标 9，Harbor 判为 1。原录像 548.76 秒，带操作标注的回看版 162.32 秒。[录像](../../jobs/generated-arcfire-kimi-004330/arcfire-17__gnrepyD/review/gui-review.mp4) · [动作轨迹](../../jobs/generated-arcfire-kimi-004330/arcfire-17__gnrepyD/agent/actions.jsonl) · [判分状态](../../jobs/generated-arcfire-kimi-004330/arcfire-17__gnrepyD/verifier/state.json)
+独立模型抽验使用同一题和同一套 GUI MCP。Kimi K3.1 Pro 通过 Kimi Code 自主调用工具 19 次，原生最高分 10，超过目标 9，Harbor 判为 1。原录像 548.76 秒，带操作标注的回看版 162.32 秒。录像 · 动作轨迹 · 判分状态
 
 整批 262 个街机候选在新的浏览器进程中从源码重新生成了一次。逐题比较准入结果、拒绝原因类别、负对照状态；对 189 道合格题还比较了阈值、输入序列、重放终态和截图 SHA-256。上述字段两轮全部一致。[逐字段复现核对](repro-check.json)
 

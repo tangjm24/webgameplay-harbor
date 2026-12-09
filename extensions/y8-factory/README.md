@@ -42,11 +42,11 @@ python extensions/y8-factory/summarize_chain.py build/y8-factory-run/ledger.json
 
 ### 运行结果
 
-**历史试验（引擎名匹配版）。** 连续三页发现 216 个条目，216 个详情和 LLM 评审全部落盘。DeepSeek Flash 提出 47 个得分、48 个换关、22 个解谜假设，另有 99 个目标不清。入口探测没有命中已支持的 reader，216 款都停在 needs_native_adapter，零款进入实机造题与 Harbor。134 个条目的入口路径含 unity_webgl。这个停止原因表示缺少机器可验证的适配证据。[全量逐款账本](../../build/y8-factory-run/ledger.jsonl) · [分母与阶段计数](../../build/y8-factory-run/summary.json)
+**历史试验（引擎名匹配版）。** 连续三页发现 216 个条目，216 个详情和 LLM 评审全部落盘。DeepSeek Flash 提出 47 个得分、48 个换关、22 个解谜假设，另有 99 个目标不清。入口探测没有命中已支持的 reader，216 款都停在 needs_native_adapter，零款进入实机造题与 Harbor。134 个条目的入口路径含 unity_webgl。这个停止原因表示缺少机器可验证的适配证据。全量逐款账本 · 分母与阶段计数
 
-独立工程回归使用 Y8 2048。程序从原站捕获 49 个文件，OCR 定位按钮，通过方向键自动探索出原生目标 4 分及 10 次工具调用的见证。门槛检查为 0/0/0/1/1，轨迹评审给出 aligned、质量 1/2。Daytona 两次 Trial 分别停在菜单 0 分和游戏中 16 分，奖励 0/1。重复本地搜索生成了相同目标与见证；跨种子盲打也达到 4 分。这一实例适合作为可运行性回归。它单独计数，三页新游戏的入库数保持为零。[本地对照与跨种子重放](../../build/y8-factory-regression-current/qualification.json) · [轨迹评审](../../build/y8-factory-regression/trajectory-review.json) · [云端判分](../../build/y8-factory-regression/certification.json)
+独立工程回归使用 Y8 2048。程序从原站捕获 49 个文件，OCR 定位按钮，通过方向键自动探索出原生目标 4 分及 10 次工具调用的见证。门槛检查为 0/0/0/1/1，轨迹评审给出 aligned、质量 1/2。Daytona 两次 Trial 分别停在菜单 0 分和游戏中 16 分，奖励 0/1。重复本地搜索生成了相同目标与见证；跨种子盲打也达到 4 分。这一实例适合作为可运行性回归。它单独计数，三页新游戏的入库数保持为零。本地对照与跨种子重放 · 轨迹评审 · 云端判分
 
-源码发现版在 Y8 2048 的线上入口定位到 Construct 2 的当前分数变量 `score`，报告保留写入与读取两处源码引用。按同一绑定生成的 reader 在原始离线资源上重放，空跑、等待、错误输入均得 0，已知见证两次均得 1。Paint Swipe 3D 的网页和 Unity loader 未提供足够的玩法证据。上述检查未重新运行整批 216 款。[2048 在线源码报告](../../build/y8-source-check/live/source-reviews/2048.json) · [2048 本地重放](../../build/y8-source-check/replay/qualification.json) · [Paint Swipe 3D 源码报告](../../build/y8-source-check/paint-loader.json)
+源码发现版在 Y8 2048 的线上入口定位到 Construct 2 的当前分数变量 `score`，报告保留写入与读取两处源码引用。按同一绑定生成的 reader 在原始离线资源上重放，空跑、等待、错误输入均得 0，已知见证两次均得 1。Paint Swipe 3D 的网页和 Unity loader 未提供足够的玩法证据。上述检查未重新运行整批 216 款。2048 在线源码报告 · 2048 本地重放 · Paint Swipe 3D 源码报告
 
 ### 断网交互优先的全量筛选
 
@@ -60,7 +60,7 @@ python extensions/y8-factory/construct3_qualification.py
 
 第一步可按互不重叠的 `--ids` 分片。每个游戏分别执行资源捕获和只读回放。游戏只能获得本地缓存的响应，视觉评审比较主动操作、独立空等和独立重放三组前后帧。视觉分数记录 GUI 可操作性、目标清晰度、反馈可辨性，每项 0–2。源码评审需要同一构建中的初始化、触发和完成证据。Construct 3 的加验核对事件表的数字变量 ID，并通过引擎启动回调读取当前布局和原生分数。此适配覆盖主线程运行、公开数值变量的构建。
 
-对生成 `native-test/qualified.json` 的条目运行 `python extensions/y8-factory/harbor_controls.py <native-test目录> --environment daytona`。四个独立 trial 分别运行 nop、少最后一次输入、完整输入及重复完整输入。最后再运行 `offline_results.py` 更新[筛选账本](../../build/y8-offline-screen/report.md)。逐款证据在同目录，包括下载清单、截图、实际动作和评审响应 ID。
+对生成 `native-test/qualified.json` 的条目运行 `python extensions/y8-factory/harbor_controls.py <native-test目录> --environment daytona`。四个独立 trial 分别运行 nop、少最后一次输入、完整输入及重复完整输入。最后再运行 `offline_results.py` 更新筛选账本。逐款证据在同目录，包括下载清单、截图、实际动作和评审响应 ID。
 
 ### Unity IL2CPP / WebAssembly 验收
 
