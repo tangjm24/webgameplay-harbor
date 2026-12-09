@@ -37,10 +37,10 @@
 | 1. Y8 采集去重与 rubric 排序 | 遍历 Y8 目录，按游戏和入口去重。用统一 rubric 评估玩法能否用 GUI 操作、目标是否清晰、结果是否可测，据此安排实测顺序。 | 按优先级排列的候选游戏清单 |
 | 2. 实测离线可玩性 | 保存入口和依赖，在断网浏览器中从相同起点分别操作、静置、重复操作。对照前后画面，确认输入能稳定改变游戏局面。 | 经实测可交互的离线游戏包 |
 | 3. 生成自然语言目标 | 根据游戏介绍写出一个玩家能理解、可以判定是否达成的目标，例如「通过第一关」或「本局得分达到 9 分」。 | 一句任务指令 |
-| 4. Flash 自主编写原生状态读取器 | 给 Flash 离线包和任务指令，由它自行检查代码与运行时，找到对应的本局分数、关卡或解锁标记，编写并测试只读程序。 | 候选读取器及复现说明 |
+| 4. deepseek v4.1 flash 自主编写原生状态读取器 | 给 deepseek v4.1 flash 离线包和任务指令，由它自行检查代码与运行时，找到对应的本局分数、关卡或解锁标记，编写并测试只读程序。 | 候选读取器及复现说明 |
 | 5. Harbor 用未达标和已达标状态验收 0/1 | 在两个独立试验中使用同一目标和读取器。操作轨迹可用于复现局面，Harbor 根据游戏原生状态判分。 | 未达标得 0、已达标得 1，两项均符合预期才通过验收 |
 
-[离线实测](extensions/y8-factory/offline_screen.py) · [目标生成](extensions/y8-factory/free_probe_batch.py) · [Flash 读取器生成](extensions/y8-factory/free_probe.py) · [Harbor 状态对照样例](docs/state-controls.json)
+[离线实测](extensions/y8-factory/offline_screen.py) · [目标生成](extensions/y8-factory/free_probe_batch.py) · [deepseek v4.1 flash 读取器生成](extensions/y8-factory/free_probe.py) · [Harbor 状态对照样例](docs/state-controls.json)
 
 ### 怎样从同一款游戏扩出多道题？
 
