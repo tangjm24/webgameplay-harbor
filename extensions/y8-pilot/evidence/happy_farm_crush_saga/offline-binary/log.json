@@ -1,0 +1,104 @@
+{
+  "resources": {
+    "Build/Output.loader.js": 13114,
+    "index.html": 4353,
+    "Build/Output.framework.js.gz": 429020,
+    "Build/Output.data.gz": 47350171,
+    "TemplateData/progress-bar-empty-dark.png": 96,
+    "TemplateData/progress-bar-full-dark.png": 74,
+    "Build/Output.wasm.gz": 35970530,
+    "TemplateData/unity-logo-dark.png": 3815
+  },
+  "actions": [
+    [
+      "wait",
+      {
+        "ms": 5000
+      }
+    ],
+    [
+      "wait",
+      {
+        "ms": 5000
+      }
+    ],
+    [
+      "wait",
+      {
+        "ms": 5000
+      }
+    ],
+    [
+      "click",
+      {
+        "x": 550,
+        "y": 702
+      }
+    ],
+    [
+      "click",
+      {
+        "x": 550,
+        "y": 590
+      }
+    ],
+    [
+      "click",
+      {
+        "x": 550,
+        "y": 427
+      }
+    ],
+    [
+      "click",
+      {
+        "x": 550,
+        "y": 702
+      }
+    ],
+    [
+      "click",
+      {
+        "x": 550,
+        "y": 590
+      }
+    ],
+    [
+      "click",
+      {
+        "x": 550,
+        "y": 427
+      }
+    ],
+    [
+      "drag",
+      {
+        "x": 480,
+        "y": 425,
+        "end_x": 655,
+        "end_y": 425
+      }
+    ],
+    [
+      "key_press",
+      {
+        "key": "ArrowRight"
+      }
+    ],
+    [
+      "wait",
+      {
+        "ms": 1200
+      }
+    ]
+  ],
+  "errors": [],
+  "blocked": [
+    "https://img.y8.com/prevent-keys.js",
+    "https://cdn.y8.com/minimal-sdk/2-0/y8.min.js",
+    "https://config.uca.cloud.unity3d.com",
+    "https://cdp.cloud.unity3d.com/v1/events",
+    "https://cdp.cloud.unity3d.com/v1/events",
+    "https://cdp.cloud.unity3d.com/v1/events"
+  ]
+}

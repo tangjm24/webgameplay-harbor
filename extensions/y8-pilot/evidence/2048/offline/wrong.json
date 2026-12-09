@@ -1,0 +1,56 @@
+{
+  "actions": [
+    [
+      "screenshot",
+      {}
+    ],
+    [
+      "click",
+      {
+        "x": 550,
+        "y": 645
+      }
+    ],
+    [
+      "click",
+      {
+        "x": 550,
+        "y": 622
+      }
+    ],
+    [
+      "wait",
+      {
+        "ms": 1800
+      }
+    ],
+    [
+      "key_press",
+      {
+        "key": "Escape"
+      }
+    ]
+  ],
+  "states": [
+    {
+      "layout": "Menu",
+      "score": 0
+    },
+    {
+      "layout": "Menu",
+      "score": 0
+    },
+    {
+      "layout": "Menu",
+      "score": 0
+    },
+    {
+      "layout": "Game",
+      "score": 0
+    },
+    {
+      "layout": "Game",
+      "score": 0
+    }
+  ]
+}

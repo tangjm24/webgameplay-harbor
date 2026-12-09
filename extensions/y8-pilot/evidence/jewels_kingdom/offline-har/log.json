@@ -1,0 +1,85 @@
+{
+  "entry": "https://storage.y8.com/y8-studio/unity_webgl/Gani/jewels_kingdom_v7/?key=y8&value=default",
+  "actions": [
+    [
+      "screenshot",
+      {}
+    ],
+    [
+      "click",
+      {
+        "x": 550,
+        "y": 710
+      }
+    ],
+    [
+      "click",
+      {
+        "x": 550,
+        "y": 620
+      }
+    ],
+    [
+      "click",
+      {
+        "x": 550,
+        "y": 630
+      }
+    ],
+    [
+      "click",
+      {
+        "x": 550,
+        "y": 710
+      }
+    ],
+    [
+      "click",
+      {
+        "x": 550,
+        "y": 620
+      }
+    ],
+    [
+      "click",
+      {
+        "x": 550,
+        "y": 630
+      }
+    ],
+    [
+      "drag",
+      {
+        "x": 480,
+        "y": 425,
+        "end_x": 655,
+        "end_y": 425
+      }
+    ],
+    [
+      "key_press",
+      {
+        "key": "ArrowRight"
+      }
+    ],
+    [
+      "click",
+      {
+        "x": 495,
+        "y": 410
+      }
+    ],
+    [
+      "wait",
+      {
+        "ms": 1300
+      }
+    ]
+  ],
+  "errors": [
+    "WebAssembly.instantiate(): BufferSource argument is empty) at Error"
+  ],
+  "blocked": [
+    "https://img.y8.com/prevent-keys.js"
+  ]
+}

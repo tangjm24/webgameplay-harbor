@@ -1,0 +1,83 @@
+{
+  "entry": "https://html5.gamedistribution.com/b2d6554a0200418cbe03a42d6e515a80/?gd_sdk_referrer_url=https%3A%2F%2Fwww.y8.com%2Fgames%2Funblock_cube_3d&key=y8&value=default",
+  "actions": [
+    [
+      "screenshot",
+      {}
+    ],
+    [
+      "click",
+      {
+        "x": 974,
+        "y": 714
+      }
+    ],
+    [
+      "click",
+      {
+        "x": 550,
+        "y": 560
+      }
+    ],
+    [
+      "click",
+      {
+        "x": 550,
+        "y": 430
+      }
+    ],
+    [
+      "click",
+      {
+        "x": 974,
+        "y": 714
+      }
+    ],
+    [
+      "click",
+      {
+        "x": 550,
+        "y": 560
+      }
+    ],
+    [
+      "click",
+      {
+        "x": 550,
+        "y": 430
+      }
+    ],
+    [
+      "drag",
+      {
+        "x": 480,
+        "y": 425,
+        "end_x": 655,
+        "end_y": 425
+      }
+    ],
+    [
+      "key_press",
+      {
+        "key": "ArrowRight"
+      }
+    ],
+    [
+      "click",
+      {
+        "x": 495,
+        "y": 410
+      }
+    ],
+    [
+      "wait",
+      {
+        "ms": 1300
+      }
+    ]
+  ],
+  "errors": [],
+  "blocked": [
+    "https://html5.api.gamedistribution.com/main.min.js"
+  ]
+}

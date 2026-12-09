@@ -1,0 +1,49 @@
+{
+  "2048": {
+    "empty": {
+      "reward": 0.0,
+      "state": {
+        "layout": "Menu",
+        "score": 0
+      },
+      "trial": "jobs/y8-pilot-2048-empty/y8-2048__BmjiabK"
+    },
+    "known": {
+      "reward": 1.0,
+      "state": {
+        "layout": "Game",
+        "score": 20
+      },
+      "trial": "jobs/y8-pilot-2048-known/y8-2048__becAC9Z"
+    }
+  },
+  "rubik_s_cube_3d": {
+    "empty": {
+      "reward": 0.0,
+      "state": {
+        "phase": 0,
+        "seconds": 0,
+        "solved": null,
+        "faces": {}
+      },
+      "trial": "jobs/y8-pilot-cube-empty/y8-cube-one-turn__J7ok9UH"
+    },
+    "known": {
+      "reward": 1.0,
+      "state": {
+        "phase": 2,
+        "seconds": 11.938933372497559,
+        "solved": 1,
+        "faces": {
+          "forward": 9,
+          "back": 9,
+          "left": 9,
+          "right": 9,
+          "up": 9,
+          "down": 9
+        }
+      },
+      "trial": "jobs/y8-pilot-cube-known/y8-cube-one-turn__HFFQ4Yp"
+    }
+  }
+}

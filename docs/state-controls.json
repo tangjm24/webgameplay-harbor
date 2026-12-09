@@ -1,0 +1,193 @@
+[
+  {
+    "game": "block_sort",
+    "environment": "daytona",
+    "trials": [
+      {
+        "case": "empty",
+        "trial": "task__mFYHi2U",
+        "state": {
+          "engine": "unity",
+          "scene": "menu",
+          "score": 0
+        },
+        "reward": 0.0
+      },
+      {
+        "case": "known",
+        "trial": "task__LECJNq4",
+        "state": {
+          "engine": "unity",
+          "scene": "round",
+          "score": 1,
+          "raw": 4
+        },
+        "reward": 1.0
+      }
+    ]
+  },
+  {
+    "game": "color_ball_sort",
+    "environment": "daytona",
+    "trials": [
+      {
+        "case": "empty",
+        "trial": "task__75SQ6o2",
+        "state": {
+          "engine": "unity",
+          "scene": "menu",
+          "score": 0
+        },
+        "reward": 0.0
+      },
+      {
+        "case": "known",
+        "trial": "task__o7WYyTs",
+        "state": {
+          "engine": "unity",
+          "scene": "round",
+          "score": 1,
+          "raw": 4
+        },
+        "reward": 1.0
+      }
+    ]
+  },
+  {
+    "game": "color_block_away",
+    "environment": "daytona",
+    "trials": [
+      {
+        "case": "empty",
+        "trial": "task__TEEcuqs",
+        "state": {
+          "engine": "unity",
+          "scene": "menu",
+          "score": 0
+        },
+        "reward": 0.0
+      },
+      {
+        "case": "known",
+        "trial": "task__7BKCvWR",
+        "state": {
+          "engine": "unity",
+          "scene": "round",
+          "score": 1,
+          "raw": 8
+        },
+        "reward": 1.0
+      }
+    ]
+  },
+  {
+    "game": "timber_guy_world_challenge",
+    "environment": "daytona",
+    "trials": [
+      {
+        "case": "empty",
+        "trial": "task__HzFxs4F",
+        "state": {
+          "engine": "construct3",
+          "scene": "Title",
+          "score": 0
+        },
+        "reward": 0.0
+      },
+      {
+        "case": "known",
+        "trial": "task__LsMNNJm",
+        "state": {
+          "engine": "construct3",
+          "scene": "World",
+          "score": 1
+        },
+        "reward": 1.0
+      }
+    ]
+  },
+  {
+    "game": "turbo_racer_3d",
+    "environment": "daytona",
+    "trials": [
+      {
+        "case": "empty",
+        "trial": "task__ctJY9N5",
+        "state": {
+          "engine": "unity",
+          "scene": "menu",
+          "score": 0,
+          "raw": 0
+        },
+        "reward": 0.0
+      },
+      {
+        "case": "known",
+        "trial": "task__hsFChRG",
+        "state": {
+          "engine": "unity",
+          "scene": "round",
+          "score": 1,
+          "raw": 2
+        },
+        "reward": 1.0
+      }
+    ]
+  },
+  {
+    "game": "car_draw_webgl",
+    "environment": "daytona",
+    "trials": [
+      {
+        "case": "empty",
+        "trial": "task__VUxGvqa",
+        "state": {
+          "engine": "unity",
+          "scene": "menu",
+          "score": 0,
+          "raw": 0
+        },
+        "reward": 0.0
+      },
+      {
+        "case": "known",
+        "trial": "task__yo4A4r6",
+        "state": {
+          "engine": "unity",
+          "scene": "round",
+          "score": 1,
+          "raw": 2
+        },
+        "reward": 1.0
+      }
+    ]
+  },
+  {
+    "game": "hero_tower_clash",
+    "environment": "daytona",
+    "trials": [
+      {
+        "case": "empty",
+        "trial": "task__ZCH4aHF",
+        "state": {
+          "engine": "unity",
+          "scene": "menu",
+          "score": 0,
+          "raw": 0
+        },
+        "reward": 0.0
+      },
+      {
+        "case": "known",
+        "trial": "task__dfBWZ7b",
+        "state": {
+          "engine": "unity",
+          "scene": "round",
+          "score": 1,
+          "raw": 2
+        },
+        "reward": 1.0
+      }
+    ]
+  }
+]

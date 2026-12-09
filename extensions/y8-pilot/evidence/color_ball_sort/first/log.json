@@ -1,0 +1,91 @@
+{
+  "slug": "color_ball_sort",
+  "entry": "https://storage.y8.com/y8-studio/unity_webgl/Gani/color_ball_sort_v8/?key=y8&value=default",
+  "requests_failed": [],
+  "errors": [],
+  "responses": [
+    [
+      200,
+      "https://storage.y8.com/y8-studio/unity_webgl/Gani/color_ball_sort_v8/"
+    ],
+    [
+      200,
+      "https://storage.y8.com/y8-studio/unity_webgl/Gani/color_ball_sort_v8/Build/Output.loader.js"
+    ],
+    [
+      200,
+      "https://img.y8.com/prevent-keys.js"
+    ],
+    [
+      200,
+      "https://storage.y8.com/y8-studio/unity_webgl/Gani/color_ball_sort_v8/Build/Output.framework.js.br"
+    ],
+    [
+      200,
+      "https://storage.y8.com/y8-studio/unity_webgl/Gani/color_ball_sort_v8/Build/Output.data.br"
+    ],
+    [
+      200,
+      "https://storage.y8.com/y8-studio/unity_webgl/Gani/color_ball_sort_v8/TemplateData/unity-logo-dark.png"
+    ],
+    [
+      200,
+      "https://storage.y8.com/y8-studio/unity_webgl/Gani/color_ball_sort_v8/TemplateData/progress-bar-empty-dark.png"
+    ],
+    [
+      200,
+      "https://storage.y8.com/y8-studio/unity_webgl/Gani/color_ball_sort_v8/TemplateData/progress-bar-full-dark.png"
+    ],
+    [
+      200,
+      "https://storage.y8.com/y8-studio/unity_webgl/Gani/color_ball_sort_v8/Build/Output.wasm.br"
+    ],
+    [
+      200,
+      "https://cdn.y8.com/minimal-sdk/2-0/y8.min.js"
+    ],
+    [
+      200,
+      "https://account.y8.com/api/v1/json/tracking/exclusions"
+    ],
+    [
+      200,
+      "https://account.y8.com/api/v1/json/protection-lists"
+    ]
+  ],
+  "actions": [
+    [
+      "screenshot",
+      {}
+    ],
+    [
+      "click",
+      {
+        "x": 550,
+        "y": 425
+      }
+    ],
+    [
+      "key_press",
+      {
+        "key": "ArrowRight"
+      }
+    ],
+    [
+      "drag",
+      {
+        "x": 520,
+        "y": 440,
+        "end_x": 620,
+        "end_y": 440
+      }
+    ],
+    [
+      "wait",
+      {
+        "ms": 1600
+      }
+    ]
+  ],
+  "body": ""
+}

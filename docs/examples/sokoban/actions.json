@@ -1,0 +1,90 @@
+[
+  {
+    "step": 1,
+    "tool": "screenshot",
+    "args": {},
+    "start_s": 0.0,
+    "end_s": 2.82
+  },
+  {
+    "step": 2,
+    "tool": "key_press",
+    "args": {
+      "key": "ArrowDown"
+    },
+    "start_s": 20.61,
+    "end_s": 22.81
+  },
+  {
+    "step": 3,
+    "tool": "key_press",
+    "args": {
+      "key": "ArrowDown"
+    },
+    "start_s": 144.25,
+    "end_s": 150.75
+  },
+  {
+    "step": 4,
+    "tool": "key_press",
+    "args": {
+      "key": "ArrowRight"
+    },
+    "start_s": 158.98,
+    "end_s": 161.47
+  },
+  {
+    "step": 5,
+    "tool": "key_press",
+    "args": {
+      "key": "ArrowRight"
+    },
+    "start_s": 165.09,
+    "end_s": 167.65
+  },
+  {
+    "step": 6,
+    "tool": "key_press",
+    "args": {
+      "key": "ArrowRight"
+    },
+    "start_s": 172.41,
+    "end_s": 175.1
+  },
+  {
+    "step": 7,
+    "tool": "key_press",
+    "args": {
+      "key": "ArrowUp"
+    },
+    "start_s": 182.39,
+    "end_s": 184.97
+  },
+  {
+    "step": 8,
+    "tool": "key_press",
+    "args": {
+      "key": "ArrowRight"
+    },
+    "start_s": 190.11,
+    "end_s": 192.55
+  },
+  {
+    "step": 9,
+    "tool": "key_press",
+    "args": {
+      "key": "ArrowDown"
+    },
+    "start_s": 197.53,
+    "end_s": 199.98
+  },
+  {
+    "step": 10,
+    "tool": "key_press",
+    "args": {
+      "key": "ArrowDown"
+    },
+    "start_s": 207.22,
+    "end_s": 208.47
+  }
+]

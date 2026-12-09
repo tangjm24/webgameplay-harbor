@@ -1,0 +1,79 @@
+{
+  "slug": "happy_farm_crush_saga",
+  "entry": "https://storage.y8.com/y8-studio/unity_webgl/Gani/happy_farm_crush_saga/?key=y8&value=default",
+  "requests_failed": [],
+  "errors": [],
+  "responses": [
+    [
+      200,
+      "https://storage.y8.com/y8-studio/unity_webgl/Gani/happy_farm_crush_saga/"
+    ],
+    [
+      200,
+      "https://storage.y8.com/y8-studio/unity_webgl/Gani/happy_farm_crush_saga/Build/Output.loader.js"
+    ],
+    [
+      200,
+      "https://img.y8.com/prevent-keys.js"
+    ],
+    [
+      200,
+      "https://storage.y8.com/y8-studio/unity_webgl/Gani/happy_farm_crush_saga/TemplateData/unity-logo-dark.png"
+    ],
+    [
+      200,
+      "https://storage.y8.com/y8-studio/unity_webgl/Gani/happy_farm_crush_saga/TemplateData/progress-bar-empty-dark.png"
+    ],
+    [
+      200,
+      "https://storage.y8.com/y8-studio/unity_webgl/Gani/happy_farm_crush_saga/Build/Output.framework.js.gz"
+    ],
+    [
+      200,
+      "https://storage.y8.com/y8-studio/unity_webgl/Gani/happy_farm_crush_saga/Build/Output.data.gz"
+    ],
+    [
+      200,
+      "https://storage.y8.com/y8-studio/unity_webgl/Gani/happy_farm_crush_saga/TemplateData/progress-bar-full-dark.png"
+    ],
+    [
+      200,
+      "https://storage.y8.com/y8-studio/unity_webgl/Gani/happy_farm_crush_saga/Build/Output.wasm.gz"
+    ]
+  ],
+  "actions": [
+    [
+      "screenshot",
+      {}
+    ],
+    [
+      "click",
+      {
+        "x": 550,
+        "y": 425
+      }
+    ],
+    [
+      "key_press",
+      {
+        "key": "ArrowRight"
+      }
+    ],
+    [
+      "drag",
+      {
+        "x": 520,
+        "y": 440,
+        "end_x": 620,
+        "end_y": 440
+      }
+    ],
+    [
+      "wait",
+      {
+        "ms": 1600
+      }
+    ]
+  ],
+  "body": ""
+}

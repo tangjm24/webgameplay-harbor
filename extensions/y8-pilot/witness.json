@@ -1,0 +1,122 @@
+[
+  {
+    "qualified": true,
+    "game": "y8-2048",
+    "seed": 17,
+    "witness": [
+      [
+        "screenshot",
+        {}
+      ],
+      [
+        "click",
+        {
+          "x": 550,
+          "y": 645
+        }
+      ],
+      [
+        "click",
+        {
+          "x": 550,
+          "y": 622
+        }
+      ],
+      [
+        "wait",
+        {
+          "ms": 1800
+        }
+      ],
+      [
+        "key_press",
+        {
+          "key": "ArrowLeft"
+        }
+      ],
+      [
+        "key_press",
+        {
+          "key": "ArrowDown"
+        }
+      ],
+      [
+        "key_press",
+        {
+          "key": "ArrowRight"
+        }
+      ],
+      [
+        "key_press",
+        {
+          "key": "ArrowUp"
+        }
+      ],
+      [
+        "key_press",
+        {
+          "key": "ArrowLeft"
+        }
+      ],
+      [
+        "key_press",
+        {
+          "key": "ArrowDown"
+        }
+      ],
+      [
+        "key_press",
+        {
+          "key": "ArrowRight"
+        }
+      ]
+    ]
+  },
+  {
+    "qualified": true,
+    "game": "y8-cube",
+    "seed": 1,
+    "witness": [
+      [
+        "screenshot",
+        {}
+      ],
+      [
+        "wait",
+        {
+          "ms": 2500
+        }
+      ],
+      [
+        "click",
+        {
+          "x": 850,
+          "y": 700
+        }
+      ],
+      [
+        "wait",
+        {
+          "ms": 4000
+        }
+      ],
+      [
+        "click_sequence",
+        {
+          "points": [
+            {
+              "x": 451,
+              "y": 305,
+              "after_ms": 250
+            },
+            {
+              "x": 451,
+              "y": 403,
+              "after_ms": 1300
+            }
+          ]
+        }
+      ]
+    ]
+  }
+]

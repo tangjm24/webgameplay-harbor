@@ -1,0 +1,128 @@
+{
+  "slug": "paint_swipe_3d",
+  "entry": "https://storage.y8.com/y8-studio/unity_webgl/Gani/paint_swipe_3d_v4/?key=y8&value=default",
+  "requests_failed": [],
+  "errors": [],
+  "responses": [
+    [
+      200,
+      "https://storage.y8.com/y8-studio/unity_webgl/Gani/paint_swipe_3d_v4/"
+    ],
+    [
+      200,
+      "https://storage.y8.com/y8-studio/unity_webgl/Gani/paint_swipe_3d_v4/Build/Output.loader.js"
+    ],
+    [
+      200,
+      "https://img.y8.com/prevent-keys.js"
+    ],
+    [
+      200,
+      "https://storage.y8.com/y8-studio/unity_webgl/Gani/paint_swipe_3d_v4/Build/Output.data"
+    ],
+    [
+      200,
+      "https://storage.y8.com/y8-studio/unity_webgl/Gani/paint_swipe_3d_v4/Build/Output.framework.js"
+    ],
+    [
+      200,
+      "https://storage.y8.com/y8-studio/unity_webgl/Gani/paint_swipe_3d_v4/TemplateData/progress-bar-full-dark.png"
+    ],
+    [
+      200,
+      "https://storage.y8.com/y8-studio/unity_webgl/Gani/paint_swipe_3d_v4/TemplateData/unity-logo-dark.png"
+    ],
+    [
+      200,
+      "https://storage.y8.com/y8-studio/unity_webgl/Gani/paint_swipe_3d_v4/TemplateData/progress-bar-empty-dark.png"
+    ],
+    [
+      200,
+      "https://storage.y8.com/y8-studio/unity_webgl/Gani/paint_swipe_3d_v4/Build/Output.wasm"
+    ],
+    [
+      200,
+      "https://config.uca.cloud.unity3d.com/"
+    ],
+    [
+      200,
+      "https://cdn.y8.com/minimal-sdk/2-0/y8.min.js"
+    ],
+    [
+      200,
+      "https://cdp.cloud.unity3d.com/v1/events"
+    ],
+    [
+      200,
+      "https://cdp.cloud.unity3d.com/v1/events"
+    ],
+    [
+      202,
+      "https://perf-events.cloud.unity3d.com/api/v2/projects/dcb39ade-aebb-4e86-9971-ada7428244ea/reports"
+    ],
+    [
+      200,
+      "https://account.y8.com/oauth/authorize"
+    ],
+    [
+      200,
+      "https://account.y8.com/assets/api-2ccd0b27572fb874009e4aac0dbec279b9b9671d5a9d3c337203615b1b20debd.css"
+    ],
+    [
+      200,
+      "https://account.y8.com/assets/icons/flags/zh-7058233b5bdfdd4279e92e9dfe64bd4a61afd7e76d97dba498ce1d5777b92185.png"
+    ],
+    [
+      200,
+      "https://account.y8.com/assets/icons/flags/gb-5d72c5a8bef80fca6f99f476e15ec95ce2d5e5f65c6dab9ee8e56348be0d39fc.png"
+    ]
+  ],
+  "actions": [
+    [
+      "screenshot",
+      {}
+    ],
+    [
+      "wait",
+      {
+        "ms": 5000
+      }
+    ],
+    [
+      "click",
+      {
+        "x": 550,
+        "y": 586
+      }
+    ],
+    [
+      "click",
+      {
+        "x": 550,
+        "y": 633
+      }
+    ],
+    [
+      "wait",
+      {
+        "ms": 1500
+      }
+    ],
+    [
+      "drag",
+      {
+        "x": 538,
+        "y": 429,
+        "end_x": 725,
+        "end_y": 429
+      }
+    ],
+    [
+      "wait",
+      {
+        "ms": 1600
+      }
+    ]
+  ],
+  "body": ""
+}

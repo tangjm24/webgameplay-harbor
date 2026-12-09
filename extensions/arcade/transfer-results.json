@@ -1,0 +1,1410 @@
+[
+  {
+    "game": "arcfire",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 9,
+    "threshold": 9,
+    "reward": 1.0
+  },
+  {
+    "game": "arcfire",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 0,
+    "threshold": 1,
+    "reward": 0.0
+  },
+  {
+    "game": "attackchain",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 100,
+    "threshold": 100,
+    "reward": 1.0
+  },
+  {
+    "game": "attackchain",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 0,
+    "threshold": 110,
+    "reward": 0.0
+  },
+  {
+    "game": "baroll",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 89.66712678509711,
+    "threshold": 63.338394626001445,
+    "reward": 1.0
+  },
+  {
+    "game": "baroll",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 63.338394626001445,
+    "threshold": 89.66712678509711,
+    "reward": 0.0
+  },
+  {
+    "game": "bblast",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 39,
+    "threshold": 21,
+    "reward": 1.0
+  },
+  {
+    "game": "bblast",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 21,
+    "threshold": 38,
+    "reward": 0.0
+  },
+  {
+    "game": "boarding",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 18,
+    "threshold": 5,
+    "reward": 1.0
+  },
+  {
+    "game": "boarding",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 0,
+    "threshold": 3,
+    "reward": 0.0
+  },
+  {
+    "game": "bottop",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 23.944333333333326,
+    "threshold": 20.658333333333328,
+    "reward": 1.0
+  },
+  {
+    "game": "bottop",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 8.906333333333333,
+    "threshold": 10.9605,
+    "reward": 0.0
+  },
+  {
+    "game": "boxsnake",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 0,
+    "threshold": 1,
+    "reward": 0.0
+  },
+  {
+    "game": "boxsnake",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 1,
+    "threshold": 1,
+    "reward": 1.0
+  },
+  {
+    "game": "bwalls",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 0,
+    "threshold": 1,
+    "reward": 0.0
+  },
+  {
+    "game": "bwalls",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 36,
+    "threshold": 3,
+    "reward": 1.0
+  },
+  {
+    "game": "cardq",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 1,
+    "threshold": 1,
+    "reward": 1.0
+  },
+  {
+    "game": "cardq",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 1,
+    "threshold": 1,
+    "reward": 1.0
+  },
+  {
+    "game": "catep",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 0,
+    "threshold": 3,
+    "reward": 0.0
+  },
+  {
+    "game": "catep",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 1,
+    "threshold": 1,
+    "reward": 1.0
+  },
+  {
+    "game": "chargebeam",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 8,
+    "threshold": 9,
+    "reward": 0.0
+  },
+  {
+    "game": "chargebeam",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 9,
+    "threshold": 9,
+    "reward": 1.0
+  },
+  {
+    "game": "cleanrobo",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 0,
+    "threshold": 1,
+    "reward": 0.0
+  },
+  {
+    "game": "cleanrobo",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 1,
+    "threshold": 1,
+    "reward": 1.0
+  },
+  {
+    "game": "clockturret",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 0,
+    "threshold": 1,
+    "reward": 0.0
+  },
+  {
+    "game": "clockturret",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 2,
+    "threshold": 1,
+    "reward": 1.0
+  },
+  {
+    "game": "cnodes",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 0,
+    "threshold": 1,
+    "reward": 0.0
+  },
+  {
+    "game": "cnodes",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 3,
+    "threshold": 1,
+    "reward": 1.0
+  },
+  {
+    "game": "cywall",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 114.05484577410827,
+    "threshold": 142.24530599433308,
+    "reward": 0.0
+  },
+  {
+    "game": "cywall",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 209.0709623084295,
+    "threshold": 146.59468725699662,
+    "reward": 1.0
+  },
+  {
+    "game": "dango",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 14,
+    "threshold": 14,
+    "reward": 1.0
+  },
+  {
+    "game": "dango",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 9,
+    "threshold": 9,
+    "reward": 1.0
+  },
+  {
+    "game": "darkcave",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 0,
+    "threshold": 27,
+    "reward": 0.0
+  },
+  {
+    "game": "darkcave",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 27,
+    "threshold": 42,
+    "reward": 0.0
+  },
+  {
+    "game": "descents",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 63,
+    "threshold": 63,
+    "reward": 1.0
+  },
+  {
+    "game": "descents",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 63,
+    "threshold": 63,
+    "reward": 1.0
+  },
+  {
+    "game": "divarr",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 4,
+    "threshold": 8,
+    "reward": 0.0
+  },
+  {
+    "game": "divarr",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 8,
+    "threshold": 108,
+    "reward": 0.0
+  },
+  {
+    "game": "doshin",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 11,
+    "threshold": 11,
+    "reward": 1.0
+  },
+  {
+    "game": "doshin",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 3,
+    "threshold": 3,
+    "reward": 1.0
+  },
+  {
+    "game": "findastar",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 2,
+    "threshold": 1,
+    "reward": 1.0
+  },
+  {
+    "game": "findastar",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 0,
+    "threshold": 1,
+    "reward": 0.0
+  },
+  {
+    "game": "flipbomb",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 0,
+    "threshold": 3,
+    "reward": 0.0
+  },
+  {
+    "game": "flipbomb",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 12,
+    "threshold": 9,
+    "reward": 1.0
+  },
+  {
+    "game": "flipo",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 1,
+    "threshold": 1,
+    "reward": 1.0
+  },
+  {
+    "game": "flipo",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 1,
+    "threshold": 1,
+    "reward": 1.0
+  },
+  {
+    "game": "floater",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 88.90042631985489,
+    "threshold": 123.02313835066256,
+    "reward": 0.0
+  },
+  {
+    "game": "floater",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 114.74659911255837,
+    "threshold": 111.40876578672435,
+    "reward": 1.0
+  },
+  {
+    "game": "footlaser",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 2,
+    "threshold": 1,
+    "reward": 1.0
+  },
+  {
+    "game": "footlaser",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 0,
+    "threshold": 1,
+    "reward": 0.0
+  },
+  {
+    "game": "forfour",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 0,
+    "threshold": 16,
+    "reward": 0.0
+  },
+  {
+    "game": "forfour",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 0,
+    "threshold": 36,
+    "reward": 0.0
+  },
+  {
+    "game": "fromtwosides",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 46,
+    "threshold": 46,
+    "reward": 1.0
+  },
+  {
+    "game": "fromtwosides",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 33,
+    "threshold": 33,
+    "reward": 1.0
+  },
+  {
+    "game": "froooog",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 1,
+    "threshold": 1,
+    "reward": 1.0
+  },
+  {
+    "game": "froooog",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 0,
+    "threshold": 1,
+    "reward": 0.0
+  },
+  {
+    "game": "futurewake",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 1,
+    "threshold": 1,
+    "reward": 1.0
+  },
+  {
+    "game": "futurewake",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 1,
+    "threshold": 1,
+    "reward": 1.0
+  },
+  {
+    "game": "gloop",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 0,
+    "threshold": 1,
+    "reward": 0.0
+  },
+  {
+    "game": "gloop",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 3,
+    "threshold": 3,
+    "reward": 1.0
+  },
+  {
+    "game": "golfme",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 178.56375097615296,
+    "threshold": 178.56375097615296,
+    "reward": 1.0
+  },
+  {
+    "game": "golfme",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 178.56375097615296,
+    "threshold": 178.56375097615296,
+    "reward": 1.0
+  },
+  {
+    "game": "graveler",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 15,
+    "threshold": 15,
+    "reward": 1.0
+  },
+  {
+    "game": "graveler",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 15,
+    "threshold": 15,
+    "reward": 1.0
+  },
+  {
+    "game": "grenadier",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 51.31490521537386,
+    "threshold": 51.31490521537386,
+    "reward": 1.0
+  },
+  {
+    "game": "grenadier",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 0,
+    "threshold": 51.31490521537386,
+    "reward": 0.0
+  },
+  {
+    "game": "hitblowup",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 0,
+    "threshold": 59.59285714286115,
+    "reward": 0.0
+  },
+  {
+    "game": "hitblowup",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 66.25714285714645,
+    "threshold": 66.25714285714645,
+    "reward": 1.0
+  },
+  {
+    "game": "hoppingp",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 0,
+    "threshold": 1,
+    "reward": 0.0
+  },
+  {
+    "game": "hoppingp",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 0,
+    "threshold": 1,
+    "reward": 0.0
+  },
+  {
+    "game": "infrange",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 0,
+    "threshold": 57,
+    "reward": 0.0
+  },
+  {
+    "game": "infrange",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 10,
+    "threshold": 28,
+    "reward": 0.0
+  },
+  {
+    "game": "interspace",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 241.60454315108797,
+    "threshold": 187.2939127616662,
+    "reward": 1.0
+  },
+  {
+    "game": "interspace",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 292.67003965802127,
+    "threshold": 319.5954065284199,
+    "reward": 0.0
+  },
+  {
+    "game": "jujump",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 36.22312319208972,
+    "threshold": 36.22312319208972,
+    "reward": 1.0
+  },
+  {
+    "game": "jujump",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 32.62283824208971,
+    "threshold": 32.62283824208971,
+    "reward": 1.0
+  },
+  {
+    "game": "jumpinbox",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 30,
+    "threshold": 7,
+    "reward": 1.0
+  },
+  {
+    "game": "jumpinbox",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 3,
+    "threshold": 46,
+    "reward": 0.0
+  },
+  {
+    "game": "jumpon",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 0,
+    "threshold": 15,
+    "reward": 0.0
+  },
+  {
+    "game": "jumpon",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 2,
+    "threshold": 1,
+    "reward": 1.0
+  },
+  {
+    "game": "ladderdrop",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 0,
+    "threshold": 3,
+    "reward": 0.0
+  },
+  {
+    "game": "ladderdrop",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 0,
+    "threshold": 6,
+    "reward": 0.0
+  },
+  {
+    "game": "laserfortress",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 3,
+    "threshold": 3,
+    "reward": 1.0
+  },
+  {
+    "game": "laserfortress",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 3,
+    "threshold": 3,
+    "reward": 1.0
+  },
+  {
+    "game": "lightdark",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 41,
+    "threshold": 41,
+    "reward": 1.0
+  },
+  {
+    "game": "lightdark",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 41,
+    "threshold": 41,
+    "reward": 1.0
+  },
+  {
+    "game": "marusansi",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 3,
+    "threshold": 3,
+    "reward": 1.0
+  },
+  {
+    "game": "marusansi",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 6,
+    "threshold": 6,
+    "reward": 1.0
+  },
+  {
+    "game": "meteoplanet",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 3,
+    "threshold": 2,
+    "reward": 1.0
+  },
+  {
+    "game": "meteoplanet",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 0,
+    "threshold": 22,
+    "reward": 0.0
+  },
+  {
+    "game": "monjum",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 1,
+    "threshold": 1,
+    "reward": 1.0
+  },
+  {
+    "game": "monjum",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 1,
+    "threshold": 1,
+    "reward": 1.0
+  },
+  {
+    "game": "nsclimb",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 341.12234524214506,
+    "threshold": 324.4922584798281,
+    "reward": 1.0
+  },
+  {
+    "game": "nsclimb",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 324.15080855574496,
+    "threshold": 339.2377002235508,
+    "reward": 0.0
+  },
+  {
+    "game": "numberball",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 0,
+    "threshold": 2,
+    "reward": 0.0
+  },
+  {
+    "game": "numberball",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 4,
+    "threshold": 2,
+    "reward": 1.0
+  },
+  {
+    "game": "paintball",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 7,
+    "threshold": 7,
+    "reward": 1.0
+  },
+  {
+    "game": "paintball",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 7,
+    "threshold": 7,
+    "reward": 1.0
+  },
+  {
+    "game": "pakupaku",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 6,
+    "threshold": 6,
+    "reward": 1.0
+  },
+  {
+    "game": "pakupaku",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 5,
+    "threshold": 6,
+    "reward": 0.0
+  },
+  {
+    "game": "parking",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 0,
+    "threshold": 10,
+    "reward": 0.0
+  },
+  {
+    "game": "parking",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 11,
+    "threshold": 1,
+    "reward": 1.0
+  },
+  {
+    "game": "pfit",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 226,
+    "threshold": 226,
+    "reward": 1.0
+  },
+  {
+    "game": "pfit",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 226,
+    "threshold": 226,
+    "reward": 1.0
+  },
+  {
+    "game": "pileup",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 213.29722222222216,
+    "threshold": 57.895277777777764,
+    "reward": 1.0
+  },
+  {
+    "game": "pileup",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 77.79055555555553,
+    "threshold": 226.2836111111111,
+    "reward": 0.0
+  },
+  {
+    "game": "pillars3d",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 2,
+    "threshold": 8,
+    "reward": 0.0
+  },
+  {
+    "game": "pillars3d",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 4,
+    "threshold": 10,
+    "reward": 0.0
+  },
+  {
+    "game": "pinclimb",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 77,
+    "threshold": 33,
+    "reward": 1.0
+  },
+  {
+    "game": "pinclimb",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 0,
+    "threshold": 37,
+    "reward": 0.0
+  },
+  {
+    "game": "pizzaarrow",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 221,
+    "threshold": 221,
+    "reward": 1.0
+  },
+  {
+    "game": "pizzaarrow",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 149,
+    "threshold": 149,
+    "reward": 1.0
+  },
+  {
+    "game": "pressm",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 15,
+    "threshold": 15,
+    "reward": 1.0
+  },
+  {
+    "game": "pressm",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 6,
+    "threshold": 6,
+    "reward": 1.0
+  },
+  {
+    "game": "pumppress",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 0,
+    "threshold": 3,
+    "reward": 0.0
+  },
+  {
+    "game": "pumppress",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 3,
+    "threshold": 1,
+    "reward": 1.0
+  },
+  {
+    "game": "raid",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 1,
+    "threshold": 1,
+    "reward": 1.0
+  },
+  {
+    "game": "raid",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 1,
+    "threshold": 1,
+    "reward": 1.0
+  },
+  {
+    "game": "rbdrive",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 2,
+    "threshold": 3,
+    "reward": 0.0
+  },
+  {
+    "game": "rbdrive",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 1,
+    "threshold": 6,
+    "reward": 0.0
+  },
+  {
+    "game": "rebirth",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 1,
+    "threshold": 2,
+    "reward": 0.0
+  },
+  {
+    "game": "rebirth",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 1,
+    "threshold": 1,
+    "reward": 1.0
+  },
+  {
+    "game": "refbals",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 20,
+    "threshold": 6,
+    "reward": 1.0
+  },
+  {
+    "game": "refbals",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 4,
+    "threshold": 5,
+    "reward": 0.0
+  },
+  {
+    "game": "rolfrg",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 175,
+    "threshold": 139,
+    "reward": 1.0
+  },
+  {
+    "game": "rolfrg",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 72,
+    "threshold": 170,
+    "reward": 0.0
+  },
+  {
+    "game": "rollhold",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 0,
+    "threshold": 30,
+    "reward": 0.0
+  },
+  {
+    "game": "rollhold",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 22,
+    "threshold": 12,
+    "reward": 1.0
+  },
+  {
+    "game": "rollnrope",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 0,
+    "threshold": 17,
+    "reward": 0.0
+  },
+  {
+    "game": "rollnrope",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 16,
+    "threshold": 4,
+    "reward": 1.0
+  },
+  {
+    "game": "scrambird",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 0,
+    "threshold": 1,
+    "reward": 0.0
+  },
+  {
+    "game": "scrambird",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 10,
+    "threshold": 1,
+    "reward": 1.0
+  },
+  {
+    "game": "sighton",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 1,
+    "threshold": 1,
+    "reward": 1.0
+  },
+  {
+    "game": "sighton",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 4,
+    "threshold": 4,
+    "reward": 1.0
+  },
+  {
+    "game": "skyfloor",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 0,
+    "threshold": 1,
+    "reward": 0.0
+  },
+  {
+    "game": "skyfloor",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 1,
+    "threshold": 3,
+    "reward": 0.0
+  },
+  {
+    "game": "slalom",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 0,
+    "threshold": 1,
+    "reward": 0.0
+  },
+  {
+    "game": "slalom",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 4,
+    "threshold": 1,
+    "reward": 1.0
+  },
+  {
+    "game": "slanes",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 3,
+    "threshold": 3,
+    "reward": 1.0
+  },
+  {
+    "game": "slanes",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 0,
+    "threshold": 1,
+    "reward": 0.0
+  },
+  {
+    "game": "slashes",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 37.59061612441576,
+    "threshold": 82.79922815178597,
+    "reward": 0.0
+  },
+  {
+    "game": "slashes",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 90.87731152489543,
+    "threshold": 90.87731152489543,
+    "reward": 1.0
+  },
+  {
+    "game": "subjump",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 0,
+    "threshold": 1,
+    "reward": 0.0
+  },
+  {
+    "game": "subjump",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 1,
+    "threshold": 1,
+    "reward": 1.0
+  },
+  {
+    "game": "survivor",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 2,
+    "threshold": 2,
+    "reward": 1.0
+  },
+  {
+    "game": "survivor",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 3,
+    "threshold": 3,
+    "reward": 1.0
+  },
+  {
+    "game": "tapej",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 3,
+    "threshold": 3,
+    "reward": 1.0
+  },
+  {
+    "game": "tapej",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 3,
+    "threshold": 3,
+    "reward": 1.0
+  },
+  {
+    "game": "tarutobi",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 0,
+    "threshold": 5,
+    "reward": 0.0
+  },
+  {
+    "game": "tarutobi",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 7,
+    "threshold": 4,
+    "reward": 1.0
+  },
+  {
+    "game": "throwm",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 2,
+    "threshold": 1,
+    "reward": 1.0
+  },
+  {
+    "game": "throwm",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 0,
+    "threshold": 7,
+    "reward": 0.0
+  },
+  {
+    "game": "thrustlr",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 0,
+    "threshold": 23,
+    "reward": 0.0
+  },
+  {
+    "game": "thrustlr",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 0,
+    "threshold": 29,
+    "reward": 0.0
+  },
+  {
+    "game": "tilted",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 168.2159626572113,
+    "threshold": 121.15549638715646,
+    "reward": 1.0
+  },
+  {
+    "game": "tilted",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 92.1297509319986,
+    "threshold": 101.90630648755416,
+    "reward": 0.0
+  },
+  {
+    "game": "timbertest",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 67,
+    "threshold": 67,
+    "reward": 1.0
+  },
+  {
+    "game": "timbertest",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 0,
+    "threshold": 25,
+    "reward": 0.0
+  },
+  {
+    "game": "turbulent",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 19,
+    "threshold": 19,
+    "reward": 1.0
+  },
+  {
+    "game": "turbulent",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 38,
+    "threshold": 38,
+    "reward": 1.0
+  },
+  {
+    "game": "twhols",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 2,
+    "threshold": 10,
+    "reward": 0.0
+  },
+  {
+    "game": "twhols",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 2,
+    "threshold": 2,
+    "reward": 1.0
+  },
+  {
+    "game": "unctrl",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 1,
+    "threshold": 1,
+    "reward": 1.0
+  },
+  {
+    "game": "unctrl",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 0,
+    "threshold": 1,
+    "reward": 0.0
+  },
+  {
+    "game": "updownpress",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 1,
+    "threshold": 1,
+    "reward": 1.0
+  },
+  {
+    "game": "updownpress",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 0,
+    "threshold": 1,
+    "reward": 0.0
+  },
+  {
+    "game": "upshot",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 1,
+    "threshold": 1,
+    "reward": 1.0
+  },
+  {
+    "game": "upshot",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 1,
+    "threshold": 1,
+    "reward": 1.0
+  },
+  {
+    "game": "vhwalls",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 2,
+    "threshold": 2,
+    "reward": 1.0
+  },
+  {
+    "game": "vhwalls",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 0,
+    "threshold": 4,
+    "reward": 0.0
+  },
+  {
+    "game": "zartan",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 82.26253409473568,
+    "threshold": 82.26253409473568,
+    "reward": 1.0
+  },
+  {
+    "game": "zartan",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 98.35695701446944,
+    "threshold": 98.35695701446944,
+    "reward": 1.0
+  },
+  {
+    "game": "zigzagpressure",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 10,
+    "threshold": 10,
+    "reward": 1.0
+  },
+  {
+    "game": "zigzagpressure",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 4,
+    "threshold": 4,
+    "reward": 1.0
+  },
+  {
+    "game": "zoneb",
+    "seed": 17,
+    "source_seed": 43,
+    "peak": 1,
+    "threshold": 1,
+    "reward": 1.0
+  },
+  {
+    "game": "zoneb",
+    "seed": 43,
+    "source_seed": 17,
+    "peak": 0,
+    "threshold": 1,
+    "reward": 0.0
+  }
+]

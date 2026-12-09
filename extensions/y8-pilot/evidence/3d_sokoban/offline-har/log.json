@@ -1,0 +1,9 @@
+{
+  "entry": "https://www.y8.com/games/3d_sokoban",
+  "actions": [],
+  "errors": [],
+  "blocked": [
+    "https://www.y8.com/games/3d_sokoban"
+  ],
+  "error": "Page.goto: net::ERR_FAILED at https://www.y8.com/games/3d_sokoban\nCall log:\n  - navigating to \"https://www.y8.com/games/3d_sokoban\", waiting until \"commit\"\n"
+}

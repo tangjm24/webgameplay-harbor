@@ -1,0 +1,93 @@
+{
+  "resources": {
+    "Build/Output.framework.js.gz": 412844,
+    "Build/Output.loader.js": 20680,
+    "index.html": 4331,
+    "Build/Output.data.gz": 17565602,
+    "TemplateData/unity-logo-dark.png": 3815,
+    "TemplateData/progress-bar-empty-dark.png": 96,
+    "TemplateData/progress-bar-full-dark.png": 74,
+    "Build/Output.wasm.gz": 28854621
+  },
+  "actions": [
+    [
+      "wait",
+      {
+        "ms": 5000
+      }
+    ],
+    [
+      "wait",
+      {
+        "ms": 5000
+      }
+    ],
+    [
+      "wait",
+      {
+        "ms": 5000
+      }
+    ],
+    [
+      "click",
+      {
+        "x": 550,
+        "y": 700
+      }
+    ],
+    [
+      "click",
+      {
+        "x": 550,
+        "y": 620
+      }
+    ],
+    [
+      "click",
+      {
+        "x": 550,
+        "y": 700
+      }
+    ],
+    [
+      "click",
+      {
+        "x": 550,
+        "y": 620
+      }
+    ],
+    [
+      "drag",
+      {
+        "x": 480,
+        "y": 425,
+        "end_x": 655,
+        "end_y": 425
+      }
+    ],
+    [
+      "key_press",
+      {
+        "key": "ArrowRight"
+      }
+    ],
+    [
+      "click",
+      {
+        "x": 495,
+        "y": 410
+      }
+    ],
+    [
+      "wait",
+      {
+        "ms": 1200
+      }
+    ]
+  ],
+  "errors": [],
+  "blocked": [
+    "https://img.y8.com/prevent-keys.js",
+    "https://cdn.y8.com/minimal-sdk/2-0/y8.min.js"
+  ]
+}

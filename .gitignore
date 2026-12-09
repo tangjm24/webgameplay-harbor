@@ -1,0 +1,16 @@
+/environment/game/
+/jobs/
+/build/
+__pycache__/
+/dev-tests/node_modules/
+/harness/node_modules/
+
+# Local experimental notebooks and captures
+/daytona-video-review.md
+/rollout-analysis.md
+/rollout-cases.md
+/extensions/y8-pilot/evidence/**/*.jpg
+/extensions/y8-pilot/evidence/**/*.png
+.env
+.env.*
+!.env.example

@@ -1,0 +1,73 @@
+{
+  "entry": "https://cdn.htmlgames.com/DailySokoban/index.html?key=9452266&value=85550",
+  "actions": [
+    [
+      "screenshot",
+      {}
+    ],
+    [
+      "click",
+      {
+        "x": 550,
+        "y": 430
+      }
+    ],
+    [
+      "click",
+      {
+        "x": 545,
+        "y": 605
+      }
+    ],
+    [
+      "click",
+      {
+        "x": 550,
+        "y": 430
+      }
+    ],
+    [
+      "click",
+      {
+        "x": 545,
+        "y": 605
+      }
+    ],
+    [
+      "drag",
+      {
+        "x": 480,
+        "y": 425,
+        "end_x": 655,
+        "end_y": 425
+      }
+    ],
+    [
+      "key_press",
+      {
+        "key": "ArrowRight"
+      }
+    ],
+    [
+      "click",
+      {
+        "x": 495,
+        "y": 410
+      }
+    ],
+    [
+      "wait",
+      {
+        "ms": 1300
+      }
+    ]
+  ],
+  "errors": [],
+  "blocked": [
+    "https://cdn.htmlgames.com/DailySokoban/js/words.zh.js",
+    "https://portal.cdn.yollamedia.com/storage/tag/ps85070e3b4e64d364bd788f77911b10d4d9e71fd6.js",
+    "https://cdn.htmlgames.com/js/alloy.php",
+    "https://www.googletagmanager.com/gtag/js",
+    "https://cdn.htmlgames.com/DailySokoban/img/afg.png"
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "slug": "unblock_cube_3d",
+  "entry": "https://html5.gamedistribution.com/b2d6554a0200418cbe03a42d6e515a80/?gd_sdk_referrer_url=https%3A%2F%2Fwww.y8.com%2Fgames%2Funblock_cube_3d&key=y8&value=default",
+  "requests_failed": [],
+  "errors": [],
+  "responses": [
+    [
+      200,
+      "https://html5.gamedistribution.com/b2d6554a0200418cbe03a42d6e515a80/"
+    ],
+    [
+      200,
+      "https://html5.api.gamedistribution.com/main.min.js"
+    ],
+    [
+      200,
+      "https://msgrt.gamedistribution.com/collect"
+    ],
+    [
+      200,
+      "https://msgrt.gamedistribution.com/collect"
+    ],
+    [
+      200,
+      "https://game.api.gamedistribution.com/game/v4/get/b2d6554a0200418cbe03a42d6e515a80/"
+    ],
+    [
+      200,
+      "https://msgrt.gamedistribution.com/collect"
+    ],
+    [
+      200,
+      "https://game.api.gamedistribution.com/game/v4/get/b2d6554a0200418cbe03a42d6e515a80/"
+    ],
+    [
+      200,
+      "https://msgrt.gamedistribution.com/collect"
+    ],
+    [
+      200,
+      "https://pm.azerioncircle.com/p/locus/"
+    ],
+    [
+      200,
+      "https://cdn.cookielaw.org/consent/tcf.stub.js"
+    ],
+    [
+      200,
+      "https://cdn.cookielaw.org/consent/ffd4774b-99ae-4464-8f40-3afa12b4692e/OtAutoBlock.js"
+    ]
+  ],
+  "actions": [
+    [
+      "screenshot",
+      {}
+    ],
+    [
+      "click",
+      {
+        "x": 550,
+        "y": 425
+      }
+    ],
+    [
+      "key_press",
+      {
+        "key": "ArrowRight"
+      }
+    ],
+    [
+      "drag",
+      {
+        "x": 520,
+        "y": 440,
+        "end_x": 620,
+        "end_y": 440
+      }
+    ],
+    [
+      "wait",
+      {
+        "ms": 1600
+      }
+    ]
+  ],
+  "body": ""
+}

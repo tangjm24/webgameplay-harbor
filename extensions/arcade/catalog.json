@@ -1,0 +1,788 @@
+{
+  "aerialbar": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/aerialbar/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "d4aa26eb2a130c976ee9f15e0ee9ae56d2cd60337ab1f58ba6d82cf90f34301f"
+  },
+  "arcfire": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/arcfire/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "7eafc763ce8fa916c273cee8ddef22775a99f5be362a2f2039f038ff125b8e97"
+  },
+  "attackchain": {
+    "commit": "6fea4eefe2deaa42706051d96a04ec9e36104696",
+    "path": "docs/attackchain/main.js",
+    "repo": "crisp-game-lib-11-games",
+    "sha256": "14f7459cb39a8b90747c8e2411227722af9cf9617754bc0454bd9c9257daed1f"
+  },
+  "balance": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/balance/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "37d9756feb3dafb70380080f48ed242bec4db0db1ccd8b886af1226aa5998717"
+  },
+  "balloon": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/balloon/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "c6e6977b902fd217939b291a5be0ee652e6112b379aff9577d798eb23452a0e4"
+  },
+  "bamboo": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/bamboo/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "ddbb9d0592897333a294b31cd7e9234ed3b47310b172b51f11cd7fd484c79859"
+  },
+  "baroll": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/baroll/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "198233b87e63bc151a76aa1e2ea16bbea6a8ab7606949180a0e23a1d56a159e2"
+  },
+  "bblast": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/bblast/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "9824e4887e3a0d46af42fc252aff3f56e21d5ac00d0ddebf69bbf74f9d55581f"
+  },
+  "boarding": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/boarding/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "53df9bbba2d4f0872d876ba87e201bd5dfa8b4a2c103707fbf49ae014aa101af"
+  },
+  "bombup": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/bombup/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "377a74937ba7fc65389f541da40b169a2eb29ca0b740ba8592a6d89b5bfcf7eb"
+  },
+  "bottop": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/bottop/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "55bd9ceafecd8d80b30199ea411e2653c56461d11cebf0807416c197f3adaa8e"
+  },
+  "boxsnake": {
+    "commit": "8c71950c93008235a7e63401aba66cbb67d82421",
+    "path": "docs/boxsnake/main.js",
+    "repo": "crisp-game-lib-12-games",
+    "sha256": "ffe38f4103330a69a017a1e09b368c645d12bd4012584510bea2535fa76632da"
+  },
+  "bwalls": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/bwalls/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "368fbd19f8a154a7558efe37e7cd517fe7675bd25420143d45f9dbfbf1351e65"
+  },
+  "cardq": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/cardq/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "9e2dcc5779e9714a4f38a7f8700bd99cc1d417aa36898c19d8fdf605bd376e38"
+  },
+  "catep": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/catep/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "ce385692a65c894b6f42083bdef9e1c2bf052a1c453ee0a64c118c88c7a92711"
+  },
+  "chain-drift": {
+    "commit": "8c71950c93008235a7e63401aba66cbb67d82421",
+    "path": "docs/chain-drift/main.js",
+    "repo": "crisp-game-lib-12-games",
+    "sha256": "1460a569b9cc4e831192d248df546518f538d2111380fc0bc5b53d5e240b8d1a"
+  },
+  "chargebeam": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/chargebeam/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "398e4ba510a9ed370eabaf54abf2aa6051dd45047d64c46e98d1c3b0b12cdfda"
+  },
+  "cleanrobo": {
+    "commit": "6fea4eefe2deaa42706051d96a04ec9e36104696",
+    "path": "docs/cleanrobo/main.js",
+    "repo": "crisp-game-lib-11-games",
+    "sha256": "1a33a0dc24fc13b2988e079ad8196aee27433302ccf01a7c883fbb85ae05986c"
+  },
+  "clockturret": {
+    "commit": "6fea4eefe2deaa42706051d96a04ec9e36104696",
+    "path": "docs/clockturret/main.js",
+    "repo": "crisp-game-lib-11-games",
+    "sha256": "74de890d168b259937d08ac9a704d828b3812a5cd5fe08884ef83da947ec71c2"
+  },
+  "cnodes": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/cnodes/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "7a87ee8503503f3e51c28b71926fce348a90ec120bdba3b7942d2b49b76c43c1"
+  },
+  "comet-slash": {
+    "commit": "8c71950c93008235a7e63401aba66cbb67d82421",
+    "path": "docs/comet-slash/main.js",
+    "repo": "crisp-game-lib-12-games",
+    "sha256": "82fc0610f3a05e03775a5af6401c5c80f6e836bba03e3dfbcfc816271e6c4e5e"
+  },
+  "count": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/count/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "ec91d8a76b3a2d3af6ad800d10eb5610a0409663f8e7a137ea2a2cca7445187e"
+  },
+  "crossline": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/crossline/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "67295f2ed9b38ce846cc214da92ac3079a91b8e286cbe71a4083b7ffe86fecb8"
+  },
+  "cywall": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/cywall/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "866e7dfc75e63d919f50f3c30093959f2dbccd6c3b790834bab2ede77c32af32"
+  },
+  "dango": {
+    "commit": "6fea4eefe2deaa42706051d96a04ec9e36104696",
+    "path": "docs/dango/main.js",
+    "repo": "crisp-game-lib-11-games",
+    "sha256": "4fcc6584f27517d433742538eb5867791cdd0ba17971e8acf67cd3f2e03024d9"
+  },
+  "darkcave": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/darkcave/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "6fde6e0d20fa6bbf080707119d64435ad7c25ae00a8ce2107134a410353b0fe1"
+  },
+  "descents": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/descents/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "05e0ad30b8092938eeeda6ca2b6f4639e829c16bd17937baaca05db445cc6894"
+  },
+  "digi10": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/digi10/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "7b1dbc5d89613df37c089fbb7dbac7ffb01486f3fe2a747b1ea9aae9a50b2d32"
+  },
+  "dinos": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/dinos/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "36162e3c677564bb50135e46cb01f7086fdb1a5fc2c50ad6b1d9f53784c47c2d"
+  },
+  "divarr": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/divarr/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "373fb4289c58c5b72e32fb3a681045adb26b4443c6af5d14963112fd17ee2aa3"
+  },
+  "doshin": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/doshin/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "0ad035cdc21dd68a76b0dd200cc980ab221285762a60ac5137b7b3bd8667dd94"
+  },
+  "earock": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/earock/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "5883490b9ba3574f171ae739634b439e75cc60a63e8a0dceed973d39b33b0100"
+  },
+  "electronstream": {
+    "commit": "8c71950c93008235a7e63401aba66cbb67d82421",
+    "path": "docs/electronstream/main.js",
+    "repo": "crisp-game-lib-12-games",
+    "sha256": "d60f5cff40e8ff4d24355c742432e076a40480992e61570b89c1ab4756153c74"
+  },
+  "findastar": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/findastar/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "dbf058c0bebbc26c6778b84cea8441475c12fa458483dc69f7d4427905d0a5aa"
+  },
+  "flipbomb": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/flipbomb/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "e65fd7bb41345a117615de0350ab23b41d5070a6346630b3f04a553b75fdde34"
+  },
+  "flipo": {
+    "commit": "6fea4eefe2deaa42706051d96a04ec9e36104696",
+    "path": "docs/flipo/main.js",
+    "repo": "crisp-game-lib-11-games",
+    "sha256": "129de9f42dbba67abee6fed2719ebc6f1c275b4533ed7fe0d1ca51c17ba042c2"
+  },
+  "floater": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/floater/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "39302942624c872b5c62b7046838886b19dd2e59c5e740611bd43047393adf54"
+  },
+  "floors5": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/floors5/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "acd2c50f35ab481a142e95717498c48b1dacdd42f0e164d06444582949b16c6c"
+  },
+  "foosan": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/foosan/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "dc9b3a035564801211b59fce2e9525200a64dd667ac250336933985ca4e2a068"
+  },
+  "footlaser": {
+    "commit": "6fea4eefe2deaa42706051d96a04ec9e36104696",
+    "path": "docs/footlaser/main.js",
+    "repo": "crisp-game-lib-11-games",
+    "sha256": "fa7c2bca07d72d6cc633f50b38641c68118b2d6c37e133c1500dfc6d0d90d22b"
+  },
+  "forfour": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/forfour/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "644db62e2321c9af82f9ae71e690b1a8a9f70687568dd10477fc34c1f9053c9b"
+  },
+  "fromtwosides": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/fromtwosides/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "0e5f5c54aaa56cbe87238b6760ae403fa4866ceda7b8ce05557f1766acac5153"
+  },
+  "froooog": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/froooog/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "59392e0ec83286cf09f4f6d8cc440fef71269cffed9c1ccfca67fa779f01c175"
+  },
+  "futurewake": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/futurewake/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "968cf384c7a5eecb5d68dccbb9faa7624c39dabefa7990cd39ffdff593c4a49d"
+  },
+  "gloop": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/gloop/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "7273ec48915962e71d453344e3310a65266489335d7b31e912f70639fcdf3d4e"
+  },
+  "golfme": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/golfme/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "98cf2aef856b7324b81bccb8d60c07a95965df042166a2106acf90384f7e4ebb"
+  },
+  "graveler": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/graveler/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "d44e613ed5dae813da914cf3e8a4e235cb5a7a41c23d5dc806323dc4e92413dd"
+  },
+  "grenadier": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/grenadier/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "9795d49f641f9130a19b9b7ee79c3eaf70b1ad462b21268015e53c5601479ae9"
+  },
+  "growth": {
+    "commit": "6fea4eefe2deaa42706051d96a04ec9e36104696",
+    "path": "docs/growth/main.js",
+    "repo": "crisp-game-lib-11-games",
+    "sha256": "6843c7ffa7f9fec3bc37efa5d11297a4d6fed392fdb806607454dc858c1d3e04"
+  },
+  "hitblowup": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/hitblowup/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "1f8fa5a70b700ee47322be5d4973adff6d614591c092bef555077521f6a337b2"
+  },
+  "hoppingp": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/hoppingp/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "6249ca400d487f243d96056d418441867b697b1aeeb026c695e88cce9dc4c020"
+  },
+  "hyperlaser": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/hyperlaser/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "0faf1a18460a16146b2975af7e99bfd481ca6acb59741f1f359577b5536efc92"
+  },
+  "infrange": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/infrange/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "93f0d997e465c8899fa28098b5947f3b67913e6be6f45c1fac50b412b5c6fdbb"
+  },
+  "interspace": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/interspace/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "8bb7fbacc2177954b2d77ca273437ce2f233f9a64fb38aaaee80a5de4cf13e2c"
+  },
+  "invincibleman": {
+    "commit": "6fea4eefe2deaa42706051d96a04ec9e36104696",
+    "path": "docs/invincibleman/main.js",
+    "repo": "crisp-game-lib-11-games",
+    "sha256": "46979fbbfa38334243880f4dd4e2ab9a7ac7c2d039fd28afd51636c2ae17903c"
+  },
+  "jugglingchain": {
+    "commit": "8c71950c93008235a7e63401aba66cbb67d82421",
+    "path": "docs/jugglingchain/main.js",
+    "repo": "crisp-game-lib-12-games",
+    "sha256": "eb36f51a0eb19df4fa507a9299d7a677b7ae4f0de97ee7931d59ca05d1355790"
+  },
+  "jujump": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/jujump/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "fb277a1d34622639f8f1d3aa4ecc8bb6254c910b105794249fd9cdefd54df035"
+  },
+  "jumpinbox": {
+    "commit": "8c71950c93008235a7e63401aba66cbb67d82421",
+    "path": "docs/jumpinbox/main.js",
+    "repo": "crisp-game-lib-12-games",
+    "sha256": "abde03cb39f49cba02f50a06e407d4ba105ea768569dc172ca48256eede67dc2"
+  },
+  "jumpon": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/jumpon/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "c3649098cd5022182a6cf67f9a766bc0ffa45ff2d909032fe0e2943e24e6d014"
+  },
+  "ladderdrop": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/ladderdrop/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "6b27c8548763633f64ba54c1a13d57fcde94e029fc22d2e5d16fc790651c49fc"
+  },
+  "laserfortress": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/laserfortress/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "760749cab8392079fcf5cbd2119710b317b7869fe6d329493bd2840c6b6aa111"
+  },
+  "liedown": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/liedown/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "9c1520b56909267d13e8b8a3ececd593c2447d934e1a60f318a2a9095053763a"
+  },
+  "lightdark": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/lightdark/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "6b0a6b5a01f40977808abdf2adb77446d601777d9a39df3a5df7575269d2252a"
+  },
+  "lland": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/lland/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "696fa1b2d6e2884d385aa282d2bf30c898ec2b4dc24a29f0cc6a96ff42eabd78"
+  },
+  "magnetblocks": {
+    "commit": "6fea4eefe2deaa42706051d96a04ec9e36104696",
+    "path": "docs/magnetblocks/main.js",
+    "repo": "crisp-game-lib-11-games",
+    "sha256": "fb6b43ce9f5810fa8243bdcf9c54aa458b7dc70462ed8b8072759526b854a21a"
+  },
+  "marusansi": {
+    "commit": "6fea4eefe2deaa42706051d96a04ec9e36104696",
+    "path": "docs/marusansi/main.js",
+    "repo": "crisp-game-lib-11-games",
+    "sha256": "e101ef73652ab11ebca4cb60a22be1f306fd8f3a40f4b45e2107b1748e3e7df6"
+  },
+  "meteoplanet": {
+    "commit": "6fea4eefe2deaa42706051d96a04ec9e36104696",
+    "path": "docs/meteoplanet/main.js",
+    "repo": "crisp-game-lib-11-games",
+    "sha256": "bd319692c488d08fbc31aef3c28b990bf8cc9047cbd1816a381eca84c4bb27da"
+  },
+  "mirrorfloor": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/mirrorfloor/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "03708aa5a34faf73c7d7a13757c3884d227fa05f18c5be90ff66ebf3c40a1058"
+  },
+  "monjum": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/monjum/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "5f5866b612400b2ecdcc4c9bbcbc4efbada6af1a823d241c25117193eda10e98"
+  },
+  "notturn": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/notturn/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "d3caeecbe9456b91b0c3948e4162e7d88f43ee8db3fee3c8a95ab357e1a6c66a"
+  },
+  "nsclimb": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/nsclimb/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "21b9fbf38890cf6bfbeb641f511289dddac53a9bce97e655742846ecdcb2e756"
+  },
+  "numberball": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/numberball/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "fff931cfe6647cad59104bb68554cf17b6ef571eb7d61c26215ba8c26f12d7c9"
+  },
+  "orbitman": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/orbitman/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "b7ae7be8aaf25d9645f32839c1cc39e6a856ddc8cfe06f502b83b8fc1fab7038"
+  },
+  "paintball": {
+    "commit": "6fea4eefe2deaa42706051d96a04ec9e36104696",
+    "path": "docs/paintball/main.js",
+    "repo": "crisp-game-lib-11-games",
+    "sha256": "431f9e95a61febd2f4f1ac884fef9f1e0fdff1e5f68a80ad640701df87bd3fe9"
+  },
+  "pairsdrop": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/pairsdrop/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "d4c227be74555d13a811a7f0b215490da6ecc57be85af2e9ff165fec50278334"
+  },
+  "pakupaku": {
+    "commit": "8c71950c93008235a7e63401aba66cbb67d82421",
+    "path": "docs/pakupaku/main.js",
+    "repo": "crisp-game-lib-12-games",
+    "sha256": "867ae7c54e2c7a2b6ead6806fefd0f008c16b46d5091d501f6ace0d1fe80b3fc"
+  },
+  "parking": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/parking/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "f72e7790d4d5d6cfbcd8bd831ae8466bd7666a3e30cedf956ebedd271ebe87e0"
+  },
+  "pfit": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/pfit/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "8eda6cbc83c06350bb0b4e4acf041f0e86643f7ac80ce35f12ca4025977745b5"
+  },
+  "photonline": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/photonline/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "4b2f4b3b922dd90d285e3aa4ba93de54e489a2606fc60a3755cedc1f46293a0c"
+  },
+  "pileup": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/pileup/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "f9d5d3938ddf73873427d54172793207fdb1e1742cafc3b6516549bcb964840b"
+  },
+  "pillars3d": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/pillars3d/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "6378bd94751ac1f7c1a5ea2ab488ff32a2e5508cfd29f1e730bee3458faaf114"
+  },
+  "pinclimb": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/pinclimb/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "3aa56189ff2152481f1efe1d5e4d0b795ff0b5fb176548817984742126f920ff"
+  },
+  "pizzaarrow": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/pizzaarrow/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "e1380cc364b99f6a9d8c940092c5899bbfa914f225a6df1bca487934dbafb762"
+  },
+  "pressm": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/pressm/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "53619be5f671aaf84da88f5852990c02c65535ed42208d760943dd60a7348b7a"
+  },
+  "pumppress": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/pumppress/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "b936502d00afbc0e5951d885d7da2a6b3961303186a08d518cb300e373bb2cb1"
+  },
+  "raid": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/raid/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "2d863c5ae1cfc4114e0884e6e5cfe30f7ae1caaed7b872859b3e8116600e903c"
+  },
+  "rbdrive": {
+    "commit": "6fea4eefe2deaa42706051d96a04ec9e36104696",
+    "path": "docs/rbdrive/main.js",
+    "repo": "crisp-game-lib-11-games",
+    "sha256": "b46e6678ccea53bccfbb6709999180fc3722768c81832dbb62c5d2d77cfb96d4"
+  },
+  "rebirth": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/rebirth/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "66b1ca281a1de0e4279460d29071d98fc6ee35b660f8329ecbe0694d1c6dc6b4"
+  },
+  "refbals": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/refbals/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "3af8c5f61bbe3709235493202a174cee70e7d21a39f5252b045460467a3d9164"
+  },
+  "regene": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/regene/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "1a22e497ef97384a5a7be5315f86f2d241f8ec5a112cec514784c4c1ac60cf7a"
+  },
+  "ringblast": {
+    "commit": "6fea4eefe2deaa42706051d96a04ec9e36104696",
+    "path": "docs/ringblast/main.js",
+    "repo": "crisp-game-lib-11-games",
+    "sha256": "31d420ac657d774a186bc107daad6a073a1b3257f712121506157403887ef66a"
+  },
+  "rolfrg": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/rolfrg/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "0c0f7da43b2000166d03e867436850c17095d47b86440f712b43a09ceeccda46"
+  },
+  "rollhold": {
+    "commit": "6fea4eefe2deaa42706051d96a04ec9e36104696",
+    "path": "docs/rollhold/main.js",
+    "repo": "crisp-game-lib-11-games",
+    "sha256": "58bae55d2b857efdb0e973610d63f772ccd164d28fb444f04f9facc68dfa72a0"
+  },
+  "rollnrope": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/rollnrope/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "7aec2ab043108f24740439ee855377cc12f95d2003a9f0c6d7c4b8fa89f9aa81"
+  },
+  "scaffold": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/scaffold/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "15f776dd18f28d5265761248c09b5146fd599d48e3cf653e0850ebec0b1ea43f"
+  },
+  "scrambird": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/scrambird/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "5cd06738f6b42c96b6e0cd0c951c738dce71344bdd15076512fd3b4e0d81163e"
+  },
+  "shiny": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/shiny/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "765f080adbc1661ffa81ec9c3aad174e07050261587cb0dddac9a1e66b532414"
+  },
+  "sighton": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/sighton/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "ec3e1cefbf7e50173d9b8750e631e38def29eda256d4c59d711ccc7db38f47c4"
+  },
+  "skyfloor": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/skyfloor/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "c12d83d9a0c8b292d88573670e90e12ceca9a35b4c32fc439d12cfd8d1f4bbb4"
+  },
+  "skygolf": {
+    "commit": "6fea4eefe2deaa42706051d96a04ec9e36104696",
+    "path": "docs/skygolf/main.js",
+    "repo": "crisp-game-lib-11-games",
+    "sha256": "820cbeb86c738dc1f508237982418e5a004929d6ae01063189e521bc2efb3b31"
+  },
+  "slalom": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/slalom/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "e2099c59bf7381a21f24fece670683c86aeded498af8967f9ef7eaf7657a8f5e"
+  },
+  "slanes": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/slanes/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "eff8fd0500df2e3d93a54f2813ed4afa8f4973f268fa5440d3c14892722e630f"
+  },
+  "slashes": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/slashes/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "51357568f085e8cba40c0ca43f4bff0ed264fcdc08d94ec653dcc0494a78d395"
+  },
+  "smilyangry": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/smilyangry/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "eb4e36f58dff1f7e497184ca7f0cc236c6c78b549b2a5fe0a59e4518442f2397"
+  },
+  "snake1": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/snake1/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "1ed929b9bed4a6dc883296b585e1a37a7eed1d9658f050325bc2fd2dbbfae5ae"
+  },
+  "spearain": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/spearain/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "abd5d110be53b43476aad1637b37f5a9057db306a5736185a51999433819b394"
+  },
+  "subjump": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/subjump/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "2a48281cb9eb28dadf6049f1d4022c363d34a955d9aa5fe15ce1e9d698cd6eec"
+  },
+  "survivor": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/survivor/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "b55352bd8b685b64e5e798a476c0675ebd668ba3d58afa78c37d3a1ce64c46e4"
+  },
+  "switchboard": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/switchboard/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "7468555d9b8a23a2fe7a19c715fc26742c3ff86c38aa789f26d4aebb463eb6ba"
+  },
+  "tapej": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/tapej/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "00b9c29b2f02823073d9a5a54e4f0630e63766cb74515d997480eed3840bb665"
+  },
+  "tarutobi": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/tarutobi/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "e0b313470d2192eda9b6df2098baf94f2748facbe9dc4888f158d94608e04283"
+  },
+  "throwm": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/throwm/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "da422c9aae25caa3e5492b2a8db2fd9da5af06381996d60b5cabb460085dc72c"
+  },
+  "thrustlr": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/thrustlr/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "2971702661c85e22e7bce2c51c32a98d2e2109eb153d3dd39ac1782040918465"
+  },
+  "thruststrafe": {
+    "commit": "8c71950c93008235a7e63401aba66cbb67d82421",
+    "path": "docs/thruststrafe/main.js",
+    "repo": "crisp-game-lib-12-games",
+    "sha256": "f34b456a752462caad0ae46eb146512edd9e117116e19d0063e5ab7252bb5c19"
+  },
+  "thunder": {
+    "commit": "8c71950c93008235a7e63401aba66cbb67d82421",
+    "path": "docs/thunder/main.js",
+    "repo": "crisp-game-lib-12-games",
+    "sha256": "b41dddb6baff7cf930e75fa8dec7194a396e8c4ee81674005f0f6070d84f82c6"
+  },
+  "tilted": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/tilted/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "3f81b079aeb9d75b4d419e631e8f6f4b938b40124e431d09e7c39f345d3ff412"
+  },
+  "timbertest": {
+    "commit": "8c71950c93008235a7e63401aba66cbb67d82421",
+    "path": "docs/timbertest/main.js",
+    "repo": "crisp-game-lib-12-games",
+    "sha256": "910599a85eab3063600297275fdc0bcd1e0893c9e6d8657ffd460a3fc9b226bf"
+  },
+  "totoge": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/totoge/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "cebe88c852574f89c89b57abf054a3febd0e520b87627a3569ebe88fe455ef38"
+  },
+  "turbulent": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/turbulent/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "ce7bf0eef2068790947db03e1b5baf4e36b790eac96c3bb1d7c66adccff4b635"
+  },
+  "twhols": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/twhols/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "7fe396579b8e62a1d3692a6c701d7fb14c0e81bedb992486f18b20d157a80e61"
+  },
+  "twinp": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/twinp/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "ac24729890b7b80cf2a21ed4dcba1133c21e9260704878b5e7fc6c21fc702481"
+  },
+  "twolane": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/twolane/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "d3386e01fec11c7c5478692401e18fe754e3bea43ed8120166988db9ef611e82"
+  },
+  "unctrl": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/unctrl/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "071f99f5fe2f1f7c00c86e618ee1f6b1e78a21fc87d0a62240f78441f369ae45"
+  },
+  "up1way": {
+    "commit": "8c71950c93008235a7e63401aba66cbb67d82421",
+    "path": "docs/up1way/main.js",
+    "repo": "crisp-game-lib-12-games",
+    "sha256": "0244716bf2da35871d1eeee32531d5fb55324f9bbf2e317cd790299d43f971df"
+  },
+  "updownpress": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/updownpress/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "3c43873a1d1ee321cbf2b4bfeb45054ae081bfa8ef2c50fe9de664de456a7ccf"
+  },
+  "upshot": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/upshot/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "4fde48f37161f5321672c0ec890c67b581ce7266b38e83bd3130a7da9ad27965"
+  },
+  "vhwalls": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/vhwalls/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "bd9a82324ff14277e9afb6ab9756eef2b015115b18099d7bfcd8073f9940bdd8"
+  },
+  "volt-keeper": {
+    "commit": "8c71950c93008235a7e63401aba66cbb67d82421",
+    "path": "docs/volt-keeper/main.js",
+    "repo": "crisp-game-lib-12-games",
+    "sha256": "15c36d8850dd33a4036658cf76bb4b7f7426b55abf3c3d0fabe54453ebe31214"
+  },
+  "zartan": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/zartan/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "84d697c646101643c5f7e68cf3f8509afca4fdda3f765e9fcacaea0ef18d1a2a"
+  },
+  "zigzagpressure": {
+    "commit": "8c71950c93008235a7e63401aba66cbb67d82421",
+    "path": "docs/zigzagpressure/main.js",
+    "repo": "crisp-game-lib-12-games",
+    "sha256": "b3bcae7842032610bcfe5318416127ef44fb519d676f4a6d5a0291459d91338b"
+  },
+  "zoneb": {
+    "commit": "4df7621bdacd97e6f66ce481902d2188d02b9930",
+    "path": "docs/zoneb/main.js",
+    "repo": "crisp-game-lib",
+    "sha256": "3693d4f91c0ba1841fc202ff6e9cbd6245e247f5ae77f261cb963e84afec81b3"
+  }
+}

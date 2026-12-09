@@ -1,0 +1,14 @@
+{
+  "actions": [
+    [
+      "screenshot",
+      {}
+    ]
+  ],
+  "states": [
+    {
+      "layout": "Menu",
+      "score": 0
+    }
+  ]
+}

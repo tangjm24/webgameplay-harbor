@@ -1,0 +1,16 @@
+{
+  "instances": 262,
+  "qualified": 189,
+  "playwright": "1.65.3",
+  "field_mismatches": {
+    "qualified": [],
+    "reason": [],
+    "threshold": [],
+    "probe": [],
+    "witness": [],
+    "replay": [],
+    "frame_sha256": [],
+    "empty": [],
+    "idle": []
+  }
+}

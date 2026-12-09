@@ -1,0 +1,105 @@
+{
+  "resources": {
+    "Build/WebGL.framework.js": 437504,
+    "Build/WebGL.loader.js": 20680,
+    "index.html": 4385,
+    "Build/WebGL.data": 26417500,
+    "Build/WebGL.wasm": 37429888,
+    "TemplateData/progress-bar-empty-dark.png": 96,
+    "TemplateData/progress-bar-full-dark.png": 74,
+    "TemplateData/unity-logo-dark.png": 3815
+  },
+  "actions": [
+    [
+      "wait",
+      {
+        "ms": 5000
+      }
+    ],
+    [
+      "wait",
+      {
+        "ms": 5000
+      }
+    ],
+    [
+      "wait",
+      {
+        "ms": 5000
+      }
+    ],
+    [
+      "click",
+      {
+        "x": 550,
+        "y": 710
+      }
+    ],
+    [
+      "click",
+      {
+        "x": 550,
+        "y": 620
+      }
+    ],
+    [
+      "click",
+      {
+        "x": 550,
+        "y": 630
+      }
+    ],
+    [
+      "click",
+      {
+        "x": 550,
+        "y": 710
+      }
+    ],
+    [
+      "click",
+      {
+        "x": 550,
+        "y": 620
+      }
+    ],
+    [
+      "click",
+      {
+        "x": 550,
+        "y": 630
+      }
+    ],
+    [
+      "drag",
+      {
+        "x": 480,
+        "y": 425,
+        "end_x": 655,
+        "end_y": 425
+      }
+    ],
+    [
+      "key_press",
+      {
+        "key": "ArrowRight"
+      }
+    ],
+    [
+      "wait",
+      {
+        "ms": 1200
+      }
+    ]
+  ],
+  "errors": [],
+  "blocked": [
+    "https://img.y8.com/prevent-keys.js",
+    "https://cdn.y8.com/minimal-sdk/2-0/y8.min.js",
+    "https://config.uca.cloud.unity3d.com",
+    "https://data-optout-service.uca.cloud.unity3d.com/player/opt_out",
+    "https://cdp.cloud.unity3d.com/v1/events",
+    "https://cdp.cloud.unity3d.com/v1/events",
+    "https://cdp.cloud.unity3d.com/v1/events"
+  ]
+}

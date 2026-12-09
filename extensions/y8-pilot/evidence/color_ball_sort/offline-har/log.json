@@ -1,0 +1,99 @@
+{
+  "entry": "https://storage.y8.com/y8-studio/unity_webgl/Gani/color_ball_sort_v8/?key=y8&value=default",
+  "actions": [
+    [
+      "screenshot",
+      {}
+    ],
+    [
+      "click",
+      {
+        "x": 550,
+        "y": 677
+      }
+    ],
+    [
+      "click",
+      {
+        "x": 550,
+        "y": 700
+      }
+    ],
+    [
+      "click",
+      {
+        "x": 470,
+        "y": 460
+      }
+    ],
+    [
+      "click",
+      {
+        "x": 610,
+        "y": 460
+      }
+    ],
+    [
+      "click",
+      {
+        "x": 550,
+        "y": 677
+      }
+    ],
+    [
+      "click",
+      {
+        "x": 550,
+        "y": 700
+      }
+    ],
+    [
+      "click",
+      {
+        "x": 470,
+        "y": 460
+      }
+    ],
+    [
+      "click",
+      {
+        "x": 610,
+        "y": 460
+      }
+    ],
+    [
+      "drag",
+      {
+        "x": 480,
+        "y": 425,
+        "end_x": 655,
+        "end_y": 425
+      }
+    ],
+    [
+      "key_press",
+      {
+        "key": "ArrowRight"
+      }
+    ],
+    [
+      "click",
+      {
+        "x": 495,
+        "y": 410
+      }
+    ],
+    [
+      "wait",
+      {
+        "ms": 1300
+      }
+    ]
+  ],
+  "errors": [
+    "WebAssembly.instantiate(): BufferSource argument is empty) at Error"
+  ],
+  "blocked": [
+    "https://img.y8.com/prevent-keys.js"
+  ]
+}

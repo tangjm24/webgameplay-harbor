@@ -1,0 +1,85 @@
+{
+  "entry": "https://storage.y8.com/y8-studio/unity_webgl/Gani/moto_flip_race_v4/?key=y8&ratio_tolerant=true&value=default",
+  "actions": [
+    [
+      "screenshot",
+      {}
+    ],
+    [
+      "click",
+      {
+        "x": 350,
+        "y": 510
+      }
+    ],
+    [
+      "click",
+      {
+        "x": 550,
+        "y": 570
+      }
+    ],
+    [
+      "click",
+      {
+        "x": 570,
+        "y": 430
+      }
+    ],
+    [
+      "click",
+      {
+        "x": 350,
+        "y": 510
+      }
+    ],
+    [
+      "click",
+      {
+        "x": 550,
+        "y": 570
+      }
+    ],
+    [
+      "click",
+      {
+        "x": 570,
+        "y": 430
+      }
+    ],
+    [
+      "drag",
+      {
+        "x": 480,
+        "y": 425,
+        "end_x": 655,
+        "end_y": 425
+      }
+    ],
+    [
+      "key_press",
+      {
+        "key": "ArrowRight"
+      }
+    ],
+    [
+      "click",
+      {
+        "x": 495,
+        "y": 410
+      }
+    ],
+    [
+      "wait",
+      {
+        "ms": 1300
+      }
+    ]
+  ],
+  "errors": [
+    "WebAssembly.instantiate(): BufferSource argument is empty) at Error"
+  ],
+  "blocked": [
+    "https://img.y8.com/prevent-keys.js"
+  ]
+}

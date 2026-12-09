@@ -1,0 +1,735 @@
+[
+  {
+    "step": 1,
+    "tool": "screenshot",
+    "args": {},
+    "start_s": 0.0,
+    "end_s": 2.41
+  },
+  {
+    "step": 2,
+    "tool": "click",
+    "args": {
+      "x": 851,
+      "y": 704,
+      "button": "left",
+      "hold_ms": 50
+    },
+    "start_s": 5.62,
+    "end_s": 8.37
+  },
+  {
+    "step": 3,
+    "tool": "wait",
+    "args": {
+      "ms": 4500
+    },
+    "start_s": 12.46,
+    "end_s": 19.96
+  },
+  {
+    "step": 4,
+    "tool": "drag",
+    "args": {
+      "x": 785,
+      "y": 404,
+      "end_x": 956,
+      "end_y": 404,
+      "button": "left",
+      "duration_ms": 500,
+      "steps": 16
+    },
+    "start_s": 28.24,
+    "end_s": 31.43
+  },
+  {
+    "step": 5,
+    "tool": "drag",
+    "args": {
+      "x": 260,
+      "y": 600,
+      "end_x": 980,
+      "end_y": 600,
+      "button": "left",
+      "duration_ms": 1000,
+      "steps": 16
+    },
+    "start_s": 35.23,
+    "end_s": 38.77
+  },
+  {
+    "step": 6,
+    "tool": "drag",
+    "args": {
+      "x": 260,
+      "y": 600,
+      "end_x": 960,
+      "end_y": 600,
+      "button": "left",
+      "duration_ms": 500,
+      "steps": 16
+    },
+    "start_s": 46.49,
+    "end_s": 49.03
+  },
+  {
+    "step": 7,
+    "tool": "drag",
+    "args": {
+      "x": 260,
+      "y": 600,
+      "end_x": 960,
+      "end_y": 600,
+      "button": "left",
+      "duration_ms": 500,
+      "steps": 16
+    },
+    "start_s": 52.35,
+    "end_s": 54.88
+  },
+  {
+    "step": 8,
+    "tool": "drag",
+    "args": {
+      "x": 850,
+      "y": 200,
+      "end_x": 850,
+      "end_y": 700,
+      "button": "left",
+      "duration_ms": 600,
+      "steps": 16
+    },
+    "start_s": 58.07,
+    "end_s": 60.7
+  },
+  {
+    "step": 9,
+    "tool": "click",
+    "args": {
+      "x": 78,
+      "y": 56,
+      "button": "left",
+      "hold_ms": 50
+    },
+    "start_s": 80.75,
+    "end_s": 82.66
+  },
+  {
+    "step": 10,
+    "tool": "click",
+    "args": {
+      "x": 851,
+      "y": 705,
+      "button": "left",
+      "hold_ms": 50
+    },
+    "start_s": 86.25,
+    "end_s": 87.78
+  },
+  {
+    "step": 11,
+    "tool": "wait",
+    "args": {
+      "ms": 1000
+    },
+    "start_s": 90.78,
+    "end_s": 92.64
+  },
+  {
+    "step": 12,
+    "tool": "wait",
+    "args": {
+      "ms": 3000
+    },
+    "start_s": 98.14,
+    "end_s": 102.03
+  },
+  {
+    "step": 13,
+    "tool": "drag",
+    "args": {
+      "x": 200,
+      "y": 650,
+      "end_x": 900,
+      "end_y": 650,
+      "button": "left",
+      "duration_ms": 1200,
+      "steps": 60
+    },
+    "start_s": 111.59,
+    "end_s": 117.47
+  },
+  {
+    "step": 14,
+    "tool": "drag",
+    "args": {
+      "x": 200,
+      "y": 650,
+      "end_x": 900,
+      "end_y": 650,
+      "button": "left",
+      "duration_ms": 1200,
+      "steps": 60
+    },
+    "start_s": 121.23,
+    "end_s": 126.97
+  },
+  {
+    "step": 15,
+    "tool": "drag",
+    "args": {
+      "x": 200,
+      "y": 650,
+      "end_x": 900,
+      "end_y": 650,
+      "button": "left",
+      "duration_ms": 1200,
+      "steps": 60
+    },
+    "start_s": 129.93,
+    "end_s": 135.95
+  },
+  {
+    "step": 16,
+    "tool": "drag",
+    "args": {
+      "x": 850,
+      "y": 720,
+      "end_x": 850,
+      "end_y": 120,
+      "button": "left",
+      "duration_ms": 1200,
+      "steps": 60
+    },
+    "start_s": 139.89,
+    "end_s": 146.03
+  },
+  {
+    "step": 17,
+    "tool": "click",
+    "args": {
+      "x": 1024,
+      "y": 58,
+      "button": "left",
+      "hold_ms": 50
+    },
+    "start_s": 195.82,
+    "end_s": 204.26
+  },
+  {
+    "step": 18,
+    "tool": "wait",
+    "args": {
+      "ms": 3000
+    },
+    "start_s": 207.29,
+    "end_s": 211.93
+  },
+  {
+    "step": 19,
+    "tool": "wait",
+    "args": {
+      "ms": 5000
+    },
+    "start_s": 216.03,
+    "end_s": 224.07
+  },
+  {
+    "step": 20,
+    "tool": "drag",
+    "args": {
+      "x": 900,
+      "y": 650,
+      "end_x": 200,
+      "end_y": 650,
+      "button": "left",
+      "duration_ms": 1200,
+      "steps": 60
+    },
+    "start_s": 242.67,
+    "end_s": 249.52
+  },
+  {
+    "step": 21,
+    "tool": "drag",
+    "args": {
+      "x": 850,
+      "y": 120,
+      "end_x": 850,
+      "end_y": 720,
+      "button": "left",
+      "duration_ms": 1200,
+      "steps": 60
+    },
+    "start_s": 256.68,
+    "end_s": 263.29
+  },
+  {
+    "step": 22,
+    "tool": "drag",
+    "args": {
+      "x": 150,
+      "y": 650,
+      "end_x": 1000,
+      "end_y": 650,
+      "button": "left",
+      "duration_ms": 1000,
+      "steps": 60
+    },
+    "start_s": 272.83,
+    "end_s": 279.48
+  },
+  {
+    "step": 23,
+    "tool": "drag",
+    "args": {
+      "x": 150,
+      "y": 350,
+      "end_x": 1000,
+      "end_y": 650,
+      "button": "left",
+      "duration_ms": 1000,
+      "steps": 60
+    },
+    "start_s": 283.18,
+    "end_s": 290.35
+  },
+  {
+    "step": 24,
+    "tool": "drag",
+    "args": {
+      "x": 150,
+      "y": 650,
+      "end_x": 1000,
+      "end_y": 650,
+      "button": "left",
+      "duration_ms": 1000,
+      "steps": 60
+    },
+    "start_s": 294.35,
+    "end_s": 300.62
+  },
+  {
+    "step": 26,
+    "tool": "screenshot",
+    "args": {},
+    "start_s": 485.98,
+    "end_s": 487.06
+  },
+  {
+    "step": 27,
+    "tool": "click",
+    "args": {
+      "x": 490,
+      "y": 419,
+      "button": "left",
+      "hold_ms": 50
+    },
+    "start_s": 493.57,
+    "end_s": 495.11
+  },
+  {
+    "step": 28,
+    "tool": "click_sequence",
+    "args": {
+      "points": [
+        {
+          "x": 483,
+          "y": 475,
+          "after_ms": 350
+        },
+        {
+          "x": 546,
+          "y": 308,
+          "after_ms": 500
+        }
+      ]
+    },
+    "start_s": 689.15,
+    "end_s": 695.07
+  },
+  {
+    "step": 29,
+    "tool": "move",
+    "args": {
+      "x": 540,
+      "y": 307
+    },
+    "start_s": 721.69,
+    "end_s": 723.78
+  },
+  {
+    "step": 30,
+    "tool": "click",
+    "args": {
+      "x": 540,
+      "y": 307,
+      "button": "left",
+      "hold_ms": 50
+    },
+    "start_s": 728.84,
+    "end_s": 730.96
+  },
+  {
+    "step": 31,
+    "tool": "click",
+    "args": {
+      "x": 483,
+      "y": 475,
+      "button": "left",
+      "hold_ms": 50
+    },
+    "start_s": 751.67,
+    "end_s": 753.9
+  },
+  {
+    "step": 32,
+    "tool": "click_sequence",
+    "args": {
+      "points": [
+        {
+          "x": 423,
+          "y": 341,
+          "after_ms": 100
+        },
+        {
+          "x": 595,
+          "y": 393,
+          "after_ms": 650
+        },
+        {
+          "x": 579,
+          "y": 453,
+          "after_ms": 100
+        },
+        {
+          "x": 405,
+          "y": 394,
+          "after_ms": 650
+        },
+        {
+          "x": 420,
+          "y": 514,
+          "after_ms": 100
+        },
+        {
+          "x": 587,
+          "y": 574,
+          "after_ms": 650
+        },
+        {
+          "x": 420,
+          "y": 514,
+          "after_ms": 100
+        },
+        {
+          "x": 587,
+          "y": 574,
+          "after_ms": 650
+        },
+        {
+          "x": 405,
+          "y": 394,
+          "after_ms": 100
+        },
+        {
+          "x": 420,
+          "y": 514,
+          "after_ms": 650
+        },
+        {
+          "x": 667,
+          "y": 285,
+          "after_ms": 100
+        },
+        {
+          "x": 511,
+          "y": 242,
+          "after_ms": 650
+        }
+      ]
+    },
+    "start_s": 814.54,
+    "end_s": 831.86
+  },
+  {
+    "step": 33,
+    "tool": "click_sequence",
+    "args": {
+      "points": [
+        {
+          "x": 587,
+          "y": 574,
+          "after_ms": 100
+        },
+        {
+          "x": 420,
+          "y": 514,
+          "after_ms": 650
+        },
+        {
+          "x": 423,
+          "y": 341,
+          "after_ms": 100
+        },
+        {
+          "x": 595,
+          "y": 393,
+          "after_ms": 650
+        },
+        {
+          "x": 579,
+          "y": 453,
+          "after_ms": 100
+        },
+        {
+          "x": 405,
+          "y": 394,
+          "after_ms": 650
+        },
+        {
+          "x": 423,
+          "y": 341,
+          "after_ms": 100
+        },
+        {
+          "x": 595,
+          "y": 393,
+          "after_ms": 650
+        },
+        {
+          "x": 579,
+          "y": 453,
+          "after_ms": 100
+        },
+        {
+          "x": 587,
+          "y": 574,
+          "after_ms": 650
+        },
+        {
+          "x": 405,
+          "y": 394,
+          "after_ms": 100
+        },
+        {
+          "x": 579,
+          "y": 453,
+          "after_ms": 650
+        }
+      ]
+    },
+    "start_s": 837.65,
+    "end_s": 849.43
+  },
+  {
+    "step": 34,
+    "tool": "click_sequence",
+    "args": {
+      "points": [
+        {
+          "x": 667,
+          "y": 285,
+          "after_ms": 100
+        },
+        {
+          "x": 511,
+          "y": 242,
+          "after_ms": 650
+        },
+        {
+          "x": 667,
+          "y": 285,
+          "after_ms": 100
+        },
+        {
+          "x": 511,
+          "y": 242,
+          "after_ms": 650
+        },
+        {
+          "x": 420,
+          "y": 514,
+          "after_ms": 100
+        },
+        {
+          "x": 587,
+          "y": 574,
+          "after_ms": 650
+        },
+        {
+          "x": 423,
+          "y": 341,
+          "after_ms": 100
+        },
+        {
+          "x": 595,
+          "y": 393,
+          "after_ms": 650
+        },
+        {
+          "x": 423,
+          "y": 341,
+          "after_ms": 100
+        },
+        {
+          "x": 595,
+          "y": 393,
+          "after_ms": 650
+        },
+        {
+          "x": 405,
+          "y": 394,
+          "after_ms": 100
+        },
+        {
+          "x": 579,
+          "y": 453,
+          "after_ms": 650
+        }
+      ]
+    },
+    "start_s": 858.57,
+    "end_s": 870.07
+  },
+  {
+    "step": 35,
+    "tool": "click_sequence",
+    "args": {
+      "points": [
+        {
+          "x": 405,
+          "y": 394,
+          "after_ms": 100
+        },
+        {
+          "x": 420,
+          "y": 514,
+          "after_ms": 650
+        },
+        {
+          "x": 405,
+          "y": 394,
+          "after_ms": 100
+        },
+        {
+          "x": 420,
+          "y": 514,
+          "after_ms": 650
+        },
+        {
+          "x": 667,
+          "y": 285,
+          "after_ms": 100
+        },
+        {
+          "x": 511,
+          "y": 242,
+          "after_ms": 650
+        },
+        {
+          "x": 667,
+          "y": 285,
+          "after_ms": 100
+        },
+        {
+          "x": 511,
+          "y": 242,
+          "after_ms": 650
+        },
+        {
+          "x": 405,
+          "y": 394,
+          "after_ms": 100
+        },
+        {
+          "x": 579,
+          "y": 453,
+          "after_ms": 650
+        },
+        {
+          "x": 405,
+          "y": 394,
+          "after_ms": 100
+        },
+        {
+          "x": 420,
+          "y": 514,
+          "after_ms": 650
+        }
+      ]
+    },
+    "start_s": 875.12,
+    "end_s": 886.67
+  },
+  {
+    "step": 36,
+    "tool": "click_sequence",
+    "args": {
+      "points": [
+        {
+          "x": 405,
+          "y": 394,
+          "after_ms": 100
+        },
+        {
+          "x": 420,
+          "y": 514,
+          "after_ms": 800
+        },
+        {
+          "x": 579,
+          "y": 453,
+          "after_ms": 100
+        },
+        {
+          "x": 405,
+          "y": 394,
+          "after_ms": 800
+        },
+        {
+          "x": 423,
+          "y": 341,
+          "after_ms": 100
+        },
+        {
+          "x": 595,
+          "y": 393,
+          "after_ms": 800
+        },
+        {
+          "x": 423,
+          "y": 341,
+          "after_ms": 100
+        },
+        {
+          "x": 595,
+          "y": 393,
+          "after_ms": 800
+        },
+        {
+          "x": 405,
+          "y": 394,
+          "after_ms": 100
+        },
+        {
+          "x": 420,
+          "y": 514,
+          "after_ms": 800
+        },
+        {
+          "x": 405,
+          "y": 394,
+          "after_ms": 100
+        },
+        {
+          "x": 420,
+          "y": 514,
+          "after_ms": 800
+        }
+      ]
+    },
+    "start_s": 893.46,
+    "end_s": 905.8
+  }
+]

@@ -1,0 +1,2138 @@
+[
+  {
+    "id": "sokoban-0-a",
+    "family": "mirror-0",
+    "seed": 0,
+    "board": [
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        2,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        4,
+        1,
+        0,
+        3,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "witness": [
+      "ArrowUp",
+      "ArrowRight",
+      "ArrowRight",
+      "ArrowUp",
+      "ArrowRight",
+      "ArrowDown"
+    ],
+    "shortest_keys": 6,
+    "empty_level": 1,
+    "positive_level": 2,
+    "cross_level": 1,
+    "qualified": true
+  },
+  {
+    "id": "sokoban-0-b",
+    "family": "mirror-0",
+    "seed": 0,
+    "board": [
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        2,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        3,
+        0,
+        1,
+        4,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "witness": [
+      "ArrowUp",
+      "ArrowLeft",
+      "ArrowLeft",
+      "ArrowUp",
+      "ArrowLeft",
+      "ArrowDown"
+    ],
+    "shortest_keys": 6,
+    "empty_level": 1,
+    "positive_level": 2,
+    "cross_level": 1,
+    "qualified": true
+  },
+  {
+    "id": "sokoban-1-a",
+    "family": "mirror-1",
+    "seed": 1,
+    "board": [
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        3,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        2,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        4,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "witness": [
+      "ArrowRight",
+      "ArrowUp",
+      "ArrowRight",
+      "ArrowUp",
+      "ArrowDown",
+      "ArrowRight",
+      "ArrowRight",
+      "ArrowUp",
+      "ArrowUp",
+      "ArrowLeft",
+      "ArrowLeft"
+    ],
+    "shortest_keys": 11,
+    "empty_level": 1,
+    "positive_level": 2,
+    "cross_level": 1,
+    "qualified": true
+  },
+  {
+    "id": "sokoban-1-b",
+    "family": "mirror-1",
+    "seed": 1,
+    "board": [
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        3,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        2,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        4,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "witness": [
+      "ArrowLeft",
+      "ArrowUp",
+      "ArrowLeft",
+      "ArrowUp",
+      "ArrowDown",
+      "ArrowLeft",
+      "ArrowLeft",
+      "ArrowUp",
+      "ArrowUp",
+      "ArrowRight",
+      "ArrowRight"
+    ],
+    "shortest_keys": 11,
+    "empty_level": 1,
+    "positive_level": 2,
+    "cross_level": 1,
+    "qualified": true
+  },
+  {
+    "id": "sokoban-2-a",
+    "family": "mirror-2",
+    "seed": 2,
+    "board": [
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        4,
+        0,
+        0,
+        3,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        2,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "witness": [
+      "ArrowLeft",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowRight",
+      "ArrowRight",
+      "ArrowUp",
+      "ArrowDown",
+      "ArrowLeft",
+      "ArrowLeft",
+      "ArrowUp",
+      "ArrowUp",
+      "ArrowRight",
+      "ArrowRight",
+      "ArrowRight"
+    ],
+    "shortest_keys": 14,
+    "empty_level": 1,
+    "positive_level": 2,
+    "cross_level": 1,
+    "qualified": true
+  },
+  {
+    "id": "sokoban-2-b",
+    "family": "mirror-2",
+    "seed": 2,
+    "board": [
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        3,
+        0,
+        0,
+        4,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        2,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "witness": [
+      "ArrowLeft",
+      "ArrowLeft",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowRight",
+      "ArrowUp",
+      "ArrowDown",
+      "ArrowRight",
+      "ArrowRight",
+      "ArrowUp",
+      "ArrowUp",
+      "ArrowLeft",
+      "ArrowLeft",
+      "ArrowLeft"
+    ],
+    "shortest_keys": 14,
+    "empty_level": 1,
+    "positive_level": 2,
+    "cross_level": 1,
+    "qualified": true
+  },
+  {
+    "id": "sokoban-3-a",
+    "family": "mirror-3",
+    "seed": 3,
+    "board": [
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        4,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        3,
+        2,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "witness": [
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowRight",
+      "ArrowUp",
+      "ArrowLeft",
+      "ArrowUp",
+      "ArrowUp",
+      "ArrowRight",
+      "ArrowRight",
+      "ArrowDown",
+      "ArrowLeft",
+      "ArrowUp",
+      "ArrowLeft",
+      "ArrowDown"
+    ],
+    "shortest_keys": 15,
+    "empty_level": 1,
+    "positive_level": 2,
+    "cross_level": 1,
+    "qualified": true
+  },
+  {
+    "id": "sokoban-3-b",
+    "family": "mirror-3",
+    "seed": 3,
+    "board": [
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        4,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        2,
+        3,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "witness": [
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowLeft",
+      "ArrowUp",
+      "ArrowRight",
+      "ArrowUp",
+      "ArrowUp",
+      "ArrowLeft",
+      "ArrowLeft",
+      "ArrowDown",
+      "ArrowRight",
+      "ArrowUp",
+      "ArrowRight",
+      "ArrowDown"
+    ],
+    "shortest_keys": 15,
+    "empty_level": 1,
+    "positive_level": 2,
+    "cross_level": 1,
+    "qualified": true
+  },
+  {
+    "id": "sokoban-4-a",
+    "family": "mirror-4",
+    "seed": 4,
+    "board": [
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        2,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        3,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        4,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "witness": [
+      "ArrowUp",
+      "ArrowRight",
+      "ArrowRight",
+      "ArrowUp",
+      "ArrowLeft",
+      "ArrowRight",
+      "ArrowRight",
+      "ArrowUp",
+      "ArrowUp",
+      "ArrowLeft",
+      "ArrowLeft",
+      "ArrowLeft",
+      "ArrowDown",
+      "ArrowDown"
+    ],
+    "shortest_keys": 14,
+    "empty_level": 1,
+    "positive_level": 2,
+    "cross_level": 1,
+    "qualified": true
+  },
+  {
+    "id": "sokoban-4-b",
+    "family": "mirror-4",
+    "seed": 4,
+    "board": [
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        2,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        3,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        4,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "witness": [
+      "ArrowUp",
+      "ArrowLeft",
+      "ArrowLeft",
+      "ArrowUp",
+      "ArrowRight",
+      "ArrowLeft",
+      "ArrowLeft",
+      "ArrowUp",
+      "ArrowUp",
+      "ArrowRight",
+      "ArrowRight",
+      "ArrowRight",
+      "ArrowDown",
+      "ArrowDown"
+    ],
+    "shortest_keys": 14,
+    "empty_level": 1,
+    "positive_level": 2,
+    "cross_level": 1,
+    "qualified": true
+  },
+  {
+    "id": "sokoban-5-a",
+    "family": "mirror-5",
+    "seed": 5,
+    "board": [
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        2,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        3,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        4,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "witness": [
+      "ArrowLeft",
+      "ArrowUp",
+      "ArrowLeft",
+      "ArrowLeft",
+      "ArrowUp",
+      "ArrowUp",
+      "ArrowRight",
+      "ArrowRight",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowLeft",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowRight",
+      "ArrowRight",
+      "ArrowUp",
+      "ArrowLeft",
+      "ArrowDown",
+      "ArrowLeft",
+      "ArrowUp",
+      "ArrowRight",
+      "ArrowUp",
+      "ArrowLeft"
+    ],
+    "shortest_keys": 23,
+    "empty_level": 1,
+    "positive_level": 2,
+    "cross_level": 1,
+    "qualified": true
+  },
+  {
+    "id": "sokoban-5-b",
+    "family": "mirror-5",
+    "seed": 5,
+    "board": [
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        2,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        3,
+        0,
+        1
+      ],
+      [
+        1,
+        4,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "witness": [
+      "ArrowRight",
+      "ArrowUp",
+      "ArrowRight",
+      "ArrowRight",
+      "ArrowUp",
+      "ArrowUp",
+      "ArrowLeft",
+      "ArrowLeft",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowRight",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowLeft",
+      "ArrowLeft",
+      "ArrowUp",
+      "ArrowRight",
+      "ArrowDown",
+      "ArrowRight",
+      "ArrowUp",
+      "ArrowLeft",
+      "ArrowUp",
+      "ArrowRight"
+    ],
+    "shortest_keys": 23,
+    "empty_level": 1,
+    "positive_level": 2,
+    "cross_level": 1,
+    "qualified": true
+  },
+  {
+    "id": "sokoban-6-a",
+    "family": "mirror-6",
+    "seed": 6,
+    "board": [
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        2,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        3,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        4,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "witness": [
+      "ArrowRight",
+      "ArrowUp",
+      "ArrowUp",
+      "ArrowLeft",
+      "ArrowUp",
+      "ArrowLeft",
+      "ArrowDown"
+    ],
+    "shortest_keys": 7,
+    "empty_level": 1,
+    "positive_level": 2,
+    "cross_level": 1,
+    "qualified": true
+  },
+  {
+    "id": "sokoban-6-b",
+    "family": "mirror-6",
+    "seed": 6,
+    "board": [
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        2,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        3,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        4,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "witness": [
+      "ArrowLeft",
+      "ArrowUp",
+      "ArrowUp",
+      "ArrowRight",
+      "ArrowUp",
+      "ArrowRight",
+      "ArrowDown"
+    ],
+    "shortest_keys": 7,
+    "empty_level": 1,
+    "positive_level": 2,
+    "cross_level": 1,
+    "qualified": true
+  },
+  {
+    "id": "sokoban-7-a",
+    "family": "mirror-7",
+    "seed": 7,
+    "board": [
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        3,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        2,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        4,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "witness": [
+      "ArrowRight",
+      "ArrowUp",
+      "ArrowUp",
+      "ArrowRight",
+      "ArrowUp",
+      "ArrowUp",
+      "ArrowLeft",
+      "ArrowLeft",
+      "ArrowDown",
+      "ArrowRight",
+      "ArrowUp",
+      "ArrowRight",
+      "ArrowDown"
+    ],
+    "shortest_keys": 13,
+    "empty_level": 1,
+    "positive_level": 2,
+    "cross_level": 1,
+    "qualified": true
+  },
+  {
+    "id": "sokoban-7-b",
+    "family": "mirror-7",
+    "seed": 7,
+    "board": [
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        3,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        2,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        4,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "witness": [
+      "ArrowLeft",
+      "ArrowUp",
+      "ArrowUp",
+      "ArrowLeft",
+      "ArrowUp",
+      "ArrowUp",
+      "ArrowRight",
+      "ArrowRight",
+      "ArrowDown",
+      "ArrowLeft",
+      "ArrowUp",
+      "ArrowLeft",
+      "ArrowDown"
+    ],
+    "shortest_keys": 13,
+    "empty_level": 1,
+    "positive_level": 2,
+    "cross_level": 1,
+    "qualified": true
+  },
+  {
+    "id": "sokoban-8-a",
+    "family": "mirror-8",
+    "seed": 8,
+    "board": [
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        4,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        2,
+        3,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "witness": [
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowLeft",
+      "ArrowLeft",
+      "ArrowUp",
+      "ArrowRight"
+    ],
+    "shortest_keys": 6,
+    "empty_level": 1,
+    "positive_level": 2,
+    "cross_level": 1,
+    "qualified": true
+  },
+  {
+    "id": "sokoban-8-b",
+    "family": "mirror-8",
+    "seed": 8,
+    "board": [
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        4,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        3,
+        2,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "witness": [
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowRight",
+      "ArrowRight",
+      "ArrowUp",
+      "ArrowLeft"
+    ],
+    "shortest_keys": 6,
+    "empty_level": 1,
+    "positive_level": 2,
+    "cross_level": 1,
+    "qualified": true
+  },
+  {
+    "id": "sokoban-9-a",
+    "family": "mirror-9",
+    "seed": 9,
+    "board": [
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        2,
+        1
+      ],
+      [
+        1,
+        0,
+        4,
+        1,
+        0,
+        3,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "witness": [
+      "ArrowUp",
+      "ArrowUp",
+      "ArrowRight",
+      "ArrowRight",
+      "ArrowRight",
+      "ArrowDown"
+    ],
+    "shortest_keys": 6,
+    "empty_level": 1,
+    "positive_level": 2,
+    "cross_level": 1,
+    "qualified": true
+  },
+  {
+    "id": "sokoban-9-b",
+    "family": "mirror-9",
+    "seed": 9,
+    "board": [
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        2,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        3,
+        0,
+        1,
+        4,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "witness": [
+      "ArrowUp",
+      "ArrowUp",
+      "ArrowLeft",
+      "ArrowLeft",
+      "ArrowLeft",
+      "ArrowDown"
+    ],
+    "shortest_keys": 6,
+    "empty_level": 1,
+    "positive_level": 2,
+    "cross_level": 1,
+    "qualified": true
+  },
+  {
+    "id": "sokoban-10-a",
+    "family": "mirror-10",
+    "seed": 10,
+    "board": [
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        2,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        4,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        3,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "witness": [
+      "ArrowDown",
+      "ArrowRight",
+      "ArrowRight",
+      "ArrowUp",
+      "ArrowUp",
+      "ArrowRight",
+      "ArrowRight",
+      "ArrowUp",
+      "ArrowLeft",
+      "ArrowUp",
+      "ArrowLeft",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowRight",
+      "ArrowDown",
+      "ArrowLeft",
+      "ArrowLeft"
+    ],
+    "shortest_keys": 18,
+    "empty_level": 1,
+    "positive_level": 2,
+    "cross_level": 1,
+    "qualified": true
+  },
+  {
+    "id": "sokoban-10-b",
+    "family": "mirror-10",
+    "seed": 10,
+    "board": [
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        2,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        4,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        3,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "witness": [
+      "ArrowDown",
+      "ArrowLeft",
+      "ArrowLeft",
+      "ArrowUp",
+      "ArrowUp",
+      "ArrowLeft",
+      "ArrowLeft",
+      "ArrowUp",
+      "ArrowRight",
+      "ArrowUp",
+      "ArrowRight",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowLeft",
+      "ArrowDown",
+      "ArrowRight",
+      "ArrowRight"
+    ],
+    "shortest_keys": 18,
+    "empty_level": 1,
+    "positive_level": 2,
+    "cross_level": 1,
+    "qualified": true
+  },
+  {
+    "id": "sokoban-11-a",
+    "family": "mirror-11",
+    "seed": 11,
+    "board": [
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        3,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        4,
+        2,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "witness": [
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowRight",
+      "ArrowRight",
+      "ArrowUp",
+      "ArrowUp",
+      "ArrowLeft",
+      "ArrowLeft",
+      "ArrowDown",
+      "ArrowLeft",
+      "ArrowUp"
+    ],
+    "shortest_keys": 11,
+    "empty_level": 1,
+    "positive_level": 2,
+    "cross_level": 1,
+    "qualified": true
+  },
+  {
+    "id": "sokoban-11-b",
+    "family": "mirror-11",
+    "seed": 11,
+    "board": [
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        3,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        2,
+        4,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "witness": [
+      "ArrowDown",
+      "ArrowDown",
+      "ArrowLeft",
+      "ArrowLeft",
+      "ArrowUp",
+      "ArrowUp",
+      "ArrowRight",
+      "ArrowRight",
+      "ArrowDown",
+      "ArrowRight",
+      "ArrowUp"
+    ],
+    "shortest_keys": 11,
+    "empty_level": 1,
+    "positive_level": 2,
+    "cross_level": 1,
+    "qualified": true
+  }
+]

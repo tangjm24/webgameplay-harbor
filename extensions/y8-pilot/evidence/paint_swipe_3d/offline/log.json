@@ -1,0 +1,124 @@
+{
+  "blocked": [
+    "https://img.y8.com/prevent-keys.js",
+    "https://cdn.y8.com/minimal-sdk/2-0/y8.min.js",
+    "https://config.uca.cloud.unity3d.com/",
+    "https://cdp.cloud.unity3d.com/v1/events",
+    "https://perf-events.cloud.unity3d.com/api/v2/projects/dcb39ade-aebb-4e86-9971-ada7428244ea/reports",
+    "https://cdp.cloud.unity3d.com/v1/events",
+    "https://cdp.cloud.unity3d.com/v1/events"
+  ],
+  "errors": [],
+  "actions": [
+    [
+      "wait",
+      {
+        "ms": 5000
+      }
+    ],
+    [
+      "wait",
+      {
+        "ms": 5000
+      }
+    ],
+    [
+      "wait",
+      {
+        "ms": 5000
+      }
+    ],
+    [
+      "click",
+      {
+        "x": 550,
+        "y": 595
+      }
+    ],
+    [
+      "click",
+      {
+        "x": 550,
+        "y": 665
+      }
+    ],
+    [
+      "click",
+      {
+        "x": 550,
+        "y": 595
+      }
+    ],
+    [
+      "click",
+      {
+        "x": 550,
+        "y": 665
+      }
+    ],
+    [
+      "wait",
+      {
+        "ms": 1700
+      }
+    ],
+    [
+      "drag",
+      {
+        "x": 550,
+        "y": 425,
+        "end_x": 700,
+        "end_y": 425
+      }
+    ],
+    [
+      "drag",
+      {
+        "x": 550,
+        "y": 425,
+        "end_x": 550,
+        "end_y": 650
+      }
+    ],
+    [
+      "drag",
+      {
+        "x": 550,
+        "y": 425,
+        "end_x": 350,
+        "end_y": 425
+      }
+    ],
+    [
+      "drag",
+      {
+        "x": 550,
+        "y": 425,
+        "end_x": 550,
+        "end_y": 230
+      }
+    ],
+    [
+      "wait",
+      {
+        "ms": 2000
+      }
+    ]
+  ],
+  "storage": {
+    "keys": [],
+    "db": [
+      {
+        "name": "/idbfs",
+        "version": 21
+      }
+    ]
+  },
+  "files": [
+    {
+      "name": "PlayerPrefs",
+      "bytes": 140,
+      "game_progress_key_seen": false
+    }
+  ]
+}

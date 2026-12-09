@@ -1,0 +1,192 @@
+{
+  "click": {
+    "additionalProperties": false,
+    "properties": {
+      "button": {
+        "default": "left",
+        "type": "string"
+      },
+      "hold_ms": {
+        "default": 50,
+        "type": "integer"
+      },
+      "x": {
+        "type": "integer"
+      },
+      "y": {
+        "type": "integer"
+      }
+    },
+    "required": [
+      "x",
+      "y"
+    ],
+    "type": "object"
+  },
+  "click_sequence": {
+    "additionalProperties": false,
+    "properties": {
+      "points": {
+        "items": {
+          "properties": {
+            "after_ms": {
+              "default": 200,
+              "maximum": 1500,
+              "minimum": 0,
+              "type": "integer"
+            },
+            "x": {
+              "type": "integer"
+            },
+            "y": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "x",
+            "y"
+          ],
+          "type": "object"
+        },
+        "type": "array"
+      }
+    },
+    "required": [
+      "points"
+    ],
+    "type": "object"
+  },
+  "drag": {
+    "additionalProperties": false,
+    "properties": {
+      "button": {
+        "default": "left",
+        "type": "string"
+      },
+      "duration_ms": {
+        "default": 320,
+        "type": "integer"
+      },
+      "end_x": {
+        "type": "integer"
+      },
+      "end_y": {
+        "type": "integer"
+      },
+      "steps": {
+        "default": 16,
+        "type": "integer"
+      },
+      "x": {
+        "type": "integer"
+      },
+      "y": {
+        "type": "integer"
+      }
+    },
+    "required": [
+      "x",
+      "y",
+      "end_x",
+      "end_y"
+    ],
+    "type": "object"
+  },
+  "key_down": {
+    "additionalProperties": false,
+    "properties": {
+      "key": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "key"
+    ],
+    "type": "object"
+  },
+  "key_press": {
+    "additionalProperties": false,
+    "properties": {
+      "key": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "key"
+    ],
+    "type": "object"
+  },
+  "key_up": {
+    "additionalProperties": false,
+    "properties": {
+      "key": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "key"
+    ],
+    "type": "object"
+  },
+  "move": {
+    "additionalProperties": false,
+    "properties": {
+      "x": {
+        "type": "integer"
+      },
+      "y": {
+        "type": "integer"
+      }
+    },
+    "required": [
+      "x",
+      "y"
+    ],
+    "type": "object"
+  },
+  "run_javascript": {
+    "additionalProperties": false,
+    "properties": {
+      "source": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "source"
+    ],
+    "type": "object"
+  },
+  "screenshot": {
+    "additionalProperties": false,
+    "properties": {},
+    "type": "object"
+  },
+  "scroll": {
+    "additionalProperties": false,
+    "properties": {
+      "dx": {
+        "type": "integer"
+      },
+      "dy": {
+        "type": "integer"
+      }
+    },
+    "required": [
+      "dx",
+      "dy"
+    ],
+    "type": "object"
+  },
+  "wait": {
+    "additionalProperties": false,
+    "properties": {
+      "ms": {
+        "type": "integer"
+      }
+    },
+    "required": [
+      "ms"
+    ],
+    "type": "object"
+  }
+}

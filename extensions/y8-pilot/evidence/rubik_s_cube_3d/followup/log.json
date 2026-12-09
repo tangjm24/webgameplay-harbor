@@ -1,0 +1,178 @@
+{
+  "slug": "rubik_s_cube_3d",
+  "entry": "https://game317361.konggames.com/gamez/0031/7361/live/index.html?key=y8&value=default",
+  "requests_failed": [
+    [
+      "http://testrubikbuild.ucoz.ru/fireloud.wav",
+      "mixed-content"
+    ],
+    [
+      "http://testrubikbuild.ucoz.ru/Well_Done_CCBY3.ogg",
+      "mixed-content"
+    ]
+  ],
+  "errors": [],
+  "responses": [
+    [
+      200,
+      "https://game317361.konggames.com/gamez/0031/7361/live/index.html"
+    ],
+    [
+      200,
+      "https://game317361.konggames.com/gamez/0031/7361/live/TemplateData/style.css"
+    ],
+    [
+      200,
+      "https://game317361.konggames.com/gamez/0031/7361/live/TemplateData/UnityProgress.js"
+    ],
+    [
+      200,
+      "https://game317361.konggames.com/gamez/0031/7361/live/Build/UnityLoader.js"
+    ],
+    [
+      200,
+      "https://game317361.konggames.com/gamez/0031/7361/live/TemplateData/webgl-logo.png"
+    ],
+    [
+      200,
+      "https://game317361.konggames.com/gamez/0031/7361/live/Build/RubiksWGL_build.json"
+    ],
+    [
+      200,
+      "https://game317361.konggames.com/gamez/0031/7361/live/TemplateData/fullscreen.png"
+    ],
+    [
+      200,
+      "https://game317361.konggames.com/gamez/0031/7361/live/TemplateData/progressLogo.Light.png"
+    ],
+    [
+      200,
+      "https://game317361.konggames.com/gamez/0031/7361/live/Build/RubiksWGL_build.asm.framework.unityweb"
+    ],
+    [
+      200,
+      "https://game317361.konggames.com/gamez/0031/7361/live/Build/RubiksWGL_build.data.unityweb"
+    ],
+    [
+      200,
+      "https://game317361.konggames.com/gamez/0031/7361/live/Build/RubiksWGL_build.asm.code.unityweb"
+    ],
+    [
+      200,
+      "https://game317361.konggames.com/gamez/0031/7361/live/Build/RubiksWGL_build.asm.memory.unityweb"
+    ],
+    [
+      200,
+      "blob:https://game317361.konggames.com/a60b8adb-fda2-4830-ae96-df85ca6744c6"
+    ],
+    [
+      200,
+      "https://game317361.konggames.com/gamez/0031/7361/live/TemplateData/progressEmpty.Light.png"
+    ],
+    [
+      200,
+      "https://game317361.konggames.com/gamez/0031/7361/live/TemplateData/progressFull.Light.png"
+    ],
+    [
+      200,
+      "blob:https://game317361.konggames.com/036bc33b-1e04-4523-9b9e-a6bab9ee9b84"
+    ],
+    [
+      200,
+      "blob:https://game317361.konggames.com/6364d182-c538-4118-852d-9b1b9e1db454"
+    ],
+    [
+      200,
+      "https://config.uca.cloud.unity3d.com/"
+    ],
+    [
+      200,
+      "https://cdp.cloud.unity3d.com/v1/events"
+    ]
+  ],
+  "actions": [
+    [
+      "screenshot",
+      {}
+    ],
+    [
+      "wait",
+      {
+        "ms": 5000
+      }
+    ],
+    [
+      "wait",
+      {
+        "ms": 5000
+      }
+    ],
+    [
+      "wait",
+      {
+        "ms": 5000
+      }
+    ],
+    [
+      "wait",
+      {
+        "ms": 5000
+      }
+    ],
+    [
+      "click",
+      {
+        "x": 850,
+        "y": 700
+      }
+    ],
+    [
+      "wait",
+      {
+        "ms": 750
+      }
+    ],
+    [
+      "click",
+      {
+        "x": 850,
+        "y": 700
+      }
+    ],
+    [
+      "wait",
+      {
+        "ms": 750
+      }
+    ],
+    [
+      "drag",
+      {
+        "x": 480,
+        "y": 425,
+        "end_x": 655,
+        "end_y": 425
+      }
+    ],
+    [
+      "key_press",
+      {
+        "key": "ArrowRight"
+      }
+    ],
+    [
+      "click",
+      {
+        "x": 495,
+        "y": 410
+      }
+    ],
+    [
+      "wait",
+      {
+        "ms": 1600
+      }
+    ]
+  ],
+  "body": "Rubiks Cube 3D"
+}

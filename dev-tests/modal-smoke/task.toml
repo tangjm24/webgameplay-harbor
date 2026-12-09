@@ -1,0 +1,10 @@
+schema_version = "1.4"
+
+[environment]
+network_mode = "no-network"
+cpus = 2
+memory_mb = 4096
+build_timeout_sec = 900
+
+[verifier]
+timeout_sec = 180

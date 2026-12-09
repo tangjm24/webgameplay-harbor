@@ -1,0 +1,88 @@
+{
+  "entry": "https://storage.y8.com/y8-studio/html5/Gani/halloween_style_fit_V1?key=y8&ratio_tolerant=true&value=default",
+  "actions": [
+    [
+      "screenshot",
+      {}
+    ],
+    [
+      "click",
+      {
+        "x": 310,
+        "y": 508
+      }
+    ],
+    [
+      "click",
+      {
+        "x": 550,
+        "y": 430
+      }
+    ],
+    [
+      "click",
+      {
+        "x": 740,
+        "y": 510
+      }
+    ],
+    [
+      "click",
+      {
+        "x": 310,
+        "y": 508
+      }
+    ],
+    [
+      "click",
+      {
+        "x": 550,
+        "y": 430
+      }
+    ],
+    [
+      "click",
+      {
+        "x": 740,
+        "y": 510
+      }
+    ],
+    [
+      "drag",
+      {
+        "x": 480,
+        "y": 425,
+        "end_x": 655,
+        "end_y": 425
+      }
+    ],
+    [
+      "key_press",
+      {
+        "key": "ArrowRight"
+      }
+    ],
+    [
+      "click",
+      {
+        "x": 495,
+        "y": 410
+      }
+    ],
+    [
+      "wait",
+      {
+        "ms": 1300
+      }
+    ]
+  ],
+  "errors": [],
+  "blocked": [
+    "https://storage.y8.com/y8-studio/html5/Gani/halloween_style_fit_V1",
+    "https://img.y8.com/prevent-keys.js",
+    "https://cdn.y8.com/minimal-sdk/2-0/y8.min.js",
+    "https://storage.y8.com/y8-studio/html5/Gani/halloween_style_fit_V1/icons/icon-512.png",
+    "https://storage.y8.com/y8-studio/html5/Gani/halloween_style_fit_V1/icons/icon-512.png",
+    "https://storage.y8.com/y8-studio/html5/Gani/halloween_style_fit_V1/colors.json"
+  ]
+}

@@ -1,0 +1,1 @@
+Complete the first level of this keyboard Sokoban game. Inspect the board and use the arrow keys to move the player and push the crate onto its storage square. R restarts the current level. The game advances immediately when the level is completed. Stop when you see the next level. You have 40 GUI calls. Use only the supplied game tools.
