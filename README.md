@@ -8,6 +8,10 @@
 
 ## 58 秒看四局模型试玩
 
+![00:48，GPT-6 Astra 通过 Codex 在魔方上执行连续点击](docs/media/agent-rollouts-48s.jpg)
+
+**00:48 · 魔方**　GPT-6 Astra × Codex 连续点击转动魔方。这局最终六面复原，Harbor 判为 1 分。
+
 [下载分章播放器（用浏览器打开）](https://github.com/tangjm24/webgameplay-harbor/raw/refs/heads/main/docs/media/watch.html) · [MP4 录像](docs/media/agent-rollouts.mp4) · [GUI 步骤与原生终态](docs/media/agent-rollouts.json)
 
 | 时间 | 游戏 | 模型 | Coding Harness | GUI 操作 | Harbor 结果 |
